@@ -2,3 +2,7 @@
 	path = vpngate
 	url = https://github.com/attackframeOS/vpngate.git
 	branch = main
+[submodule "bashbunny-payloads"]
+	path = bashbunny-payloads
+	url = https://github.com/hak5/bashbunny-payloads.git
+	branch = master

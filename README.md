@@ -9,15 +9,16 @@ Tools and installers for attackframeOS.
 | [`lanrecce/`](lanrecce/) | Local network assessment, the internal-network sibling of recce |
 | [`attackframe-qvpn/`](attackframe-qvpn/) | VPN GUI and installer for VPN Gate servers |
 | [`vpngate/`](vpngate/) | attackframeOS fork of davegallant/vpngate (submodule) |
+| [`bashbunny-payloads/`](bashbunny-payloads/) | Hak5 Bash Bunny payload library — upstream [hak5/bashbunny-payloads](https://github.com/hak5/bashbunny-payloads) (submodule). Deployed to a Bunny by `af-bunny` on attackframeOS |
 | [`attackframe-qvpn-old/`](attackframe-qvpn-old/) | Previous qvpn version, kept for reference |
 | [`attackframe-blackarch-pacman-fix/`](attackframe-blackarch-pacman-fix/) | Notes for fixing pacman on BlackArch |
 
 ## Cloning
 
-`vpngate/` is a git submodule ([attackframeOS/vpngate](https://github.com/attackframeOS/vpngate)). Clone with:
+`vpngate/` ([attackframeOS/vpngate](https://github.com/attackframeOS/vpngate)) and `bashbunny-payloads/` ([hak5/bashbunny-payloads](https://github.com/hak5/bashbunny-payloads)) are git submodules. Clone with:
 
 ```bash
 git clone --recurse-submodules https://github.com/attackframeOS/attackframeOS-scripts.git
 ```
 
-or, in an existing checkout: `git submodule update --init --remote vpngate`
+or, in an existing checkout: `git submodule update --init --remote`

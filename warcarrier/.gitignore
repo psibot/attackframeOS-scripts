@@ -5,3 +5,10 @@ build/
 .venv/
 # 2013 Google Maps template: carries the original author's API key, kept local only
 legacy/includes/html/top.html
+# local virtualenvs (warcarrier/ itself is also used as a venv root)
+.venv-ubuntu/
+/bin/
+/include/
+/lib/
+/lib64/
+/pyvenv.cfg

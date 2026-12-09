@@ -1,0 +1,66 @@
+
+$ /usr/local/bin/nmap -sn -R -T4 --max-retries 2 -oX runs/francois3/raw/discovery.xml -PE -PP -PS21,22,23,25,53,80,111,135,139,443,445,515,631,1433,2375,3306,3389,5000,5432,5900,6379,8000,8080,8443,9100,9200,27017,62078 -PA80,443,3389 -PU53,161 185.29.29.85/32 164.30.19.153/32 164.30.24.235/32 212.237.172.18/32 164.30.7.82/32 212.237.172.18/32 62.159.42.138/32 212.237.172.19/32 80.158.110.43/32 212.237.172.17/32 212.237.172.8/32 62.159.42.136/32 62.159.42.138/32 164.30.2.206/32 164.30.24.235/32 62.159.42.131/32 20.82.64.120/32 62.159.42.131/32 212.237.172.29/32 212.237.172.7/32 212.237.172.7/32 62.157.162.211/32
+[38;2;0;240;255m>>[0m waiting for the kali box to initialise (first start only)…
+
+$ /usr/bin/nmap -sn -R -T4 --max-retries 2 -oX /data/runs/francois3/raw/discovery.xml -PE -PP -PS21,22,23,25,53,80,111,135,139,443,445,515,631,1433,2375,3306,3389,5000,5432,5900,6379,8000,8080,8443,9100,9200,27017,62078 -PA80,443,3389 -PU53,161 185.29.29.85/32 164.30.19.153/32 164.30.24.235/32 212.237.172.18/32 164.30.7.82/32 212.237.172.18/32 62.159.42.138/32 212.237.172.19/32 80.158.110.43/32 212.237.172.17/32 212.237.172.8/32 62.159.42.136/32 62.159.42.138/32 164.30.2.206/32 164.30.24.235/32 62.159.42.131/32 20.82.64.120/32 62.159.42.131/32 212.237.172.29/32 212.237.172.7/32 212.237.172.7/32 62.157.162.211/32
+# exit after 21.5s
+
+$ /usr/local/bin/naabu -list /data/runs/francois3/raw/hosts.txt -j -silent -Pn -s s -rate 1000 -c 50 -retries 2 -timeout 1500 -p 1-65535
+[38;2;245;255;59m!![0m kali box is still initialising — continuing anyway
+# exit after 323.3s
+
+$ /usr/local/bin/naabu -list runs/francois3/raw/hosts.txt -j -silent -Pn -s s -rate 1000 -c 50 -retries 2 -timeout 1500 -p 1-65535
+[38;2;0;240;255m>>[0m waiting for the blackarch box to initialise (first start only)…
+[38;2;245;255;59m!![0m blackarch box is still initialising — continuing anyway
+# exit after 2235.9s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 10124 -oX /data/runs/francois3/raw/svc-20.82.64.120.xml 20.82.64.120
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 443 -oX /data/runs/francois3/raw/svc-62.157.162.211.xml 62.157.162.211
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 5432 -oX /data/runs/francois3/raw/svc-80.158.110.43.xml 80.158.110.43
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-62.159.42.131.xml 62.159.42.131
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-62.159.42.138.xml 62.159.42.138
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 22,80,443 -oX /data/runs/francois3/raw/svc-164.30.2.206.xml 164.30.2.206
+# exit after 44.2s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 22 -oX /data/runs/francois3/raw/svc-164.30.19.153.xml 164.30.19.153
+# exit after 64.6s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-164.30.24.235.xml 164.30.24.235
+# exit after 49.8s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-212.237.172.8.xml 212.237.172.8
+# exit after 31.3s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-212.237.172.17.xml 212.237.172.17
+# exit after 129.0s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-212.237.172.18.xml 212.237.172.18
+# exit after 142.2s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-212.237.172.19.xml 212.237.172.19
+# exit after 51.2s
+
+$ /usr/bin/nmap -sV -Pn -n -T4 --version-intensity 7 --script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info --script-timeout 90s --host-timeout 30m -sS -O --osscan-limit -p 443 -oX /data/runs/francois3/raw/svc-212.237.172.29.xml 212.237.172.29
+# exit after 178.0s
+# exit after 247.4s
+# exit after 176.1s
+# exit after 201.9s
+# exit after 269.0s
+# exit after 264.9s
+
+$ /usr/bin/nmap -sU -sV -Pn -n --open --top-ports 25 --version-intensity 2 --script snmp-info,nbstat,ipmi-version,ntp-info -oX /data/runs/francois3/raw/udp.xml -iL /data/runs/francois3/raw/hosts.txt
+# exit after 407.6s
+
+$ /usr/local/bin/httpx -l /data/runs/francois3/raw/web-candidates.txt -j -silent -nc -sc -title -server -td -tls-grab -timeout 8 -retries 1 -threads 50 -duc
+# exit after 5.4s
+
+$ /usr/local/bin/nuclei -jsonl -silent -nc -duc -ot -s critical,high,medium,low,info -etags dos,fuzz,intrusive -rl 200 -c 40 -timeout 10 -retries 1 -mhe 20 tcp,javascript,ssl,http -l /data/runs/francois3/raw/nuclei-web-targets.txt -pt http
+# exit after 1.8s
+
+$ /usr/local/bin/nuclei -jsonl -silent -nc -duc -ot -s critical,high,medium,low,info -etags dos,fuzz,intrusive -rl 200 -c 40 -timeout 10 -retries 1 -mhe 20 tcp,javascript,ssl,http -l /data/runs/francois3/raw/nuclei-network-targets.txt -pt tcp,javascript,ssl
+# exit after 1.7s

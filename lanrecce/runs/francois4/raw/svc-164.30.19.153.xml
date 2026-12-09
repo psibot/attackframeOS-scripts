@@ -1,0 +1,3542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 12:13:23 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 22,80,443,5432 -oX runs/francois4/raw/svc-164.30.19.153.xml 164.30.19.153 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 22,80,443,5432 -oX runs/francois4/raw/svc-164.30.19.153.xml 164.30.19.153" start="1796811203" startstr="Wed Dec  9 12:13:23 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="22,80,443,5432"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796811203" endtime="1796811274"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="164.30.19.153" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="42"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="vulners" output="&#xa;  cpe:/a:openbsd:openssh:9.6p1: &#xa;    &#x9;PACKETSTORM:179290&#x9;10.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:179290&#x9;*EXPLOIT*&#xa;    &#x9;1EEC8894-D2F7-547C-827C-915BE866875C&#x9;10.0&#x9;https://vulners.com/githubexploit/1EEC8894-D2F7-547C-827C-915BE866875C&#x9;*EXPLOIT*&#xa;    &#x9;09B905C6-CD97-54E6-AD97-B0DD1AC4771B&#x9;10.0&#x9;https://vulners.com/githubexploit/09B905C6-CD97-54E6-AD97-B0DD1AC4771B&#x9;*EXPLOIT*&#xa;    &#x9;9D6C1179-343F-5F43-9E3E-825A965D4E41&#x9;9.8&#x9;https://vulners.com/githubexploit/9D6C1179-343F-5F43-9E3E-825A965D4E41&#x9;*EXPLOIT*&#xa;    &#x9;33D623F7-98E0-5F75-80FA-81AA666D1340&#x9;9.8&#x9;https://vulners.com/githubexploit/33D623F7-98E0-5F75-80FA-81AA666D1340&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:244535&#x9;9.4&#x9;https://vulners.com/packetstorm/PACKETSTORM:244535&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-60002&#x9;9.4&#x9;https://vulners.com/cve/CVE-2026-60002&#xa;    &#x9;9B79FBA3-FD5F-511A-A259-4168263DF661&#x9;9.4&#x9;https://vulners.com/githubexploit/9B79FBA3-FD5F-511A-A259-4168263DF661&#x9;*EXPLOIT*&#xa;    &#x9;8C1282C7-6C9E-554F-B11A-55F789291061&#x9;9.4&#x9;https://vulners.com/sploithound/8C1282C7-6C9E-554F-B11A-55F789291061&#x9;*EXPLOIT*&#xa;    &#x9;F8981437-1287-5B69-93F1-657DFB1DCE59&#x9;9.3&#x9;https://vulners.com/githubexploit/F8981437-1287-5B69-93F1-657DFB1DCE59&#x9;*EXPLOIT*&#xa;    &#x9;CB2926E1-2355-5C82-A42A-D4F72F114F9B&#x9;9.3&#x9;https://vulners.com/githubexploit/CB2926E1-2355-5C82-A42A-D4F72F114F9B&#x9;*EXPLOIT*&#xa;    &#x9;B6C4923E-8565-5D3E-8E68-8D182C3DAD5C&#x9;9.3&#x9;https://vulners.com/githubexploit/B6C4923E-8565-5D3E-8E68-8D182C3DAD5C&#x9;*EXPLOIT*&#xa;    &#x9;8DEE261C-33D4-5057-BA46-E4293B705BAE&#x9;9.3&#x9;https://vulners.com/githubexploit/8DEE261C-33D4-5057-BA46-E4293B705BAE&#x9;*EXPLOIT*&#xa;    &#x9;6FD8F914-B663-533D-8866-23313FD37804&#x9;9.3&#x9;https://vulners.com/githubexploit/6FD8F914-B663-533D-8866-23313FD37804&#x9;*EXPLOIT*&#xa;    &#x9;SNYK:CONAN-OPENSSH-10078687&#x9;9.2&#x9;https://vulners.com/snyk/SNYK:CONAN-OPENSSH-10078687&#xa;    &#x9;PACKETSTORM:190587&#x9;8.1&#x9;https://vulners.com/packetstorm/PACKETSTORM:190587&#x9;*EXPLOIT*&#xa;    &#x9;MSF:EXPLOIT-LINUX-SSH-OPENSSH_MUSL_CRYPT_BYPASS-&#x9;8.1&#x9;https://vulners.com/metasploit/MSF:EXPLOIT-LINUX-SSH-OPENSSH_MUSL_CRYPT_BYPASS-&#x9;*EXPLOIT*&#xa;    &#x9;KS:SCANNER-SSH-OPENSSH_CVE_2026_123158_DETECT&#x9;8.1&#x9;https://vulners.com/kittysploit/KS:SCANNER-SSH-OPENSSH_CVE_2026_123158_DETECT&#x9;*EXPLOIT*&#xa;    &#x9;KS:EXPLOITS-LINUX-SSH-OPENSSH_CVE_2026_123158_SSHHOLE&#x9;8.1&#x9;https://vulners.com/kittysploit/KS:EXPLOITS-LINUX-SSH-OPENSSH_CVE_2026_123158_SSHHOLE&#x9;*EXPLOIT*&#xa;    &#x9;FB2E9ED1-43D7-585C-A197-0D6628B20134&#x9;8.1&#x9;https://vulners.com/githubexploit/FB2E9ED1-43D7-585C-A197-0D6628B20134&#x9;*EXPLOIT*&#xa;    &#x9;FA3992CE-9C4C-5350-8134-177126E0BD3F&#x9;8.1&#x9;https://vulners.com/githubexploit/FA3992CE-9C4C-5350-8134-177126E0BD3F&#x9;*EXPLOIT*&#xa;    &#x9;F8FFD1C8-DD2C-55E6-B8FB-2EB17A8DACA5&#x9;8.1&#x9;https://vulners.com/sploithound/F8FFD1C8-DD2C-55E6-B8FB-2EB17A8DACA5&#x9;*EXPLOIT*&#xa;    &#x9;F26738BD-EB3D-5373-8EB9-E8B44912B0FA&#x9;8.1&#x9;https://vulners.com/githubexploit/F26738BD-EB3D-5373-8EB9-E8B44912B0FA&#x9;*EXPLOIT*&#xa;    &#x9;EFD615F0-8F17-5471-AA83-0F491FD497AF&#x9;8.1&#x9;https://vulners.com/githubexploit/EFD615F0-8F17-5471-AA83-0F491FD497AF&#x9;*EXPLOIT*&#xa;    &#x9;EE69D1B3-D1C7-55D3-9E37-7795D7B663C4&#x9;8.1&#x9;https://vulners.com/githubexploit/EE69D1B3-D1C7-55D3-9E37-7795D7B663C4&#x9;*EXPLOIT*&#xa;    &#x9;EE3AD7F8-0B63-5222-AB99-E7BA7BA9A751&#x9;8.1&#x9;https://vulners.com/githubexploit/EE3AD7F8-0B63-5222-AB99-E7BA7BA9A751&#x9;*EXPLOIT*&#xa;    &#x9;EDB-ID:52269&#x9;8.1&#x9;https://vulners.com/exploitdb/EDB-ID:52269&#x9;*EXPLOIT*&#xa;    &#x9;EC20B9C2-6857-5848-848A-A9F430D13EEB&#x9;8.1&#x9;https://vulners.com/githubexploit/EC20B9C2-6857-5848-848A-A9F430D13EEB&#x9;*EXPLOIT*&#xa;    &#x9;EB13CBD6-BC93-5F14-A210-AC0B5A1D8572&#x9;8.1&#x9;https://vulners.com/githubexploit/EB13CBD6-BC93-5F14-A210-AC0B5A1D8572&#x9;*EXPLOIT*&#xa;    &#x9;E543E274-C20A-582A-8F8E-F8E3F381C345&#x9;8.1&#x9;https://vulners.com/githubexploit/E543E274-C20A-582A-8F8E-F8E3F381C345&#x9;*EXPLOIT*&#xa;    &#x9;E34FCCEC-226E-5A46-9B1C-BCD6EF7D3257&#x9;8.1&#x9;https://vulners.com/githubexploit/E34FCCEC-226E-5A46-9B1C-BCD6EF7D3257&#x9;*EXPLOIT*&#xa;    &#x9;E24EEC0A-40F7-5BBC-9E4D-7B13522FF915&#x9;8.1&#x9;https://vulners.com/githubexploit/E24EEC0A-40F7-5BBC-9E4D-7B13522FF915&#x9;*EXPLOIT*&#xa;    &#x9;DDA6EF40-B8C9-5A97-BAFB-E163F39AA332&#x9;8.1&#x9;https://vulners.com/githubexploit/DDA6EF40-B8C9-5A97-BAFB-E163F39AA332&#x9;*EXPLOIT*&#xa;    &#x9;DC1BB99A-8B57-5EE5-9AC4-3D9D59BFC346&#x9;8.1&#x9;https://vulners.com/githubexploit/DC1BB99A-8B57-5EE5-9AC4-3D9D59BFC346&#x9;*EXPLOIT*&#xa;    &#x9;DA18D761-BB81-54B6-85CB-CFD73CE33621&#x9;8.1&#x9;https://vulners.com/githubexploit/DA18D761-BB81-54B6-85CB-CFD73CE33621&#x9;*EXPLOIT*&#xa;    &#x9;D65E3FF5-61C7-5E46-BC76-13421221FB23&#x9;8.1&#x9;https://vulners.com/githubexploit/D65E3FF5-61C7-5E46-BC76-13421221FB23&#x9;*EXPLOIT*&#xa;    &#x9;D52370EF-02EE-507D-9212-2D8EA86CBA94&#x9;8.1&#x9;https://vulners.com/githubexploit/D52370EF-02EE-507D-9212-2D8EA86CBA94&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-35414&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-35414&#xa;    &#x9;CVE-2026-35386&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-35386&#xa;    &#x9;CVE-2026-35385&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-35385&#xa;    &#x9;CVE-2026-123158&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-123158&#xa;    &#x9;CVE-2024-6387&#x9;8.1&#x9;https://vulners.com/cve/CVE-2024-6387&#xa;    &#x9;CFEBF7AF-651A-5302-80B8-F8146D5B33A6&#x9;8.1&#x9;https://vulners.com/githubexploit/CFEBF7AF-651A-5302-80B8-F8146D5B33A6&#x9;*EXPLOIT*&#xa;    &#x9;CA24D32D-16A8-5A49-88BF-48D7CE062E8E&#x9;8.1&#x9;https://vulners.com/githubexploit/CA24D32D-16A8-5A49-88BF-48D7CE062E8E&#x9;*EXPLOIT*&#xa;    &#x9;C7BEBF2B-9C42-5FA8-80E1-3D371B3C964F&#x9;8.1&#x9;https://vulners.com/githubexploit/C7BEBF2B-9C42-5FA8-80E1-3D371B3C964F&#x9;*EXPLOIT*&#xa;    &#x9;C6FB6D50-F71D-5870-B671-D6A09A95627F&#x9;8.1&#x9;https://vulners.com/githubexploit/C6FB6D50-F71D-5870-B671-D6A09A95627F&#x9;*EXPLOIT*&#xa;    &#x9;C623D558-C162-5D17-88A5-4799A2BEC001&#x9;8.1&#x9;https://vulners.com/githubexploit/C623D558-C162-5D17-88A5-4799A2BEC001&#x9;*EXPLOIT*&#xa;    &#x9;C5B2D4A1-8C3B-5FF7-B620-EDE207B027A0&#x9;8.1&#x9;https://vulners.com/githubexploit/C5B2D4A1-8C3B-5FF7-B620-EDE207B027A0&#x9;*EXPLOIT*&#xa;    &#x9;C185263E-3E67-5550-B9C0-AB9C15351960&#x9;8.1&#x9;https://vulners.com/githubexploit/C185263E-3E67-5550-B9C0-AB9C15351960&#x9;*EXPLOIT*&#xa;    &#x9;C0D483B1-8E15-5E4B-BCCF-A69CAE6B07F2&#x9;8.1&#x9;https://vulners.com/githubexploit/C0D483B1-8E15-5E4B-BCCF-A69CAE6B07F2&#x9;*EXPLOIT*&#xa;    &#x9;BE833F9C-69B7-5632-B291-A9B34A4EEA93&#x9;8.1&#x9;https://vulners.com/githubexploit/BE833F9C-69B7-5632-B291-A9B34A4EEA93&#x9;*EXPLOIT*&#xa;    &#x9;BDA609DA-6936-50DC-A325-19FE2CC68562&#x9;8.1&#x9;https://vulners.com/githubexploit/BDA609DA-6936-50DC-A325-19FE2CC68562&#x9;*EXPLOIT*&#xa;    &#x9;BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8&#x9;8.1&#x9;https://vulners.com/githubexploit/BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8&#x9;*EXPLOIT*&#xa;    &#x9;BA3887BD-F579-53B1-A4A4-FF49E953E1C0&#x9;8.1&#x9;https://vulners.com/githubexploit/BA3887BD-F579-53B1-A4A4-FF49E953E1C0&#x9;*EXPLOIT*&#xa;    &#x9;B3389CF1-F622-57BE-A586-70BF411281A9&#x9;8.1&#x9;https://vulners.com/githubexploit/B3389CF1-F622-57BE-A586-70BF411281A9&#x9;*EXPLOIT*&#xa;    &#x9;B1F444E0-F217-5FC0-B266-EBD48589940F&#x9;8.1&#x9;https://vulners.com/githubexploit/B1F444E0-F217-5FC0-B266-EBD48589940F&#x9;*EXPLOIT*&#xa;    &#x9;B168F601-4F15-5F19-B4D0-177B7B23B3E1&#x9;8.1&#x9;https://vulners.com/githubexploit/B168F601-4F15-5F19-B4D0-177B7B23B3E1&#x9;*EXPLOIT*&#xa;    &#x9;ACB7FA4A-ECAB-5AA1-86F6-55600C3EA28A&#x9;8.1&#x9;https://vulners.com/githubexploit/ACB7FA4A-ECAB-5AA1-86F6-55600C3EA28A&#x9;*EXPLOIT*&#xa;    &#x9;A9CF00EB-B384-5844-A9F0-E84AC7F3589C&#x9;8.1&#x9;https://vulners.com/githubexploit/A9CF00EB-B384-5844-A9F0-E84AC7F3589C&#x9;*EXPLOIT*&#xa;    &#x9;A8C26D3C-EB82-528C-AA0A-8B828D6975D8&#x9;8.1&#x9;https://vulners.com/githubexploit/A8C26D3C-EB82-528C-AA0A-8B828D6975D8&#x9;*EXPLOIT*&#xa;    &#x9;A4F677B0-22A3-51E0-92A2-72493F722250&#x9;8.1&#x9;https://vulners.com/githubexploit/A4F677B0-22A3-51E0-92A2-72493F722250&#x9;*EXPLOIT*&#xa;    &#x9;A140AB08-7862-5F21-A6ED-B8C042E5E81D&#x9;8.1&#x9;https://vulners.com/githubexploit/A140AB08-7862-5F21-A6ED-B8C042E5E81D&#x9;*EXPLOIT*&#xa;    &#x9;92254168-3B26-54C9-B9BE-B4B7563586B5&#x9;8.1&#x9;https://vulners.com/githubexploit/92254168-3B26-54C9-B9BE-B4B7563586B5&#x9;*EXPLOIT*&#xa;    &#x9;91752937-D1C1-5913-A96F-72F8B8AB4280&#x9;8.1&#x9;https://vulners.com/githubexploit/91752937-D1C1-5913-A96F-72F8B8AB4280&#x9;*EXPLOIT*&#xa;    &#x9;912DE536-4FC7-52C7-A9FA-1A3E9C56FDBA&#x9;8.1&#x9;https://vulners.com/githubexploit/912DE536-4FC7-52C7-A9FA-1A3E9C56FDBA&#x9;*EXPLOIT*&#xa;    &#x9;90104C60-A887-5437-8521-545277685F55&#x9;8.1&#x9;https://vulners.com/githubexploit/90104C60-A887-5437-8521-545277685F55&#x9;*EXPLOIT*&#xa;    &#x9;89F96BAB-1624-51B5-B09E-E771D918D1E6&#x9;8.1&#x9;https://vulners.com/githubexploit/89F96BAB-1624-51B5-B09E-E771D918D1E6&#x9;*EXPLOIT*&#xa;    &#x9;872C3267-280A-5E33-967A-5A54B7C4417B&#x9;8.1&#x9;https://vulners.com/githubexploit/872C3267-280A-5E33-967A-5A54B7C4417B&#x9;*EXPLOIT*&#xa;    &#x9;866F6389-A244-5C05-B78E-F5F41ACDF24F&#x9;8.1&#x9;https://vulners.com/sploithound/866F6389-A244-5C05-B78E-F5F41ACDF24F&#x9;*EXPLOIT*&#xa;    &#x9;862A771E-3AF9-5036-B0CF-1256123760BD&#x9;8.1&#x9;https://vulners.com/githubexploit/862A771E-3AF9-5036-B0CF-1256123760BD&#x9;*EXPLOIT*&#xa;    &#x9;81F0C05A-8650-5DE8-97E9-0D89F1807E5D&#x9;8.1&#x9;https://vulners.com/githubexploit/81F0C05A-8650-5DE8-97E9-0D89F1807E5D&#x9;*EXPLOIT*&#xa;    &#x9;7E218A18-4BBA-5B7D-A537-D5DC12AC1D6C&#x9;8.1&#x9;https://vulners.com/githubexploit/7E218A18-4BBA-5B7D-A537-D5DC12AC1D6C&#x9;*EXPLOIT*&#xa;    &#x9;7C7167AF-E780-5506-BEFA-02E5362E8E48&#x9;8.1&#x9;https://vulners.com/githubexploit/7C7167AF-E780-5506-BEFA-02E5362E8E48&#x9;*EXPLOIT*&#xa;    &#x9;79FE1ED7-EB3D-5978-A12E-AAB1FFECCCAC&#x9;8.1&#x9;https://vulners.com/githubexploit/79FE1ED7-EB3D-5978-A12E-AAB1FFECCCAC&#x9;*EXPLOIT*&#xa;    &#x9;79D178C2-F8FE-5D7E-B082-111995D781DE&#x9;8.1&#x9;https://vulners.com/githubexploit/79D178C2-F8FE-5D7E-B082-111995D781DE&#x9;*EXPLOIT*&#xa;    &#x9;795762E3-BAB4-54C6-B677-83B0ACC2B163&#x9;8.1&#x9;https://vulners.com/githubexploit/795762E3-BAB4-54C6-B677-83B0ACC2B163&#x9;*EXPLOIT*&#xa;    &#x9;774022BB-71DA-57C4-9B8F-E21D667DE4BC&#x9;8.1&#x9;https://vulners.com/githubexploit/774022BB-71DA-57C4-9B8F-E21D667DE4BC&#x9;*EXPLOIT*&#xa;    &#x9;75006971-D0D1-57E8-A90C-C359FC3E451D&#x9;8.1&#x9;https://vulners.com/githubexploit/75006971-D0D1-57E8-A90C-C359FC3E451D&#x9;*EXPLOIT*&#xa;    &#x9;74ED054F-ACB8-5519-A1F4-7DA63E52D716&#x9;8.1&#x9;https://vulners.com/sploithound/74ED054F-ACB8-5519-A1F4-7DA63E52D716&#x9;*EXPLOIT*&#xa;    &#x9;743E5025-3BB8-5EC4-AC44-2AA679730661&#x9;8.1&#x9;https://vulners.com/githubexploit/743E5025-3BB8-5EC4-AC44-2AA679730661&#x9;*EXPLOIT*&#xa;    &#x9;73A19EF9-346D-5B2B-9792-05D9FE3414E2&#x9;8.1&#x9;https://vulners.com/githubexploit/73A19EF9-346D-5B2B-9792-05D9FE3414E2&#x9;*EXPLOIT*&#xa;    &#x9;6EB14C4C-2C3B-59F6-B306-71AD26EA264E&#x9;8.1&#x9;https://vulners.com/githubexploit/6EB14C4C-2C3B-59F6-B306-71AD26EA264E&#x9;*EXPLOIT*&#xa;    &#x9;6E81EAE5-2156-5ACB-9046-D792C7FAF698&#x9;8.1&#x9;https://vulners.com/githubexploit/6E81EAE5-2156-5ACB-9046-D792C7FAF698&#x9;*EXPLOIT*&#xa;    &#x9;6B78D204-22B0-5D11-8A0C-6313958B473F&#x9;8.1&#x9;https://vulners.com/githubexploit/6B78D204-22B0-5D11-8A0C-6313958B473F&#x9;*EXPLOIT*&#xa;    &#x9;670EA183-3BAE-5819-A237-BB07C8BCE43A&#x9;8.1&#x9;https://vulners.com/sploithound/670EA183-3BAE-5819-A237-BB07C8BCE43A&#x9;*EXPLOIT*&#xa;    &#x9;65650BAD-813A-565D-953D-2E7932B26094&#x9;8.1&#x9;https://vulners.com/githubexploit/65650BAD-813A-565D-953D-2E7932B26094&#x9;*EXPLOIT*&#xa;    &#x9;6500F430-B7C7-55F6-81B3-2C608C870BE4&#x9;8.1&#x9;https://vulners.com/githubexploit/6500F430-B7C7-55F6-81B3-2C608C870BE4&#x9;*EXPLOIT*&#xa;    &#x9;649197A2-0224-5B5C-9C4E-B5791D42A9FB&#x9;8.1&#x9;https://vulners.com/githubexploit/649197A2-0224-5B5C-9C4E-B5791D42A9FB&#x9;*EXPLOIT*&#xa;    &#x9;6306F278-56BD-5E52-89CC-A759602886BC&#x9;8.1&#x9;https://vulners.com/githubexploit/6306F278-56BD-5E52-89CC-A759602886BC&#x9;*EXPLOIT*&#xa;    &#x9;61DDEEE4-2146-5E84-9804-B780AA73E33C&#x9;8.1&#x9;https://vulners.com/githubexploit/61DDEEE4-2146-5E84-9804-B780AA73E33C&#x9;*EXPLOIT*&#xa;    &#x9;60E9BA48-CCDF-51EA-A785-598058F2A716&#x9;8.1&#x9;https://vulners.com/githubexploit/60E9BA48-CCDF-51EA-A785-598058F2A716&#x9;*EXPLOIT*&#xa;    &#x9;608FA50C-AEA1-5A83-8297-A15FC7D32A7C&#x9;8.1&#x9;https://vulners.com/githubexploit/608FA50C-AEA1-5A83-8297-A15FC7D32A7C&#x9;*EXPLOIT*&#xa;    &#x9;5D2CB1F8-DC04-5545-8BC7-29EE3DA8890E&#x9;8.1&#x9;https://vulners.com/githubexploit/5D2CB1F8-DC04-5545-8BC7-29EE3DA8890E&#x9;*EXPLOIT*&#xa;    &#x9;5C81C5C1-22D4-55B3-B843-5A9A60AAB6FD&#x9;8.1&#x9;https://vulners.com/githubexploit/5C81C5C1-22D4-55B3-B843-5A9A60AAB6FD&#x9;*EXPLOIT*&#xa;    &#x9;5BD3DADB-C399-5EBD-9F5D-B97B4E43BED3&#x9;8.1&#x9;https://vulners.com/githubexploit/5BD3DADB-C399-5EBD-9F5D-B97B4E43BED3&#x9;*EXPLOIT*&#xa;    &#x9;5882B152-99E5-5083-8C68-1A084F5B2978&#x9;8.1&#x9;https://vulners.com/githubexploit/5882B152-99E5-5083-8C68-1A084F5B2978&#x9;*EXPLOIT*&#xa;    &#x9;53BCD84F-BD22-5C9D-95B6-4B83627AB37F&#x9;8.1&#x9;https://vulners.com/githubexploit/53BCD84F-BD22-5C9D-95B6-4B83627AB37F&#x9;*EXPLOIT*&#xa;    &#x9;52C08341-D0DD-53F9-B903-8A2C5924FAE5&#x9;8.1&#x9;https://vulners.com/githubexploit/52C08341-D0DD-53F9-B903-8A2C5924FAE5&#x9;*EXPLOIT*&#xa;    &#x9;4FB01B00-F993-5CAF-BD57-D7E290D10C1F&#x9;8.1&#x9;https://vulners.com/githubexploit/4FB01B00-F993-5CAF-BD57-D7E290D10C1F&#x9;*EXPLOIT*&#xa;    &#x9;4F5FA7CB-4EDA-58D9-8D5B-C2F3E1DDC95A&#x9;8.1&#x9;https://vulners.com/githubexploit/4F5FA7CB-4EDA-58D9-8D5B-C2F3E1DDC95A&#x9;*EXPLOIT*&#xa;    &#x9;4893E340-2018-582E-B526-54B814736A43&#x9;8.1&#x9;https://vulners.com/githubexploit/4893E340-2018-582E-B526-54B814736A43&#x9;*EXPLOIT*&#xa;    &#x9;48603E8F-B170-57EE-85B9-67A7D9504891&#x9;8.1&#x9;https://vulners.com/githubexploit/48603E8F-B170-57EE-85B9-67A7D9504891&#x9;*EXPLOIT*&#xa;    &#x9;4786EC9A-75D9-5E56-9B80-D9AADC054FBF&#x9;8.1&#x9;https://vulners.com/githubexploit/4786EC9A-75D9-5E56-9B80-D9AADC054FBF&#x9;*EXPLOIT*&#xa;    &#x9;4748B283-C2F6-5924-8241-342F98EEC2EE&#x9;8.1&#x9;https://vulners.com/githubexploit/4748B283-C2F6-5924-8241-342F98EEC2EE&#x9;*EXPLOIT*&#xa;    &#x9;452ADB71-199C-561E-B949-FCDE6288B925&#x9;8.1&#x9;https://vulners.com/githubexploit/452ADB71-199C-561E-B949-FCDE6288B925&#x9;*EXPLOIT*&#xa;    &#x9;451A6E9F-423A-5AC6-9B90-82575D79B84C&#x9;8.1&#x9;https://vulners.com/githubexploit/451A6E9F-423A-5AC6-9B90-82575D79B84C&#x9;*EXPLOIT*&#xa;    &#x9;448F82C7-ABEB-5D95-9DCF-976089A71807&#x9;8.1&#x9;https://vulners.com/githubexploit/448F82C7-ABEB-5D95-9DCF-976089A71807&#x9;*EXPLOIT*&#xa;    &#x9;414DDD64-9396-5E39-87E7-BB68111AF347&#x9;8.1&#x9;https://vulners.com/githubexploit/414DDD64-9396-5E39-87E7-BB68111AF347&#x9;*EXPLOIT*&#xa;    &#x9;40E581D2-D099-5476-BAC8-5846DE102FAC&#x9;8.1&#x9;https://vulners.com/githubexploit/40E581D2-D099-5476-BAC8-5846DE102FAC&#x9;*EXPLOIT*&#xa;    &#x9;3D71AD6B-BED8-5525-9E73-753C33894A9F&#x9;8.1&#x9;https://vulners.com/githubexploit/3D71AD6B-BED8-5525-9E73-753C33894A9F&#x9;*EXPLOIT*&#xa;    &#x9;35D0368C-8440-59FE-8F9E-ED0F1C57D8A4&#x9;8.1&#x9;https://vulners.com/githubexploit/35D0368C-8440-59FE-8F9E-ED0F1C57D8A4&#x9;*EXPLOIT*&#xa;    &#x9;358B4923-5468-5A12-BE6A-D7E2483BECD9&#x9;8.1&#x9;https://vulners.com/githubexploit/358B4923-5468-5A12-BE6A-D7E2483BECD9&#x9;*EXPLOIT*&#xa;    &#x9;33EC583F-CD31-570F-BE24-2AA7619654BC&#x9;8.1&#x9;https://vulners.com/githubexploit/33EC583F-CD31-570F-BE24-2AA7619654BC&#x9;*EXPLOIT*&#xa;    &#x9;331B2B7F-FB25-55DB-B7A4-602E42448DB7&#x9;8.1&#x9;https://vulners.com/githubexploit/331B2B7F-FB25-55DB-B7A4-602E42448DB7&#x9;*EXPLOIT*&#xa;    &#x9;2AB4EF50-4ADC-5240-8795-A68B64A7A43B&#x9;8.1&#x9;https://vulners.com/githubexploit/2AB4EF50-4ADC-5240-8795-A68B64A7A43B&#x9;*EXPLOIT*&#xa;    &#x9;293CDBD4-6C46-5291-BF42-0F12BF7E8DCA&#x9;8.1&#x9;https://vulners.com/githubexploit/293CDBD4-6C46-5291-BF42-0F12BF7E8DCA&#x9;*EXPLOIT*&#xa;    &#x9;2837778E-053C-5F5D-903F-50242A7709CE&#x9;8.1&#x9;https://vulners.com/githubexploit/2837778E-053C-5F5D-903F-50242A7709CE&#x9;*EXPLOIT*&#xa;    &#x9;271CAB54-7F5A-5F2D-8147-30E7B6F29C49&#x9;8.1&#x9;https://vulners.com/sploithound/271CAB54-7F5A-5F2D-8147-30E7B6F29C49&#x9;*EXPLOIT*&#xa;    &#x9;20292CE5-57D9-5262-BDD5-9432B615EC6E&#x9;8.1&#x9;https://vulners.com/githubexploit/20292CE5-57D9-5262-BDD5-9432B615EC6E&#x9;*EXPLOIT*&#xa;    &#x9;1FFDA397-F480-5C74-90F3-060E1FE11B2E&#x9;8.1&#x9;https://vulners.com/githubexploit/1FFDA397-F480-5C74-90F3-060E1FE11B2E&#x9;*EXPLOIT*&#xa;    &#x9;1FA2B3DD-FC8F-5602-A1C9-2CF3F9536563&#x9;8.1&#x9;https://vulners.com/githubexploit/1FA2B3DD-FC8F-5602-A1C9-2CF3F9536563&#x9;*EXPLOIT*&#xa;    &#x9;1F7A6000-9E6D-511C-B0F6-7CADB7200761&#x9;8.1&#x9;https://vulners.com/githubexploit/1F7A6000-9E6D-511C-B0F6-7CADB7200761&#x9;*EXPLOIT*&#xa;    &#x9;1DD1FC40-E2F7-58A9-BEDD-896A88FC2C37&#x9;8.1&#x9;https://vulners.com/githubexploit/1DD1FC40-E2F7-58A9-BEDD-896A88FC2C37&#x9;*EXPLOIT*&#xa;    &#x9;1DAYEXPLOIT:CVE-2026-123158&#x9;8.1&#x9;https://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-123158&#x9;*EXPLOIT*&#xa;    &#x9;1CF00BB8-B891-5347-A2DC-2C6A6BFF7C99&#x9;8.1&#x9;https://vulners.com/githubexploit/1CF00BB8-B891-5347-A2DC-2C6A6BFF7C99&#x9;*EXPLOIT*&#xa;    &#x9;1AB9F1F4-9798-59A0-9213-1D907E81E7F6&#x9;8.1&#x9;https://vulners.com/githubexploit/1AB9F1F4-9798-59A0-9213-1D907E81E7F6&#x9;*EXPLOIT*&#xa;    &#x9;18512DC7-E38C-5F91-8809-5D15657F0C6E&#x9;8.1&#x9;https://vulners.com/githubexploit/18512DC7-E38C-5F91-8809-5D15657F0C6E&#x9;*EXPLOIT*&#xa;    &#x9;179F72B6-5619-52B5-A040-72F1ECE6CDD8&#x9;8.1&#x9;https://vulners.com/githubexploit/179F72B6-5619-52B5-A040-72F1ECE6CDD8&#x9;*EXPLOIT*&#xa;    &#x9;15C36683-070A-5CC1-B21F-5F0BF974D9D3&#x9;8.1&#x9;https://vulners.com/githubexploit/15C36683-070A-5CC1-B21F-5F0BF974D9D3&#x9;*EXPLOIT*&#xa;    &#x9;13D75AAD-71B7-5002-B568-916A55EFC964&#x9;8.1&#x9;https://vulners.com/sploithound/13D75AAD-71B7-5002-B568-916A55EFC964&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-39674&#x9;8.1&#x9;https://vulners.com/zdt/1337DAY-ID-39674&#x9;*EXPLOIT*&#xa;    &#x9;11F020AC-F907-5606-8805-0516E06160EE&#x9;8.1&#x9;https://vulners.com/githubexploit/11F020AC-F907-5606-8805-0516E06160EE&#x9;*EXPLOIT*&#xa;    &#x9;0FC4BE81-312B-51F4-9D9B-66D8B5C093CD&#x9;8.1&#x9;https://vulners.com/githubexploit/0FC4BE81-312B-51F4-9D9B-66D8B5C093CD&#x9;*EXPLOIT*&#xa;    &#x9;0BFD1F09-9D43-5DC3-A7D8-C742A5A66C31&#x9;8.1&#x9;https://vulners.com/githubexploit/0BFD1F09-9D43-5DC3-A7D8-C742A5A66C31&#x9;*EXPLOIT*&#xa;    &#x9;0B165049-2374-5E2A-A27C-008BEA3D13F7&#x9;8.1&#x9;https://vulners.com/githubexploit/0B165049-2374-5E2A-A27C-008BEA3D13F7&#x9;*EXPLOIT*&#xa;    &#x9;08144020-2B5F-5EB9-9286-1ABD5477278E&#x9;8.1&#x9;https://vulners.com/githubexploit/08144020-2B5F-5EB9-9286-1ABD5477278E&#x9;*EXPLOIT*&#xa;    &#x9;04F75466-4EA8-5DF6-94A4-B42F1D72FD9D&#x9;8.1&#x9;https://vulners.com/githubexploit/04F75466-4EA8-5DF6-94A4-B42F1D72FD9D&#x9;*EXPLOIT*&#xa;    &#x9;037A8AB9-EB74-5605-9B15-6A2631078AE9&#x9;8.1&#x9;https://vulners.com/githubexploit/037A8AB9-EB74-5605-9B15-6A2631078AE9&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-106583&#x9;7.8&#x9;https://vulners.com/cve/CVE-2026-106583&#xa;    &#x9;CVE-2026-60000&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-60000&#xa;    &#x9;CVE-2026-59999&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-59999&#xa;    &#x9;CVE-2026-106555&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-106555&#xa;    &#x9;CVE-2026-106553&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-106553&#xa;    &#x9;CVE-2024-39894&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-39894&#xa;    &#x9;PACKETSTORM:189283&#x9;6.8&#x9;https://vulners.com/packetstorm/PACKETSTORM:189283&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2025-26465&#x9;6.8&#x9;https://vulners.com/cve/CVE-2025-26465&#xa;    &#x9;9D8432B9-49EC-5F45-BB96-329B1F2B2254&#x9;6.8&#x9;https://vulners.com/githubexploit/9D8432B9-49EC-5F45-BB96-329B1F2B2254&#x9;*EXPLOIT*&#xa;    &#x9;85FCDCC6-9A03-597E-AB4F-FA4DAC04F8D0&#x9;6.8&#x9;https://vulners.com/githubexploit/85FCDCC6-9A03-597E-AB4F-FA4DAC04F8D0&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-39918&#x9;6.8&#x9;https://vulners.com/zdt/1337DAY-ID-39918&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-60001&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-60001&#xa;    &#x9;CVE-2026-59998&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-59998&#xa;    &#x9;CVE-2026-35387&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-35387&#xa;    &#x9;CVE-2026-106585&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-106585&#xa;    &#x9;CVE-2026-106552&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-106552&#xa;    &#x9;CVE-2025-26466&#x9;5.9&#x9;https://vulners.com/cve/CVE-2025-26466&#xa;    &#x9;BA7AC73B-AD50-5056-88E4-49E135337993&#x9;5.9&#x9;https://vulners.com/githubexploit/BA7AC73B-AD50-5056-88E4-49E135337993&#x9;*EXPLOIT*&#xa;    &#x9;B96EAFCA-CE3F-51B0-86CF-4EB92B1C4FEF&#x9;5.9&#x9;https://vulners.com/githubexploit/B96EAFCA-CE3F-51B0-86CF-4EB92B1C4FEF&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-59997&#x9;5.4&#x9;https://vulners.com/cve/CVE-2026-59997&#xa;    &#x9;CVE-2026-59996&#x9;5.4&#x9;https://vulners.com/cve/CVE-2026-59996&#xa;    &#x9;CVE-2026-59995&#x9;5.4&#x9;https://vulners.com/cve/CVE-2026-59995&#xa;    &#x9;CVE-2026-73282&#x9;4.8&#x9;https://vulners.com/cve/CVE-2026-73282&#xa;    &#x9;CVE-2026-106586&#x9;4.3&#x9;https://vulners.com/cve/CVE-2026-106586&#xa;    &#x9;CVE-2025-32728&#x9;4.3&#x9;https://vulners.com/cve/CVE-2025-32728&#xa;    &#x9;CVE-2026-106582&#x9;3.7&#x9;https://vulners.com/cve/CVE-2026-106582&#xa;    &#x9;CVE-2026-106587&#x9;3.6&#x9;https://vulners.com/cve/CVE-2026-106587&#xa;    &#x9;CVE-2025-61985&#x9;3.6&#x9;https://vulners.com/cve/CVE-2025-61985&#xa;    &#x9;CVE-2025-61984&#x9;3.6&#x9;https://vulners.com/cve/CVE-2025-61984&#xa;    &#x9;B7EACB4F-A5CF-5C5A-809F-E03CCE2AB150&#x9;3.6&#x9;https://vulners.com/githubexploit/B7EACB4F-A5CF-5C5A-809F-E03CCE2AB150&#x9;*EXPLOIT*&#xa;    &#x9;4C6E2182-0E99-5626-83F6-1646DD648C57&#x9;3.6&#x9;https://vulners.com/githubexploit/4C6E2182-0E99-5626-83F6-1646DD648C57&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-73281&#x9;3.5&#x9;https://vulners.com/cve/CVE-2026-73281&#xa;    &#x9;CVE-2026-106584&#x9;3.3&#x9;https://vulners.com/cve/CVE-2026-106584&#xa;    &#x9;CVE-2026-106588&#x9;3.1&#x9;https://vulners.com/cve/CVE-2026-106588&#xa;    &#x9;CVE-2026-106589&#x9;2.9&#x9;https://vulners.com/cve/CVE-2026-106589&#xa;    &#x9;CVE-2026-73283&#x9;2.5&#x9;https://vulners.com/cve/CVE-2026-73283&#xa;    &#x9;CVE-2026-35388&#x9;2.5&#x9;https://vulners.com/cve/CVE-2026-35388"><table key="cpe:/a:openbsd:openssh:9.6p1">
+<table>
+<elem key="id">PACKETSTORM:179290</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">10.0</elem>
+</table>
+<table>
+<elem key="id">1EEC8894-D2F7-547C-827C-915BE866875C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">10.0</elem>
+</table>
+<table>
+<elem key="id">09B905C6-CD97-54E6-AD97-B0DD1AC4771B</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">10.0</elem>
+</table>
+<table>
+<elem key="id">9D6C1179-343F-5F43-9E3E-825A965D4E41</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">33D623F7-98E0-5F75-80FA-81AA666D1340</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">PACKETSTORM:244535</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-60002</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.4</elem>
+</table>
+<table>
+<elem key="id">9B79FBA3-FD5F-511A-A259-4168263DF661</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.4</elem>
+</table>
+<table>
+<elem key="id">8C1282C7-6C9E-554F-B11A-55F789291061</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.4</elem>
+</table>
+<table>
+<elem key="id">F8981437-1287-5B69-93F1-657DFB1DCE59</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">CB2926E1-2355-5C82-A42A-D4F72F114F9B</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">B6C4923E-8565-5D3E-8E68-8D182C3DAD5C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">8DEE261C-33D4-5057-BA46-E4293B705BAE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">6FD8F914-B663-533D-8866-23313FD37804</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">SNYK:CONAN-OPENSSH-10078687</elem>
+<elem key="type">snyk</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.2</elem>
+</table>
+<table>
+<elem key="id">PACKETSTORM:190587</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">MSF:EXPLOIT-LINUX-SSH-OPENSSH_MUSL_CRYPT_BYPASS-</elem>
+<elem key="type">metasploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">KS:SCANNER-SSH-OPENSSH_CVE_2026_123158_DETECT</elem>
+<elem key="type">kittysploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">KS:EXPLOITS-LINUX-SSH-OPENSSH_CVE_2026_123158_SSHHOLE</elem>
+<elem key="type">kittysploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">FB2E9ED1-43D7-585C-A197-0D6628B20134</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">FA3992CE-9C4C-5350-8134-177126E0BD3F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">F8FFD1C8-DD2C-55E6-B8FB-2EB17A8DACA5</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">F26738BD-EB3D-5373-8EB9-E8B44912B0FA</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EFD615F0-8F17-5471-AA83-0F491FD497AF</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EE69D1B3-D1C7-55D3-9E37-7795D7B663C4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EE3AD7F8-0B63-5222-AB99-E7BA7BA9A751</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EDB-ID:52269</elem>
+<elem key="type">exploitdb</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EC20B9C2-6857-5848-848A-A9F430D13EEB</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">EB13CBD6-BC93-5F14-A210-AC0B5A1D8572</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">E543E274-C20A-582A-8F8E-F8E3F381C345</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">E34FCCEC-226E-5A46-9B1C-BCD6EF7D3257</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">E24EEC0A-40F7-5BBC-9E4D-7B13522FF915</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">DDA6EF40-B8C9-5A97-BAFB-E163F39AA332</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">DC1BB99A-8B57-5EE5-9AC4-3D9D59BFC346</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">DA18D761-BB81-54B6-85CB-CFD73CE33621</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">D65E3FF5-61C7-5E46-BC76-13421221FB23</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">D52370EF-02EE-507D-9212-2D8EA86CBA94</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-35414</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-35386</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-35385</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-123158</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-6387</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CFEBF7AF-651A-5302-80B8-F8146D5B33A6</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CA24D32D-16A8-5A49-88BF-48D7CE062E8E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C7BEBF2B-9C42-5FA8-80E1-3D371B3C964F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C6FB6D50-F71D-5870-B671-D6A09A95627F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C623D558-C162-5D17-88A5-4799A2BEC001</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C5B2D4A1-8C3B-5FF7-B620-EDE207B027A0</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C185263E-3E67-5550-B9C0-AB9C15351960</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">C0D483B1-8E15-5E4B-BCCF-A69CAE6B07F2</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">BE833F9C-69B7-5632-B291-A9B34A4EEA93</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">BDA609DA-6936-50DC-A325-19FE2CC68562</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">BA3887BD-F579-53B1-A4A4-FF49E953E1C0</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">B3389CF1-F622-57BE-A586-70BF411281A9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">B1F444E0-F217-5FC0-B266-EBD48589940F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">B168F601-4F15-5F19-B4D0-177B7B23B3E1</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">ACB7FA4A-ECAB-5AA1-86F6-55600C3EA28A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">A9CF00EB-B384-5844-A9F0-E84AC7F3589C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">A8C26D3C-EB82-528C-AA0A-8B828D6975D8</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">A4F677B0-22A3-51E0-92A2-72493F722250</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">A140AB08-7862-5F21-A6ED-B8C042E5E81D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">92254168-3B26-54C9-B9BE-B4B7563586B5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">91752937-D1C1-5913-A96F-72F8B8AB4280</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">912DE536-4FC7-52C7-A9FA-1A3E9C56FDBA</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">90104C60-A887-5437-8521-545277685F55</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">89F96BAB-1624-51B5-B09E-E771D918D1E6</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">872C3267-280A-5E33-967A-5A54B7C4417B</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">866F6389-A244-5C05-B78E-F5F41ACDF24F</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">862A771E-3AF9-5036-B0CF-1256123760BD</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">81F0C05A-8650-5DE8-97E9-0D89F1807E5D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">7E218A18-4BBA-5B7D-A537-D5DC12AC1D6C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">7C7167AF-E780-5506-BEFA-02E5362E8E48</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">79FE1ED7-EB3D-5978-A12E-AAB1FFECCCAC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">79D178C2-F8FE-5D7E-B082-111995D781DE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">795762E3-BAB4-54C6-B677-83B0ACC2B163</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">774022BB-71DA-57C4-9B8F-E21D667DE4BC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">75006971-D0D1-57E8-A90C-C359FC3E451D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">74ED054F-ACB8-5519-A1F4-7DA63E52D716</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">743E5025-3BB8-5EC4-AC44-2AA679730661</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">73A19EF9-346D-5B2B-9792-05D9FE3414E2</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">6EB14C4C-2C3B-59F6-B306-71AD26EA264E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">6E81EAE5-2156-5ACB-9046-D792C7FAF698</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">6B78D204-22B0-5D11-8A0C-6313958B473F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">670EA183-3BAE-5819-A237-BB07C8BCE43A</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">65650BAD-813A-565D-953D-2E7932B26094</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">6500F430-B7C7-55F6-81B3-2C608C870BE4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">649197A2-0224-5B5C-9C4E-B5791D42A9FB</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">6306F278-56BD-5E52-89CC-A759602886BC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">61DDEEE4-2146-5E84-9804-B780AA73E33C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">60E9BA48-CCDF-51EA-A785-598058F2A716</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">608FA50C-AEA1-5A83-8297-A15FC7D32A7C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5D2CB1F8-DC04-5545-8BC7-29EE3DA8890E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5C81C5C1-22D4-55B3-B843-5A9A60AAB6FD</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5BD3DADB-C399-5EBD-9F5D-B97B4E43BED3</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5882B152-99E5-5083-8C68-1A084F5B2978</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">53BCD84F-BD22-5C9D-95B6-4B83627AB37F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">52C08341-D0DD-53F9-B903-8A2C5924FAE5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">4FB01B00-F993-5CAF-BD57-D7E290D10C1F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">4F5FA7CB-4EDA-58D9-8D5B-C2F3E1DDC95A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">4893E340-2018-582E-B526-54B814736A43</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">48603E8F-B170-57EE-85B9-67A7D9504891</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">4786EC9A-75D9-5E56-9B80-D9AADC054FBF</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">4748B283-C2F6-5924-8241-342F98EEC2EE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">452ADB71-199C-561E-B949-FCDE6288B925</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">451A6E9F-423A-5AC6-9B90-82575D79B84C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">448F82C7-ABEB-5D95-9DCF-976089A71807</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">414DDD64-9396-5E39-87E7-BB68111AF347</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">40E581D2-D099-5476-BAC8-5846DE102FAC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">3D71AD6B-BED8-5525-9E73-753C33894A9F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">35D0368C-8440-59FE-8F9E-ED0F1C57D8A4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">358B4923-5468-5A12-BE6A-D7E2483BECD9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">33EC583F-CD31-570F-BE24-2AA7619654BC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">331B2B7F-FB25-55DB-B7A4-602E42448DB7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">2AB4EF50-4ADC-5240-8795-A68B64A7A43B</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">293CDBD4-6C46-5291-BF42-0F12BF7E8DCA</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">2837778E-053C-5F5D-903F-50242A7709CE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">271CAB54-7F5A-5F2D-8147-30E7B6F29C49</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">20292CE5-57D9-5262-BDD5-9432B615EC6E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1FFDA397-F480-5C74-90F3-060E1FE11B2E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1FA2B3DD-FC8F-5602-A1C9-2CF3F9536563</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1F7A6000-9E6D-511C-B0F6-7CADB7200761</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1DD1FC40-E2F7-58A9-BEDD-896A88FC2C37</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1DAYEXPLOIT:CVE-2026-123158</elem>
+<elem key="type">1dayexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1CF00BB8-B891-5347-A2DC-2C6A6BFF7C99</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1AB9F1F4-9798-59A0-9213-1D907E81E7F6</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">18512DC7-E38C-5F91-8809-5D15657F0C6E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">179F72B6-5619-52B5-A040-72F1ECE6CDD8</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">15C36683-070A-5CC1-B21F-5F0BF974D9D3</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">13D75AAD-71B7-5002-B568-916A55EFC964</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1337DAY-ID-39674</elem>
+<elem key="type">zdt</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">11F020AC-F907-5606-8805-0516E06160EE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">0FC4BE81-312B-51F4-9D9B-66D8B5C093CD</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">0BFD1F09-9D43-5DC3-A7D8-C742A5A66C31</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">0B165049-2374-5E2A-A27C-008BEA3D13F7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">08144020-2B5F-5EB9-9286-1ABD5477278E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">04F75466-4EA8-5DF6-94A4-B42F1D72FD9D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">037A8AB9-EB74-5605-9B15-6A2631078AE9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106583</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-60000</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59999</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106555</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106553</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-39894</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">PACKETSTORM:189283</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-26465</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">9D8432B9-49EC-5F45-BB96-329B1F2B2254</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">85FCDCC6-9A03-597E-AB4F-FA4DAC04F8D0</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">1337DAY-ID-39918</elem>
+<elem key="type">zdt</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-60001</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59998</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-35387</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106585</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106552</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-26466</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.9</elem>
+</table>
+<table>
+<elem key="id">BA7AC73B-AD50-5056-88E4-49E135337993</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">5.9</elem>
+</table>
+<table>
+<elem key="id">B96EAFCA-CE3F-51B0-86CF-4EB92B1C4FEF</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">5.9</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59997</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59996</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59995</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73282</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106586</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-32728</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106582</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.7</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106587</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.6</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-61985</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.6</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-61984</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.6</elem>
+</table>
+<table>
+<elem key="id">B7EACB4F-A5CF-5C5A-809F-E03CCE2AB150</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">3.6</elem>
+</table>
+<table>
+<elem key="id">4C6E2182-0E99-5626-83F6-1646DD648C57</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">3.6</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73281</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106584</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106588</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-106589</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">2.9</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73283</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">2.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-35388</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">2.5</elem>
+</table>
+</table>
+</script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="44"/><service name="http" product="Apache httpd" version="2.4.58" extrainfo="(Ubuntu)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.58</cpe></service><script id="http-title" output="Did not follow redirect to https://hhte.hensoldt.net/"><elem key="redirect_url">https://hhte.hensoldt.net/</elem>
+</script><script id="vulners" output="&#xa;  cpe:/a:apache:http_server:2.4.58: &#xa;    &#x9;MEND:CVE-2026-59797&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-59797&#xa;    &#x9;MEND:CVE-2026-57941&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-57941&#xa;    &#x9;MEND:CVE-2026-56154&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-56154&#xa;    &#x9;MEND:CVE-2026-44631&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-44631&#xa;    &#x9;MEND:CVE-2026-29167&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-29167&#xa;    &#x9;MEND:CVE-2026-119618&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-119618&#xa;    &#x9;CVE-2026-59797&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-59797&#xa;    &#x9;CVE-2026-57941&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-57941&#xa;    &#x9;CVE-2026-56154&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-56154&#xa;    &#x9;CVE-2026-44631&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-44631&#xa;    &#x9;CVE-2026-29167&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-29167&#xa;    &#x9;CVE-2026-28780&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-28780&#xa;    &#x9;CVE-2024-38476&#x9;9.8&#x9;https://vulners.com/cve/CVE-2024-38476&#xa;    &#x9;CVE-2024-38474&#x9;9.8&#x9;https://vulners.com/cve/CVE-2024-38474&#xa;    &#x9;CNVD-2024-36391&#x9;9.8&#x9;https://vulners.com/cnvd/CNVD-2024-36391&#xa;    &#x9;CNVD-2024-36388&#x9;9.8&#x9;https://vulners.com/cnvd/CNVD-2024-36388&#xa;    &#x9;MEND:CVE-2025-23048&#x9;9.3&#x9;https://vulners.com/mend/MEND:CVE-2025-23048&#xa;    &#x9;MEND:CVE-2026-73636&#x9;9.2&#x9;https://vulners.com/mend/MEND:CVE-2026-73636&#xa;    &#x9;PACKETSTORM:213257&#x9;9.1&#x9;https://vulners.com/packetstorm/PACKETSTORM:213257&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-42535&#x9;9.1&#x9;https://vulners.com/mend/MEND:CVE-2026-42535&#xa;    &#x9;MEND:CVE-2025-49812&#x9;9.1&#x9;https://vulners.com/mend/MEND:CVE-2025-49812&#xa;    &#x9;KS:SCANNER-HTTP-CVE_2024_38475_DETECT&#x9;9.1&#x9;https://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2024_38475_DETECT&#x9;*EXPLOIT*&#xa;    &#x9;FD2EE3A5-BAEA-5845-BA35-E6889992214F&#x9;9.1&#x9;https://vulners.com/githubexploit/FD2EE3A5-BAEA-5845-BA35-E6889992214F&#x9;*EXPLOIT*&#xa;    &#x9;FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7&#x9;9.1&#x9;https://vulners.com/githubexploit/FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7&#x9;*EXPLOIT*&#xa;    &#x9;E606D7F4-5FA2-5907-B30E-367D6FFECD89&#x9;9.1&#x9;https://vulners.com/githubexploit/E606D7F4-5FA2-5907-B30E-367D6FFECD89&#x9;*EXPLOIT*&#xa;    &#x9;D8A19443-2A37-5592-8955-F614504AAF45&#x9;9.1&#x9;https://vulners.com/githubexploit/D8A19443-2A37-5592-8955-F614504AAF45&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-89282&#x9;9.1&#x9;https://vulners.com/cve/CVE-2026-89282&#xa;    &#x9;CVE-2026-42535&#x9;9.1&#x9;https://vulners.com/cve/CVE-2026-42535&#xa;    &#x9;CVE-2025-23048&#x9;9.1&#x9;https://vulners.com/cve/CVE-2025-23048&#xa;    &#x9;CVE-2024-40898&#x9;9.1&#x9;https://vulners.com/cve/CVE-2024-40898&#xa;    &#x9;CVE-2024-38475&#x9;9.1&#x9;https://vulners.com/cve/CVE-2024-38475&#xa;    &#x9;CNVD-2025-16610&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2025-16610&#xa;    &#x9;CNVD-2024-36387&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2024-36387&#xa;    &#x9;CNVD-2024-33814&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2024-33814&#xa;    &#x9;B5E74010-A082-5ECE-AB37-623A5B33FE7D&#x9;9.1&#x9;https://vulners.com/githubexploit/B5E74010-A082-5ECE-AB37-623A5B33FE7D&#x9;*EXPLOIT*&#xa;    &#x9;704E98B8-3443-5ACE-B86E-C5DB7C712E71&#x9;9.1&#x9;https://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71&#x9;*EXPLOIT*&#xa;    &#x9;5418A85B-F4B7-5BBD-B106-0800AC961C7A&#x9;9.1&#x9;https://vulners.com/githubexploit/5418A85B-F4B7-5BBD-B106-0800AC961C7A&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-93546&#x9;8.8&#x9;https://vulners.com/mend/MEND:CVE-2026-93546&#xa;    &#x9;MEND:CVE-2026-24072&#x9;8.8&#x9;https://vulners.com/mend/MEND:CVE-2026-24072&#xa;    &#x9;CVE-2026-93546&#x9;8.8&#x9;https://vulners.com/cve/CVE-2026-93546&#xa;    &#x9;CVE-2026-24072&#x9;8.8&#x9;https://vulners.com/cve/CVE-2026-24072&#xa;    &#x9;40379BCA-07F4-5401-B618-4640793D350D&#x9;8.8&#x9;https://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-63718&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63718&#xa;    &#x9;MEND:CVE-2026-63686&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63686&#xa;    &#x9;MEND:CVE-2026-63292&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63292&#xa;    &#x9;MEND:CVE-2026-63045&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63045&#xa;    &#x9;MEND:CVE-2026-59685&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-59685&#xa;    &#x9;MEND:CVE-2026-56153&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-56153&#xa;    &#x9;MEND:CVE-2026-49975&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-49975&#xa;    &#x9;MEND:CVE-2026-48005&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-48005&#xa;    &#x9;MEND:CVE-2026-47360&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-47360&#xa;    &#x9;MEND:CVE-2026-46729&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-46729&#xa;    &#x9;MEND:CVE-2026-42536&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-42536&#xa;    &#x9;MEND:CVE-2026-34356&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34356&#xa;    &#x9;MEND:CVE-2026-34355&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34355&#xa;    &#x9;MEND:CVE-2026-34059&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34059&#xa;    &#x9;MEND:CVE-2026-29169&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-29169&#xa;    &#x9;MEND:CVE-2026-106023&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-106023&#xa;    &#x9;MEND:CVE-2025-59775&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-59775&#xa;    &#x9;MEND:CVE-2025-58098&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-58098&#xa;    &#x9;MEND:CVE-2025-55753&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-55753&#xa;    &#x9;MEND:CVE-2025-53020&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-53020&#xa;    &#x9;MEND:CVE-2025-49630&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-49630&#xa;    &#x9;MEND:CVE-2024-47252&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-47252&#xa;    &#x9;MEND:CVE-2024-43204&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-43204&#xa;    &#x9;MEND:CVE-2024-42516&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-42516&#xa;    &#x9;CVE-2026-89281&#x9;8.4&#x9;https://vulners.com/cve/CVE-2026-89281&#xa;    &#x9;CVE-2025-58098&#x9;8.3&#x9;https://vulners.com/cve/CVE-2025-58098&#xa;    &#x9;B0A9E5E8-7CCC-5984-9922-A89F11D6BF38&#x9;8.2&#x9;https://vulners.com/githubexploit/B0A9E5E8-7CCC-5984-9922-A89F11D6BF38&#x9;*EXPLOIT*&#xa;    &#x9;MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-&#x9;8.1&#x9;https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-73636&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-73636&#xa;    &#x9;CVE-2026-119618&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-119618&#xa;    &#x9;CVE-2024-38473&#x9;8.1&#x9;https://vulners.com/cve/CVE-2024-38473&#xa;    &#x9;5DED1A23-2805-5B2B-B650-BA9D9814F5ED&#x9;8.1&#x9;https://vulners.com/githubexploit/5DED1A23-2805-5B2B-B650-BA9D9814F5ED&#x9;*EXPLOIT*&#xa;    &#x9;23079A70-8B37-56D2-9D37-F638EBF7F8B5&#x9;8.1&#x9;https://vulners.com/githubexploit/23079A70-8B37-56D2-9D37-F638EBF7F8B5&#x9;*EXPLOIT*&#xa;    &#x9;1DAYEXPLOIT:CVE-2026-119618&#x9;8.1&#x9;https://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-119618&#x9;*EXPLOIT*&#xa;    &#x9;1091F577-AFBB-56D8-BB05-09C354112354&#x9;8.1&#x9;https://vulners.com/githubexploit/1091F577-AFBB-56D8-BB05-09C354112354&#x9;*EXPLOIT*&#xa;    &#x9;SSV:99857&#x9;7.5&#x9;https://vulners.com/seebug/SSV:99857&#x9;*EXPLOIT*&#xa;    &#x9;EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7&#x9;7.5&#x9;https://vulners.com/githubexploit/EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-63718&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63718&#xa;    &#x9;CVE-2026-63686&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63686&#xa;    &#x9;CVE-2026-63292&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63292&#xa;    &#x9;CVE-2026-63045&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63045&#xa;    &#x9;CVE-2026-59685&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-59685&#xa;    &#x9;CVE-2026-56449&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-56449&#xa;    &#x9;CVE-2026-56153&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-56153&#xa;    &#x9;CVE-2026-49975&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-49975&#xa;    &#x9;CVE-2026-48005&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-48005&#xa;    &#x9;CVE-2026-46729&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-46729&#xa;    &#x9;CVE-2026-42536&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-42536&#xa;    &#x9;CVE-2026-34356&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34356&#xa;    &#x9;CVE-2026-34355&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34355&#xa;    &#x9;CVE-2026-34059&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34059&#xa;    &#x9;CVE-2026-29169&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-29169&#xa;    &#x9;CVE-2025-59775&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-59775&#xa;    &#x9;CVE-2025-55753&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-55753&#xa;    &#x9;CVE-2025-53020&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-53020&#xa;    &#x9;CVE-2025-49630&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-49630&#xa;    &#x9;CVE-2024-47252&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-47252&#xa;    &#x9;CVE-2024-43394&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-43394&#xa;    &#x9;CVE-2024-43204&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-43204&#xa;    &#x9;CVE-2024-42516&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-42516&#xa;    &#x9;CVE-2024-39573&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-39573&#xa;    &#x9;CVE-2024-38477&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-38477&#xa;    &#x9;CVE-2024-38472&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-38472&#xa;    &#x9;CVE-2024-27316&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-27316&#xa;    &#x9;CNVD-2025-30837&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-30837&#xa;    &#x9;CNVD-2025-30836&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-30836&#xa;    &#x9;CNVD-2025-16614&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16614&#xa;    &#x9;CNVD-2025-16613&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16613&#xa;    &#x9;CNVD-2025-16612&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16612&#xa;    &#x9;CNVD-2025-16609&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16609&#xa;    &#x9;CNVD-2025-16608&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16608&#xa;    &#x9;CNVD-2025-16603&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16603&#xa;    &#x9;CNVD-2024-36393&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36393&#xa;    &#x9;CNVD-2024-36390&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36390&#xa;    &#x9;CNVD-2024-36389&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36389&#xa;    &#x9;CNVD-2024-20839&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-20839&#xa;    &#x9;CDC791CD-A414-5ABE-A897-7CFA3C2D3D29&#x9;7.5&#x9;https://vulners.com/githubexploit/CDC791CD-A414-5ABE-A897-7CFA3C2D3D29&#x9;*EXPLOIT*&#xa;    &#x9;C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A&#x9;7.5&#x9;https://vulners.com/githubexploit/C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A&#x9;*EXPLOIT*&#xa;    &#x9;BE6C2010-8382-5684-89A9-1FC6031EC6EC&#x9;7.5&#x9;https://vulners.com/sploithound/BE6C2010-8382-5684-89A9-1FC6031EC6EC&#x9;*EXPLOIT*&#xa;    &#x9;A5675239-3520-5F86-A975-8C0FBB77C2A9&#x9;7.5&#x9;https://vulners.com/githubexploit/A5675239-3520-5F86-A975-8C0FBB77C2A9&#x9;*EXPLOIT*&#xa;    &#x9;92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9&#x9;7.5&#x9;https://vulners.com/githubexploit/92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9&#x9;*EXPLOIT*&#xa;    &#x9;8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4&#x9;7.5&#x9;https://vulners.com/githubexploit/8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4&#x9;*EXPLOIT*&#xa;    &#x9;870911BF-5AC6-5253-9C61-EEB55CC505CC&#x9;7.5&#x9;https://vulners.com/githubexploit/870911BF-5AC6-5253-9C61-EEB55CC505CC&#x9;*EXPLOIT*&#xa;    &#x9;83A428C4-BFA1-573B-A05F-7E0A55E119C5&#x9;7.5&#x9;https://vulners.com/githubexploit/83A428C4-BFA1-573B-A05F-7E0A55E119C5&#x9;*EXPLOIT*&#xa;    &#x9;742112F7-4755-5E94-8DD2-899160B59E5E&#x9;7.5&#x9;https://vulners.com/githubexploit/742112F7-4755-5E94-8DD2-899160B59E5E&#x9;*EXPLOIT*&#xa;    &#x9;5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085&#x9;7.5&#x9;https://vulners.com/githubexploit/5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085&#x9;*EXPLOIT*&#xa;    &#x9;4B051C78-13E6-52F9-A39E-4C7E49ACB51A&#x9;7.5&#x9;https://vulners.com/githubexploit/4B051C78-13E6-52F9-A39E-4C7E49ACB51A&#x9;*EXPLOIT*&#xa;    &#x9;45D138AD-BEC6-552A-91EA-8816914CA7F4&#x9;7.5&#x9;https://vulners.com/githubexploit/45D138AD-BEC6-552A-91EA-8816914CA7F4&#x9;*EXPLOIT*&#xa;    &#x9;2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614&#x9;7.5&#x9;https://vulners.com/githubexploit/2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614&#x9;*EXPLOIT*&#xa;    &#x9;238D27D0-2B6D-59DE-B1AC-12B79D1C507C&#x9;7.5&#x9;https://vulners.com/githubexploit/238D27D0-2B6D-59DE-B1AC-12B79D1C507C&#x9;*EXPLOIT*&#xa;    &#x9;0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8&#x9;7.5&#x9;https://vulners.com/githubexploit/0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2025-49812&#x9;7.4&#x9;https://vulners.com/cve/CVE-2025-49812&#xa;    &#x9;B4DBC08B-FD86-5033-9708-4924C993CEDA&#x9;7.4&#x9;https://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-73637&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-73637&#xa;    &#x9;MEND:CVE-2026-48913&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-48913&#xa;    &#x9;MEND:CVE-2026-44186&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-44186&#xa;    &#x9;MEND:CVE-2026-44185&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-44185&#xa;    &#x9;MEND:CVE-2026-29168&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-29168&#xa;    &#x9;CVE-2026-73637&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-73637&#xa;    &#x9;CVE-2026-48913&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-48913&#xa;    &#x9;CVE-2026-44186&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-44186&#xa;    &#x9;CVE-2026-44185&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-44185&#xa;    &#x9;CVE-2026-29168&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-29168&#xa;    &#x9;CVE-2023-38709&#x9;7.3&#x9;https://vulners.com/cve/CVE-2023-38709&#xa;    &#x9;CNVD-2024-36395&#x9;7.3&#x9;https://vulners.com/cnvd/CNVD-2024-36395&#xa;    &#x9;MEND:CVE-2026-79768&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-79768&#xa;    &#x9;MEND:CVE-2026-58415&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-58415&#xa;    &#x9;MEND:CVE-2026-43951&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-43951&#xa;    &#x9;MEND:CVE-2026-34032&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-34032&#xa;    &#x9;MEND:CVE-2026-33857&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33857&#xa;    &#x9;MEND:CVE-2026-33523&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33523&#xa;    &#x9;MEND:CVE-2026-33007&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33007&#xa;    &#x9;MEND:CVE-2025-65082&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2025-65082&#xa;    &#x9;MEND:CVE-2026-44119&#x9;6.8&#x9;https://vulners.com/mend/MEND:CVE-2026-44119&#xa;    &#x9;CVE-2026-43951&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-43951&#xa;    &#x9;CVE-2026-33523&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-33523&#xa;    &#x9;CVE-2025-65082&#x9;6.5&#x9;https://vulners.com/cve/CVE-2025-65082&#xa;    &#x9;CNVD-2025-30833&#x9;6.5&#x9;https://vulners.com/cnvd/CNVD-2025-30833&#xa;    &#x9;MEND:CVE-2026-33006&#x9;6.3&#x9;https://vulners.com/mend/MEND:CVE-2026-33006&#xa;    &#x9;CVE-2024-24795&#x9;6.3&#x9;https://vulners.com/cve/CVE-2024-24795&#xa;    &#x9;CNVD-2024-36394&#x9;6.3&#x9;https://vulners.com/cnvd/CNVD-2024-36394&#xa;    &#x9;MEND:CVE-2026-29170&#x9;6.1&#x9;https://vulners.com/mend/MEND:CVE-2026-29170&#xa;    &#x9;CVE-2026-29170&#x9;6.1&#x9;https://vulners.com/cve/CVE-2026-29170&#xa;    &#x9;CVE-2026-44119&#x9;5.5&#x9;https://vulners.com/cve/CVE-2026-44119&#xa;    &#x9;MEND:CVE-2025-66200&#x9;5.4&#x9;https://vulners.com/mend/MEND:CVE-2025-66200&#xa;    &#x9;CVE-2025-66200&#x9;5.4&#x9;https://vulners.com/cve/CVE-2025-66200&#xa;    &#x9;CVE-2024-36387&#x9;5.4&#x9;https://vulners.com/cve/CVE-2024-36387&#xa;    &#x9;CNVD-2025-30835&#x9;5.4&#x9;https://vulners.com/cnvd/CNVD-2025-30835&#xa;    &#x9;CNVD-2024-36392&#x9;5.4&#x9;https://vulners.com/cnvd/CNVD-2024-36392&#xa;    &#x9;MEND:CVE-2026-42528&#x9;5.3&#x9;https://vulners.com/mend/MEND:CVE-2026-42528&#xa;    &#x9;CVE-2026-79768&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-79768&#xa;    &#x9;CVE-2026-58415&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-58415&#xa;    &#x9;CVE-2026-34032&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-34032&#xa;    &#x9;CVE-2026-33857&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-33857&#xa;    &#x9;CVE-2026-33007&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-33007&#xa;    &#x9;EA6ADD14-D80B-5DC2-9991-1F9663E2D09F&#x9;4.8&#x9;https://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-33006&#x9;4.8&#x9;https://vulners.com/cve/CVE-2026-33006&#xa;    &#x9;CVE-2026-42528&#x9;4.3&#x9;https://vulners.com/cve/CVE-2026-42528&#xa;    &#x9;CVE-2026-42356&#x9;3.7&#x9;https://vulners.com/cve/CVE-2026-42356&#xa;    &#x9;CDF59E85-8B42-5073-A637-B11580C962DE&#x9;3.7&#x9;https://vulners.com/githubexploit/CDF59E85-8B42-5073-A637-B11580C962DE&#x9;*EXPLOIT*&#xa;    &#x9;GHSA-XM48-VPF9-PGMX&#x9;0.0&#x9;https://vulners.com/github/GHSA-XM48-VPF9-PGMX&#xa;    &#x9;F68B3E37-7029-5959-8AC3-B623213F0060&#x9;0.0&#x9;https://vulners.com/githubexploit/F68B3E37-7029-5959-8AC3-B623213F0060&#x9;*EXPLOIT*&#xa;    &#x9;EF452BBF-C73D-5440-950F-45BF5BF154BD&#x9;0.0&#x9;https://vulners.com/githubexploit/EF452BBF-C73D-5440-950F-45BF5BF154BD&#x9;*EXPLOIT*&#xa;    &#x9;E916291A-9600-55AA-A02C-F5B6868AEE45&#x9;0.0&#x9;https://vulners.com/githubexploit/E916291A-9600-55AA-A02C-F5B6868AEE45&#x9;*EXPLOIT*&#xa;    &#x9;E79A6741-30BC-5E5C-AAA5-B3FB5F378916&#x9;0.0&#x9;https://vulners.com/githubexploit/E79A6741-30BC-5E5C-AAA5-B3FB5F378916&#x9;*EXPLOIT*&#xa;    &#x9;CCD67050-25F8-5CF4-9427-A10B0780D131&#x9;0.0&#x9;https://vulners.com/githubexploit/CCD67050-25F8-5CF4-9427-A10B0780D131&#x9;*EXPLOIT*&#xa;    &#x9;C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4&#x9;0.0&#x9;https://vulners.com/githubexploit/C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4&#x9;*EXPLOIT*&#xa;    &#x9;9BBE0311-663E-59D6-9070-273BE6CADABE&#x9;0.0&#x9;https://vulners.com/githubexploit/9BBE0311-663E-59D6-9070-273BE6CADABE&#x9;*EXPLOIT*&#xa;    &#x9;7A49EA55-EA79-51CB-BA97-DBF3C05CF885&#x9;0.0&#x9;https://vulners.com/githubexploit/7A49EA55-EA79-51CB-BA97-DBF3C05CF885&#x9;*EXPLOIT*&#xa;    &#x9;75628651-35E8-58D7-B3E0-F41FEBE82433&#x9;0.0&#x9;https://vulners.com/githubexploit/75628651-35E8-58D7-B3E0-F41FEBE82433&#x9;*EXPLOIT*&#xa;    &#x9;74A7BA4E-D496-587B-A72A-FA0BE663F994&#x9;0.0&#x9;https://vulners.com/githubexploit/74A7BA4E-D496-587B-A72A-FA0BE663F994&#x9;*EXPLOIT*&#xa;    &#x9;5E84C426-E374-5A47-AEDC-37EE818778BB&#x9;0.0&#x9;https://vulners.com/githubexploit/5E84C426-E374-5A47-AEDC-37EE818778BB&#x9;*EXPLOIT*&#xa;    &#x9;4E732919-19F8-57FA-900F-B41B2A62CC18&#x9;0.0&#x9;https://vulners.com/githubexploit/4E732919-19F8-57FA-900F-B41B2A62CC18&#x9;*EXPLOIT*&#xa;    &#x9;483C81F1-40D0-50DF-9A46-DD1A51EBC272&#x9;0.0&#x9;https://vulners.com/githubexploit/483C81F1-40D0-50DF-9A46-DD1A51EBC272&#x9;*EXPLOIT*&#xa;    &#x9;1309D7B1-FB86-50BB-9D65-9C4636E7DD11&#x9;0.0&#x9;https://vulners.com/githubexploit/1309D7B1-FB86-50BB-9D65-9C4636E7DD11&#x9;*EXPLOIT*&#xa;    &#x9;053811C3-D263-581A-988E-2D2E8ACFAD4F&#x9;0.0&#x9;https://vulners.com/githubexploit/053811C3-D263-581A-988E-2D2E8ACFAD4F&#x9;*EXPLOIT*"><table key="cpe:/a:apache:http_server:2.4.58">
+<table>
+<elem key="id">MEND:CVE-2026-59797</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-57941</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-56154</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44631</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29167</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-119618</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59797</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-57941</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56154</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44631</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29167</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-28780</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38476</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38474</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36391</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36388</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-23048</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-73636</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.2</elem>
+</table>
+<table>
+<elem key="id">PACKETSTORM:213257</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42535</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-49812</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">KS:SCANNER-HTTP-CVE_2024_38475_DETECT</elem>
+<elem key="type">kittysploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">FD2EE3A5-BAEA-5845-BA35-E6889992214F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">E606D7F4-5FA2-5907-B30E-367D6FFECD89</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">D8A19443-2A37-5592-8955-F614504AAF45</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-89282</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42535</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-23048</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-40898</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38475</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16610</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36387</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-33814</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">B5E74010-A082-5ECE-AB37-623A5B33FE7D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">704E98B8-3443-5ACE-B86E-C5DB7C712E71</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">5418A85B-F4B7-5BBD-B106-0800AC961C7A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-93546</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-24072</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-93546</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-24072</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">40379BCA-07F4-5401-B618-4640793D350D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63718</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63686</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63292</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63045</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-59685</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-56153</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-49975</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-48005</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-47360</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-46729</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42536</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34356</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34355</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34059</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29169</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-106023</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-59775</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-58098</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-55753</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-53020</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-49630</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-47252</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-43204</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-42516</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-89281</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-58098</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.3</elem>
+</table>
+<table>
+<elem key="id">B0A9E5E8-7CCC-5984-9922-A89F11D6BF38</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.2</elem>
+</table>
+<table>
+<elem key="id">MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-</elem>
+<elem key="type">metasploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73636</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-119618</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38473</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5DED1A23-2805-5B2B-B650-BA9D9814F5ED</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">23079A70-8B37-56D2-9D37-F638EBF7F8B5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1DAYEXPLOIT:CVE-2026-119618</elem>
+<elem key="type">1dayexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1091F577-AFBB-56D8-BB05-09C354112354</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">SSV:99857</elem>
+<elem key="type">seebug</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63718</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63686</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63292</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63045</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59685</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56449</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56153</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-49975</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-48005</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-46729</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42536</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34356</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34355</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34059</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29169</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-59775</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-55753</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-53020</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-49630</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-47252</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-43394</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-43204</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-42516</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-39573</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38477</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38472</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-27316</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30837</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30836</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16614</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16613</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16612</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16609</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16608</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16603</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36393</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36390</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36389</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-20839</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CDC791CD-A414-5ABE-A897-7CFA3C2D3D29</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">BE6C2010-8382-5684-89A9-1FC6031EC6EC</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">A5675239-3520-5F86-A975-8C0FBB77C2A9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">870911BF-5AC6-5253-9C61-EEB55CC505CC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">83A428C4-BFA1-573B-A05F-7E0A55E119C5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">742112F7-4755-5E94-8DD2-899160B59E5E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">4B051C78-13E6-52F9-A39E-4C7E49ACB51A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">45D138AD-BEC6-552A-91EA-8816914CA7F4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">238D27D0-2B6D-59DE-B1AC-12B79D1C507C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-49812</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.4</elem>
+</table>
+<table>
+<elem key="id">B4DBC08B-FD86-5033-9708-4924C993CEDA</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.4</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-73637</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-48913</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44186</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44185</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29168</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73637</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-48913</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44186</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44185</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29168</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2023-38709</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36395</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-79768</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-58415</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-43951</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34032</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33857</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33523</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33007</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-65082</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44119</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-43951</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33523</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-65082</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30833</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33006</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-24795</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36394</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29170</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29170</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44119</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.5</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-66200</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-66200</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-36387</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30835</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36392</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42528</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-79768</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-58415</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34032</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33857</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33007</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">EA6ADD14-D80B-5DC2-9991-1F9663E2D09F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">4.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33006</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42528</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42356</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.7</elem>
+</table>
+<table>
+<elem key="id">CDF59E85-8B42-5073-A637-B11580C962DE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">3.7</elem>
+</table>
+<table>
+<elem key="id">GHSA-XM48-VPF9-PGMX</elem>
+<elem key="type">github</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">F68B3E37-7029-5959-8AC3-B623213F0060</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">EF452BBF-C73D-5440-950F-45BF5BF154BD</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">E916291A-9600-55AA-A02C-F5B6868AEE45</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">E79A6741-30BC-5E5C-AAA5-B3FB5F378916</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">CCD67050-25F8-5CF4-9427-A10B0780D131</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">9BBE0311-663E-59D6-9070-273BE6CADABE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">7A49EA55-EA79-51CB-BA97-DBF3C05CF885</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">75628651-35E8-58D7-B3E0-F41FEBE82433</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">74A7BA4E-D496-587B-A72A-FA0BE663F994</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">5E84C426-E374-5A47-AEDC-37EE818778BB</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">4E732919-19F8-57FA-900F-B41B2A62CC18</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">483C81F1-40D0-50DF-9A46-DD1A51EBC272</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">1309D7B1-FB86-50BB-9D65-9C4636E7DD11</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">053811C3-D263-581A-988E-2D2E8ACFAD4F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+</table>
+</script><script id="http-server-header" output="Apache/2.4.58 (Ubuntu)"><elem>Apache/2.4.58 (Ubuntu)</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="44"/><service name="http" product="Apache httpd" version="2.4.58" hostname="10.0.0.116" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.58</cpe></service><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A&#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A&#xa;      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A&#xa;    cipher preference: client&#xa;  least strength: A"><table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_AES_128_GCM_SHA256</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_CHACHA20_POLY1305_SHA256</elem>
+</table>
+</table>
+<elem key="cipher preference">client</elem>
+</table>
+<elem key="least strength">A</elem>
+</script><script id="http-title" output="Apache2 Ubuntu Default Page: It works"><elem key="title">Apache2 Ubuntu Default Page: It works</elem>
+</script><script id="http-server-header" output="Apache/2.4.58 (Ubuntu)"><elem>Apache/2.4.58 (Ubuntu)</elem>
+</script><script id="ssl-cert" output="Subject: commonName=hhte.hensoldt.net&#xa;Subject Alternative Name: DNS:hhte.hensoldt.net, DNS:www.hhte.hensoldt.net&#xa;Issuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB&#xa;Public Key type: rsa&#xa;Public Key bits: 4096&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2025-11-14T00:00:00&#xa;Not valid after:  2026-11-14T23:59:59&#xa;MD5:     8a82 ac1c 438c 67f9 6db3 ae9a 2f59 feb7&#xa;SHA-1:   6620 736c 8a13 d221 bf03 9c4b 5afc 4b96 be07 c8d7&#xa;SHA-256: b687 ffb1 469b e6c4 6860 9acd 3df0 ed39 84df 7438 1c8c 9769 ce26 abf6 1d50 eb02"><table key="subject">
+<elem key="commonName">hhte.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Sectigo Public Server Authentication CA DV R36</elem>
+<elem key="countryName">GB</elem>
+<elem key="organizationName">Sectigo Limited</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">A9BCBA59251A567F70FF725C1488F47A269CCAF682642C472E2CAF159AA5E53D0521B77031E5070B20FCE5C69544E628DCEA172FC3944551401EC345E315AFD33187971DC4BCD7A3893558BABAAED20562C5B0F207BB2BC8837B8C1DD216FEF7349454C1C94672D1D83E8A0FFF48418925CC380ED3F4DFF3833DA98ED2EAD726427F77287AC9E1DE13F3E3CCA6862CA49F82850F6C2323821E8C5027DD8D77816E5E5D03982329FB96D67AAB16D6572B637C3C4333573E29E00CDBD903A1752C0FA17E91E62930F876DBADA337C72FD65320B8D183F6CFBAB96FC6566D3709E84A48FEB179CECA82E63783D0E9AD0BF233C0BBA86A0200A62DC13DEF9A398CD3C97CA9469389C19647CC4FEF0747CA9453EA5A8180F9D8D781CC95CABAE84DB8DED05C3C0FD99F252D83E2B5E0D58DD23F30A357157CE7A6A3A46F36113FAF367DE5CE730416F2BC867113FD03AA74E64E5DCF17E4FE152BC8F85B9635C8B893447390A92E5ACA09B4FDAEDF72E33599E3139B043C7656552892C5489C8CEFE33B7A5B0E963F60CB4880F56E559AA86A3C036F3959556FAC7F50AFFEB6C34D21095B28C2DAB736E8E4A099D722D20E7CEB7578EB70CC834B8D77F08E6E50CB29CF6318708319B3D48ACBEF2AF7F6AC56964BE128C3AEC570DAA4DAA56ED9F7CFC3F1D8654D25966A947AA6CD61E55812AEC24C2C28808450E44F0261D622A1AF</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">68:C0:12:16:18:0E:AF:CE:F6:87:A6:32:57:A3:46:51:5D:CB:07:27</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">15:41:CD:0C:7C:5F:71:27:73:7C:AD:94:C1:79:B8:98:5D:A7:EC:AE</elem>
+</table>
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 1.3.6.1.4.1.6449.1.2.2.7&#xa;  CPS: https://sectigo.com/CPS&#xa;Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVR36.crt&#xa;OCSP - URI:http://ocsp.sectigo.com</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:hhte.hensoldt.net, DNS:www.hhte.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : D8:09:55:3B:94:4F:7A:FF:C8:16:19:6F:94:4F:85:AB:&#xa;                B0:F8:FC:5E:87:55:26:0F:15:D1:2E:72:BB:45:4B:14&#xa;    Timestamp : Nov 14 21:29:10.822 2025 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:20:0C:44:06:44:95:B6:4F:3A:72:B9:F7:42:&#xa;                88:D1:F5:AB:DF:4D:15:91:CE:A6:AC:DA:95:C7:1D:1F:&#xa;                9F:72:DB:E1:02:21:00:AD:64:93:EF:6A:81:C3:51:07:&#xa;                87:01:B8:98:A8:1A:38:46:BD:14:1B:A2:FA:7C:AE:A9:&#xa;                84:3D:48:E0:8C:9A:5B&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : AF:67:88:3B:57:B0:4E:DD:8F:A6:D9:7E:F6:2E:A8:EB:&#xa;                81:0A:C7:71:60:F0:24:5E:55:D6:0C:2F:E7:85:87:3A&#xa;    Timestamp : Nov 14 21:29:10.914 2025 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:20:2E:20:4A:E4:83:CA:84:EE:EA:1A:E0:DD:&#xa;                3C:05:D0:B0:3E:43:A9:CA:13:A4:91:98:6C:34:35:8D:&#xa;                60:EF:0D:96:02:21:00:8E:8D:0C:D7:7E:79:ED:03:09:&#xa;                6A:27:D5:B4:10:B6:39:34:6B:C5:25:0C:EC:3E:B0:2C:&#xa;                9D:FB:3B:31:7A:75:16&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : AC:AB:30:70:6C:EB:EC:84:31:F4:13:D2:F4:91:5F:11:&#xa;                1E:42:24:43:B1:F2:A6:8C:4F:3C:2B:3B:A7:1E:02:C3&#xa;    Timestamp : Nov 14 21:29:10.717 2025 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:44:02:20:4D:DF:92:79:3B:E0:3B:EB:7E:73:69:0B:&#xa;                3C:99:E0:9C:AD:51:DE:E6:DE:FE:41:88:23:FC:46:1B:&#xa;                EB:6B:85:34:02:20:01:A5:57:02:6D:BD:C2:2B:DB:34:&#xa;                67:2D:CD:48:11:29:11:FA:D7:19:AD:E5:D9:FE:20:5C:&#xa;                D4:C4:1F:93:8E:2C</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2025-11-14T00:00:00</elem>
+<elem key="notAfter">2026-11-14T23:59:59</elem>
+</table>
+<elem key="md5">8a82ac1c438c67f96db3ae9a2f59feb7</elem>
+<elem key="sha1">6620736c8a13d221bf039c4b5afc4b96be07c8d7</elem>
+<elem key="sha256">b687ffb1469be6c468609acd3df0ed3984df74381c8c9769ce26abf61d50eb02</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIHiDCCBfCgAwIBAgIRAK2ZgvuJHxtPb9dgYXS95mgwDQYJKoZIhvcNAQELBQAw&#xa;YDELMAkGA1UEBhMCR0IxGDAWBgNVBAoTD1NlY3RpZ28gTGltaXRlZDE3MDUGA1UE&#xa;AxMuU2VjdGlnbyBQdWJsaWMgU2VydmVyIEF1dGhlbnRpY2F0aW9uIENBIERWIFIz&#xa;NjAeFw0yNTExMTQwMDAwMDBaFw0yNjExMTQyMzU5NTlaMBwxGjAYBgNVBAMTEWho&#xa;dGUuaGVuc29sZHQubmV0MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA&#xa;qby6WSUaVn9w/3JcFIj0eiacyvaCZCxHLiyvFZql5T0FIbdwMeUHCyD85caVROYo&#xa;3OoXL8OURVFAHsNF4xWv0zGHlx3EvNejiTVYurqu0gVixbDyB7sryIN7jB3SFv73&#xa;NJRUwclGctHYPooP/0hBiSXMOA7T9N/zgz2pjtLq1yZCf3coesnh3hPz48ymhiyk&#xa;n4KFD2wjI4IejFAn3Y13gW5eXQOYIyn7ltZ6qxbWVytjfDxDM1c+KeAM29kDoXUs&#xa;D6F+keYpMPh2262jN8cv1lMguNGD9s+6uW/GVm03CehKSP6xec7KguY3g9DprQvy&#xa;M8C7qGoCAKYtwT3vmjmM08l8qUaTicGWR8xP7wdHypRT6lqBgPnY14HMlcq66E24&#xa;3tBcPA/ZnyUtg+K14NWN0j8wo1cVfOemo6RvNhE/rzZ95c5zBBbyvIZxE/0DqnTm&#xa;Tl3PF+T+FSvI+FuWNci4k0RzkKkuWsoJtP2u33LjNZnjE5sEPHZWVSiSxUicjO/j&#xa;O3pbDpY/YMtIgPVuVZqoajwDbzlZVW+sf1Cv/rbDTSEJWyjC2rc26OSgmdci0g58&#xa;63V463DMg0uNd/COblDLKc9jGHCDGbPUisvvKvf2rFaWS+Eow67FcNqk2qVu2ffP&#xa;w/HYZU0llmqUeqbNYeVYEq7CTCwogIRQ5E8CYdYioa8CAwEAAaOCAv8wggL7MB8G&#xa;A1UdIwQYMBaAFGjAEhYYDq/O9oemMlejRlFdywcnMB0GA1UdDgQWBBQVQc0MfF9x&#xa;J3N8rZTBebiYXafsrjAOBgNVHQ8BAf8EBAMCBaAwDAYDVR0TAQH/BAIwADATBgNV&#xa;HSUEDDAKBggrBgEFBQcDATBJBgNVHSAEQjBAMDQGCysGAQQBsjEBAgIHMCUwIwYI&#xa;KwYBBQUHAgEWF2h0dHBzOi8vc2VjdGlnby5jb20vQ1BTMAgGBmeBDAECATCBhAYI&#xa;KwYBBQUHAQEEeDB2ME8GCCsGAQUFBzAChkNodHRwOi8vY3J0LnNlY3RpZ28uY29t&#xa;L1NlY3RpZ29QdWJsaWNTZXJ2ZXJBdXRoZW50aWNhdGlvbkNBRFZSMzYuY3J0MCMG&#xa;CCsGAQUFBzABhhdodHRwOi8vb2NzcC5zZWN0aWdvLmNvbTAzBgNVHREELDAqghFo&#xa;aHRlLmhlbnNvbGR0Lm5ldIIVd3d3LmhodGUuaGVuc29sZHQubmV0MIIBfQYKKwYB&#xa;BAHWeQIEAgSCAW0EggFpAWcAdgDYCVU7lE96/8gWGW+UT4WrsPj8XodVJg8V0S5y&#xa;u0VLFAAAAZqERa+mAAAEAwBHMEUCIAxEBkSVtk86crn3QojR9avfTRWRzqas2pXH&#xa;HR+fctvhAiEArWST72qBw1EHhwG4mKgaOEa9FBui+nyuqYQ9SOCMmlsAdgCvZ4g7&#xa;V7BO3Y+m2X72LqjrgQrHcWDwJF5V1gwv54WHOgAAAZqERbACAAAEAwBHMEUCIC4g&#xa;SuSDyoTu6hrg3TwF0LA+Q6nKE6SRmGw0NY1g7w2WAiEAjo0M13557QMJaifVtBC2&#xa;OTRrxSUM7D6wLJ37OzF6dRYAdQCsqzBwbOvshDH0E9L0kV8RHkIkQ7HypoxPPCs7&#xa;px4CwwAAAZqERa89AAAEAwBGMEQCIE3fknk74DvrfnNpCzyZ4JytUd7m3v5BiCP8&#xa;Rhvra4U0AiABpVcCbb3CK9s0Zy3NSBEpEfrXGa3l2f4gXNTEH5OOLDANBgkqhkiG&#xa;9w0BAQsFAAOCAYEAUL+JecTUVaph5o7wz5+HhqTv2hCP2EG4UjpRrXfqc0W2F4gW&#xa;j1YPbAozWjmaNTN8HA5AvYwVzTe3/Bf1LQWC3aWhjWYyOclC363jRoqMIPyqjLW3&#xa;QzOZUT9pzcbCUvZskK4mrHOAKc5It2QfAe+ggOnT6RevbiY8SuhROeXE6MZjHW/X&#xa;9LIoh1Ee4vmymqWkvegPzd4IqM/7Y7L5PHiP0P7PTxY6T31KhHvqebsE2cBgjDUx&#xa;TMZw0dGjDByxPSySqFWcgE/k36HggfzXEUxIBJ4Su6Q2IpEgidxzpXVPGLkMuVZ7&#xa;mTRbQ4XmHeK3UZLdGmpcX6tX0B7H1NNpDn6yt5m1Wy444PyFl1EtQ3NO1lZ+n1Ya&#xa;IGgyxbUgM7fAcHSauE/Nl6CA3YCf0lR7mKV4z0F4ovPU0B2Jj9KtJhlu35fD44SP&#xa;rss1B46AYeSa5dujAJ3Rs7Q4Ha6KRve99kqDfendJbZ6iYSqBFb9aITdTK0Xb3O8&#xa;K4bKvb8WvNaYBbCQ&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="vulners" output="&#xa;  cpe:/a:apache:http_server:2.4.58: &#xa;    &#x9;MEND:CVE-2026-59797&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-59797&#xa;    &#x9;MEND:CVE-2026-57941&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-57941&#xa;    &#x9;MEND:CVE-2026-56154&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-56154&#xa;    &#x9;MEND:CVE-2026-44631&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-44631&#xa;    &#x9;MEND:CVE-2026-29167&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-29167&#xa;    &#x9;MEND:CVE-2026-119618&#x9;9.8&#x9;https://vulners.com/mend/MEND:CVE-2026-119618&#xa;    &#x9;CVE-2026-59797&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-59797&#xa;    &#x9;CVE-2026-57941&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-57941&#xa;    &#x9;CVE-2026-56154&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-56154&#xa;    &#x9;CVE-2026-44631&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-44631&#xa;    &#x9;CVE-2026-29167&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-29167&#xa;    &#x9;CVE-2026-28780&#x9;9.8&#x9;https://vulners.com/cve/CVE-2026-28780&#xa;    &#x9;CVE-2024-38476&#x9;9.8&#x9;https://vulners.com/cve/CVE-2024-38476&#xa;    &#x9;CVE-2024-38474&#x9;9.8&#x9;https://vulners.com/cve/CVE-2024-38474&#xa;    &#x9;CNVD-2024-36391&#x9;9.8&#x9;https://vulners.com/cnvd/CNVD-2024-36391&#xa;    &#x9;CNVD-2024-36388&#x9;9.8&#x9;https://vulners.com/cnvd/CNVD-2024-36388&#xa;    &#x9;MEND:CVE-2025-23048&#x9;9.3&#x9;https://vulners.com/mend/MEND:CVE-2025-23048&#xa;    &#x9;MEND:CVE-2026-73636&#x9;9.2&#x9;https://vulners.com/mend/MEND:CVE-2026-73636&#xa;    &#x9;PACKETSTORM:213257&#x9;9.1&#x9;https://vulners.com/packetstorm/PACKETSTORM:213257&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-42535&#x9;9.1&#x9;https://vulners.com/mend/MEND:CVE-2026-42535&#xa;    &#x9;MEND:CVE-2025-49812&#x9;9.1&#x9;https://vulners.com/mend/MEND:CVE-2025-49812&#xa;    &#x9;KS:SCANNER-HTTP-CVE_2024_38475_DETECT&#x9;9.1&#x9;https://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2024_38475_DETECT&#x9;*EXPLOIT*&#xa;    &#x9;FD2EE3A5-BAEA-5845-BA35-E6889992214F&#x9;9.1&#x9;https://vulners.com/githubexploit/FD2EE3A5-BAEA-5845-BA35-E6889992214F&#x9;*EXPLOIT*&#xa;    &#x9;FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7&#x9;9.1&#x9;https://vulners.com/githubexploit/FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7&#x9;*EXPLOIT*&#xa;    &#x9;E606D7F4-5FA2-5907-B30E-367D6FFECD89&#x9;9.1&#x9;https://vulners.com/githubexploit/E606D7F4-5FA2-5907-B30E-367D6FFECD89&#x9;*EXPLOIT*&#xa;    &#x9;D8A19443-2A37-5592-8955-F614504AAF45&#x9;9.1&#x9;https://vulners.com/githubexploit/D8A19443-2A37-5592-8955-F614504AAF45&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-89282&#x9;9.1&#x9;https://vulners.com/cve/CVE-2026-89282&#xa;    &#x9;CVE-2026-42535&#x9;9.1&#x9;https://vulners.com/cve/CVE-2026-42535&#xa;    &#x9;CVE-2025-23048&#x9;9.1&#x9;https://vulners.com/cve/CVE-2025-23048&#xa;    &#x9;CVE-2024-40898&#x9;9.1&#x9;https://vulners.com/cve/CVE-2024-40898&#xa;    &#x9;CVE-2024-38475&#x9;9.1&#x9;https://vulners.com/cve/CVE-2024-38475&#xa;    &#x9;CNVD-2025-16610&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2025-16610&#xa;    &#x9;CNVD-2024-36387&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2024-36387&#xa;    &#x9;CNVD-2024-33814&#x9;9.1&#x9;https://vulners.com/cnvd/CNVD-2024-33814&#xa;    &#x9;B5E74010-A082-5ECE-AB37-623A5B33FE7D&#x9;9.1&#x9;https://vulners.com/githubexploit/B5E74010-A082-5ECE-AB37-623A5B33FE7D&#x9;*EXPLOIT*&#xa;    &#x9;704E98B8-3443-5ACE-B86E-C5DB7C712E71&#x9;9.1&#x9;https://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71&#x9;*EXPLOIT*&#xa;    &#x9;5418A85B-F4B7-5BBD-B106-0800AC961C7A&#x9;9.1&#x9;https://vulners.com/githubexploit/5418A85B-F4B7-5BBD-B106-0800AC961C7A&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-93546&#x9;8.8&#x9;https://vulners.com/mend/MEND:CVE-2026-93546&#xa;    &#x9;MEND:CVE-2026-24072&#x9;8.8&#x9;https://vulners.com/mend/MEND:CVE-2026-24072&#xa;    &#x9;CVE-2026-93546&#x9;8.8&#x9;https://vulners.com/cve/CVE-2026-93546&#xa;    &#x9;CVE-2026-24072&#x9;8.8&#x9;https://vulners.com/cve/CVE-2026-24072&#xa;    &#x9;40379BCA-07F4-5401-B618-4640793D350D&#x9;8.8&#x9;https://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-63718&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63718&#xa;    &#x9;MEND:CVE-2026-63686&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63686&#xa;    &#x9;MEND:CVE-2026-63292&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63292&#xa;    &#x9;MEND:CVE-2026-63045&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-63045&#xa;    &#x9;MEND:CVE-2026-59685&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-59685&#xa;    &#x9;MEND:CVE-2026-56153&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-56153&#xa;    &#x9;MEND:CVE-2026-49975&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-49975&#xa;    &#x9;MEND:CVE-2026-48005&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-48005&#xa;    &#x9;MEND:CVE-2026-47360&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-47360&#xa;    &#x9;MEND:CVE-2026-46729&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-46729&#xa;    &#x9;MEND:CVE-2026-42536&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-42536&#xa;    &#x9;MEND:CVE-2026-34356&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34356&#xa;    &#x9;MEND:CVE-2026-34355&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34355&#xa;    &#x9;MEND:CVE-2026-34059&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-34059&#xa;    &#x9;MEND:CVE-2026-29169&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-29169&#xa;    &#x9;MEND:CVE-2026-106023&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2026-106023&#xa;    &#x9;MEND:CVE-2025-59775&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-59775&#xa;    &#x9;MEND:CVE-2025-58098&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-58098&#xa;    &#x9;MEND:CVE-2025-55753&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-55753&#xa;    &#x9;MEND:CVE-2025-53020&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-53020&#xa;    &#x9;MEND:CVE-2025-49630&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2025-49630&#xa;    &#x9;MEND:CVE-2024-47252&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-47252&#xa;    &#x9;MEND:CVE-2024-43204&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-43204&#xa;    &#x9;MEND:CVE-2024-42516&#x9;8.7&#x9;https://vulners.com/mend/MEND:CVE-2024-42516&#xa;    &#x9;CVE-2026-89281&#x9;8.4&#x9;https://vulners.com/cve/CVE-2026-89281&#xa;    &#x9;CVE-2025-58098&#x9;8.3&#x9;https://vulners.com/cve/CVE-2025-58098&#xa;    &#x9;B0A9E5E8-7CCC-5984-9922-A89F11D6BF38&#x9;8.2&#x9;https://vulners.com/githubexploit/B0A9E5E8-7CCC-5984-9922-A89F11D6BF38&#x9;*EXPLOIT*&#xa;    &#x9;MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-&#x9;8.1&#x9;https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-73636&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-73636&#xa;    &#x9;CVE-2026-119618&#x9;8.1&#x9;https://vulners.com/cve/CVE-2026-119618&#xa;    &#x9;CVE-2024-38473&#x9;8.1&#x9;https://vulners.com/cve/CVE-2024-38473&#xa;    &#x9;5DED1A23-2805-5B2B-B650-BA9D9814F5ED&#x9;8.1&#x9;https://vulners.com/githubexploit/5DED1A23-2805-5B2B-B650-BA9D9814F5ED&#x9;*EXPLOIT*&#xa;    &#x9;23079A70-8B37-56D2-9D37-F638EBF7F8B5&#x9;8.1&#x9;https://vulners.com/githubexploit/23079A70-8B37-56D2-9D37-F638EBF7F8B5&#x9;*EXPLOIT*&#xa;    &#x9;1DAYEXPLOIT:CVE-2026-119618&#x9;8.1&#x9;https://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-119618&#x9;*EXPLOIT*&#xa;    &#x9;1091F577-AFBB-56D8-BB05-09C354112354&#x9;8.1&#x9;https://vulners.com/githubexploit/1091F577-AFBB-56D8-BB05-09C354112354&#x9;*EXPLOIT*&#xa;    &#x9;SSV:99857&#x9;7.5&#x9;https://vulners.com/seebug/SSV:99857&#x9;*EXPLOIT*&#xa;    &#x9;EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7&#x9;7.5&#x9;https://vulners.com/githubexploit/EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-63718&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63718&#xa;    &#x9;CVE-2026-63686&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63686&#xa;    &#x9;CVE-2026-63292&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63292&#xa;    &#x9;CVE-2026-63045&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-63045&#xa;    &#x9;CVE-2026-59685&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-59685&#xa;    &#x9;CVE-2026-56449&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-56449&#xa;    &#x9;CVE-2026-56153&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-56153&#xa;    &#x9;CVE-2026-49975&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-49975&#xa;    &#x9;CVE-2026-48005&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-48005&#xa;    &#x9;CVE-2026-46729&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-46729&#xa;    &#x9;CVE-2026-42536&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-42536&#xa;    &#x9;CVE-2026-34356&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34356&#xa;    &#x9;CVE-2026-34355&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34355&#xa;    &#x9;CVE-2026-34059&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-34059&#xa;    &#x9;CVE-2026-29169&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-29169&#xa;    &#x9;CVE-2025-59775&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-59775&#xa;    &#x9;CVE-2025-55753&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-55753&#xa;    &#x9;CVE-2025-53020&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-53020&#xa;    &#x9;CVE-2025-49630&#x9;7.5&#x9;https://vulners.com/cve/CVE-2025-49630&#xa;    &#x9;CVE-2024-47252&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-47252&#xa;    &#x9;CVE-2024-43394&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-43394&#xa;    &#x9;CVE-2024-43204&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-43204&#xa;    &#x9;CVE-2024-42516&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-42516&#xa;    &#x9;CVE-2024-39573&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-39573&#xa;    &#x9;CVE-2024-38477&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-38477&#xa;    &#x9;CVE-2024-38472&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-38472&#xa;    &#x9;CVE-2024-27316&#x9;7.5&#x9;https://vulners.com/cve/CVE-2024-27316&#xa;    &#x9;CNVD-2025-30837&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-30837&#xa;    &#x9;CNVD-2025-30836&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-30836&#xa;    &#x9;CNVD-2025-16614&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16614&#xa;    &#x9;CNVD-2025-16613&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16613&#xa;    &#x9;CNVD-2025-16612&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16612&#xa;    &#x9;CNVD-2025-16609&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16609&#xa;    &#x9;CNVD-2025-16608&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16608&#xa;    &#x9;CNVD-2025-16603&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2025-16603&#xa;    &#x9;CNVD-2024-36393&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36393&#xa;    &#x9;CNVD-2024-36390&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36390&#xa;    &#x9;CNVD-2024-36389&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-36389&#xa;    &#x9;CNVD-2024-20839&#x9;7.5&#x9;https://vulners.com/cnvd/CNVD-2024-20839&#xa;    &#x9;CDC791CD-A414-5ABE-A897-7CFA3C2D3D29&#x9;7.5&#x9;https://vulners.com/githubexploit/CDC791CD-A414-5ABE-A897-7CFA3C2D3D29&#x9;*EXPLOIT*&#xa;    &#x9;C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A&#x9;7.5&#x9;https://vulners.com/githubexploit/C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A&#x9;*EXPLOIT*&#xa;    &#x9;BE6C2010-8382-5684-89A9-1FC6031EC6EC&#x9;7.5&#x9;https://vulners.com/sploithound/BE6C2010-8382-5684-89A9-1FC6031EC6EC&#x9;*EXPLOIT*&#xa;    &#x9;A5675239-3520-5F86-A975-8C0FBB77C2A9&#x9;7.5&#x9;https://vulners.com/githubexploit/A5675239-3520-5F86-A975-8C0FBB77C2A9&#x9;*EXPLOIT*&#xa;    &#x9;92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9&#x9;7.5&#x9;https://vulners.com/githubexploit/92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9&#x9;*EXPLOIT*&#xa;    &#x9;8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4&#x9;7.5&#x9;https://vulners.com/githubexploit/8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4&#x9;*EXPLOIT*&#xa;    &#x9;870911BF-5AC6-5253-9C61-EEB55CC505CC&#x9;7.5&#x9;https://vulners.com/githubexploit/870911BF-5AC6-5253-9C61-EEB55CC505CC&#x9;*EXPLOIT*&#xa;    &#x9;83A428C4-BFA1-573B-A05F-7E0A55E119C5&#x9;7.5&#x9;https://vulners.com/githubexploit/83A428C4-BFA1-573B-A05F-7E0A55E119C5&#x9;*EXPLOIT*&#xa;    &#x9;742112F7-4755-5E94-8DD2-899160B59E5E&#x9;7.5&#x9;https://vulners.com/githubexploit/742112F7-4755-5E94-8DD2-899160B59E5E&#x9;*EXPLOIT*&#xa;    &#x9;5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085&#x9;7.5&#x9;https://vulners.com/githubexploit/5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085&#x9;*EXPLOIT*&#xa;    &#x9;4B051C78-13E6-52F9-A39E-4C7E49ACB51A&#x9;7.5&#x9;https://vulners.com/githubexploit/4B051C78-13E6-52F9-A39E-4C7E49ACB51A&#x9;*EXPLOIT*&#xa;    &#x9;45D138AD-BEC6-552A-91EA-8816914CA7F4&#x9;7.5&#x9;https://vulners.com/githubexploit/45D138AD-BEC6-552A-91EA-8816914CA7F4&#x9;*EXPLOIT*&#xa;    &#x9;2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614&#x9;7.5&#x9;https://vulners.com/githubexploit/2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614&#x9;*EXPLOIT*&#xa;    &#x9;238D27D0-2B6D-59DE-B1AC-12B79D1C507C&#x9;7.5&#x9;https://vulners.com/githubexploit/238D27D0-2B6D-59DE-B1AC-12B79D1C507C&#x9;*EXPLOIT*&#xa;    &#x9;0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8&#x9;7.5&#x9;https://vulners.com/githubexploit/0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2025-49812&#x9;7.4&#x9;https://vulners.com/cve/CVE-2025-49812&#xa;    &#x9;B4DBC08B-FD86-5033-9708-4924C993CEDA&#x9;7.4&#x9;https://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA&#x9;*EXPLOIT*&#xa;    &#x9;MEND:CVE-2026-73637&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-73637&#xa;    &#x9;MEND:CVE-2026-48913&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-48913&#xa;    &#x9;MEND:CVE-2026-44186&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-44186&#xa;    &#x9;MEND:CVE-2026-44185&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-44185&#xa;    &#x9;MEND:CVE-2026-29168&#x9;7.3&#x9;https://vulners.com/mend/MEND:CVE-2026-29168&#xa;    &#x9;CVE-2026-73637&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-73637&#xa;    &#x9;CVE-2026-48913&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-48913&#xa;    &#x9;CVE-2026-44186&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-44186&#xa;    &#x9;CVE-2026-44185&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-44185&#xa;    &#x9;CVE-2026-29168&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-29168&#xa;    &#x9;CVE-2023-38709&#x9;7.3&#x9;https://vulners.com/cve/CVE-2023-38709&#xa;    &#x9;CNVD-2024-36395&#x9;7.3&#x9;https://vulners.com/cnvd/CNVD-2024-36395&#xa;    &#x9;MEND:CVE-2026-79768&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-79768&#xa;    &#x9;MEND:CVE-2026-58415&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-58415&#xa;    &#x9;MEND:CVE-2026-43951&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-43951&#xa;    &#x9;MEND:CVE-2026-34032&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-34032&#xa;    &#x9;MEND:CVE-2026-33857&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33857&#xa;    &#x9;MEND:CVE-2026-33523&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33523&#xa;    &#x9;MEND:CVE-2026-33007&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2026-33007&#xa;    &#x9;MEND:CVE-2025-65082&#x9;6.9&#x9;https://vulners.com/mend/MEND:CVE-2025-65082&#xa;    &#x9;MEND:CVE-2026-44119&#x9;6.8&#x9;https://vulners.com/mend/MEND:CVE-2026-44119&#xa;    &#x9;CVE-2026-43951&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-43951&#xa;    &#x9;CVE-2026-33523&#x9;6.5&#x9;https://vulners.com/cve/CVE-2026-33523&#xa;    &#x9;CVE-2025-65082&#x9;6.5&#x9;https://vulners.com/cve/CVE-2025-65082&#xa;    &#x9;CNVD-2025-30833&#x9;6.5&#x9;https://vulners.com/cnvd/CNVD-2025-30833&#xa;    &#x9;MEND:CVE-2026-33006&#x9;6.3&#x9;https://vulners.com/mend/MEND:CVE-2026-33006&#xa;    &#x9;CVE-2024-24795&#x9;6.3&#x9;https://vulners.com/cve/CVE-2024-24795&#xa;    &#x9;CNVD-2024-36394&#x9;6.3&#x9;https://vulners.com/cnvd/CNVD-2024-36394&#xa;    &#x9;MEND:CVE-2026-29170&#x9;6.1&#x9;https://vulners.com/mend/MEND:CVE-2026-29170&#xa;    &#x9;CVE-2026-29170&#x9;6.1&#x9;https://vulners.com/cve/CVE-2026-29170&#xa;    &#x9;CVE-2026-44119&#x9;5.5&#x9;https://vulners.com/cve/CVE-2026-44119&#xa;    &#x9;MEND:CVE-2025-66200&#x9;5.4&#x9;https://vulners.com/mend/MEND:CVE-2025-66200&#xa;    &#x9;CVE-2025-66200&#x9;5.4&#x9;https://vulners.com/cve/CVE-2025-66200&#xa;    &#x9;CVE-2024-36387&#x9;5.4&#x9;https://vulners.com/cve/CVE-2024-36387&#xa;    &#x9;CNVD-2025-30835&#x9;5.4&#x9;https://vulners.com/cnvd/CNVD-2025-30835&#xa;    &#x9;CNVD-2024-36392&#x9;5.4&#x9;https://vulners.com/cnvd/CNVD-2024-36392&#xa;    &#x9;MEND:CVE-2026-42528&#x9;5.3&#x9;https://vulners.com/mend/MEND:CVE-2026-42528&#xa;    &#x9;CVE-2026-79768&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-79768&#xa;    &#x9;CVE-2026-58415&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-58415&#xa;    &#x9;CVE-2026-34032&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-34032&#xa;    &#x9;CVE-2026-33857&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-33857&#xa;    &#x9;CVE-2026-33007&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-33007&#xa;    &#x9;EA6ADD14-D80B-5DC2-9991-1F9663E2D09F&#x9;4.8&#x9;https://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-33006&#x9;4.8&#x9;https://vulners.com/cve/CVE-2026-33006&#xa;    &#x9;CVE-2026-42528&#x9;4.3&#x9;https://vulners.com/cve/CVE-2026-42528&#xa;    &#x9;CVE-2026-42356&#x9;3.7&#x9;https://vulners.com/cve/CVE-2026-42356&#xa;    &#x9;CDF59E85-8B42-5073-A637-B11580C962DE&#x9;3.7&#x9;https://vulners.com/githubexploit/CDF59E85-8B42-5073-A637-B11580C962DE&#x9;*EXPLOIT*&#xa;    &#x9;GHSA-XM48-VPF9-PGMX&#x9;0.0&#x9;https://vulners.com/github/GHSA-XM48-VPF9-PGMX&#xa;    &#x9;F68B3E37-7029-5959-8AC3-B623213F0060&#x9;0.0&#x9;https://vulners.com/githubexploit/F68B3E37-7029-5959-8AC3-B623213F0060&#x9;*EXPLOIT*&#xa;    &#x9;EF452BBF-C73D-5440-950F-45BF5BF154BD&#x9;0.0&#x9;https://vulners.com/githubexploit/EF452BBF-C73D-5440-950F-45BF5BF154BD&#x9;*EXPLOIT*&#xa;    &#x9;E916291A-9600-55AA-A02C-F5B6868AEE45&#x9;0.0&#x9;https://vulners.com/githubexploit/E916291A-9600-55AA-A02C-F5B6868AEE45&#x9;*EXPLOIT*&#xa;    &#x9;E79A6741-30BC-5E5C-AAA5-B3FB5F378916&#x9;0.0&#x9;https://vulners.com/githubexploit/E79A6741-30BC-5E5C-AAA5-B3FB5F378916&#x9;*EXPLOIT*&#xa;    &#x9;CCD67050-25F8-5CF4-9427-A10B0780D131&#x9;0.0&#x9;https://vulners.com/githubexploit/CCD67050-25F8-5CF4-9427-A10B0780D131&#x9;*EXPLOIT*&#xa;    &#x9;C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4&#x9;0.0&#x9;https://vulners.com/githubexploit/C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4&#x9;*EXPLOIT*&#xa;    &#x9;9BBE0311-663E-59D6-9070-273BE6CADABE&#x9;0.0&#x9;https://vulners.com/githubexploit/9BBE0311-663E-59D6-9070-273BE6CADABE&#x9;*EXPLOIT*&#xa;    &#x9;7A49EA55-EA79-51CB-BA97-DBF3C05CF885&#x9;0.0&#x9;https://vulners.com/githubexploit/7A49EA55-EA79-51CB-BA97-DBF3C05CF885&#x9;*EXPLOIT*&#xa;    &#x9;75628651-35E8-58D7-B3E0-F41FEBE82433&#x9;0.0&#x9;https://vulners.com/githubexploit/75628651-35E8-58D7-B3E0-F41FEBE82433&#x9;*EXPLOIT*&#xa;    &#x9;74A7BA4E-D496-587B-A72A-FA0BE663F994&#x9;0.0&#x9;https://vulners.com/githubexploit/74A7BA4E-D496-587B-A72A-FA0BE663F994&#x9;*EXPLOIT*&#xa;    &#x9;5E84C426-E374-5A47-AEDC-37EE818778BB&#x9;0.0&#x9;https://vulners.com/githubexploit/5E84C426-E374-5A47-AEDC-37EE818778BB&#x9;*EXPLOIT*&#xa;    &#x9;4E732919-19F8-57FA-900F-B41B2A62CC18&#x9;0.0&#x9;https://vulners.com/githubexploit/4E732919-19F8-57FA-900F-B41B2A62CC18&#x9;*EXPLOIT*&#xa;    &#x9;483C81F1-40D0-50DF-9A46-DD1A51EBC272&#x9;0.0&#x9;https://vulners.com/githubexploit/483C81F1-40D0-50DF-9A46-DD1A51EBC272&#x9;*EXPLOIT*&#xa;    &#x9;1309D7B1-FB86-50BB-9D65-9C4636E7DD11&#x9;0.0&#x9;https://vulners.com/githubexploit/1309D7B1-FB86-50BB-9D65-9C4636E7DD11&#x9;*EXPLOIT*&#xa;    &#x9;053811C3-D263-581A-988E-2D2E8ACFAD4F&#x9;0.0&#x9;https://vulners.com/githubexploit/053811C3-D263-581A-988E-2D2E8ACFAD4F&#x9;*EXPLOIT*"><table key="cpe:/a:apache:http_server:2.4.58">
+<table>
+<elem key="id">MEND:CVE-2026-59797</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-57941</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-56154</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44631</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29167</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-119618</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59797</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-57941</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56154</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44631</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29167</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-28780</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38476</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38474</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36391</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36388</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-23048</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-73636</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.2</elem>
+</table>
+<table>
+<elem key="id">PACKETSTORM:213257</elem>
+<elem key="type">packetstorm</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42535</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-49812</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">KS:SCANNER-HTTP-CVE_2024_38475_DETECT</elem>
+<elem key="type">kittysploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">FD2EE3A5-BAEA-5845-BA35-E6889992214F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">E606D7F4-5FA2-5907-B30E-367D6FFECD89</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">D8A19443-2A37-5592-8955-F614504AAF45</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-89282</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42535</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-23048</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-40898</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38475</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16610</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36387</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-33814</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">B5E74010-A082-5ECE-AB37-623A5B33FE7D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">704E98B8-3443-5ACE-B86E-C5DB7C712E71</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">5418A85B-F4B7-5BBD-B106-0800AC961C7A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">9.1</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-93546</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-24072</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-93546</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-24072</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">40379BCA-07F4-5401-B618-4640793D350D</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.8</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63718</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63686</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63292</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-63045</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-59685</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-56153</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-49975</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-48005</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-47360</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-46729</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42536</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34356</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34355</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34059</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29169</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-106023</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-59775</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-58098</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-55753</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-53020</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-49630</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-47252</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-43204</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2024-42516</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.7</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-89281</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-58098</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.3</elem>
+</table>
+<table>
+<elem key="id">B0A9E5E8-7CCC-5984-9922-A89F11D6BF38</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.2</elem>
+</table>
+<table>
+<elem key="id">MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-</elem>
+<elem key="type">metasploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73636</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-119618</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38473</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">5DED1A23-2805-5B2B-B650-BA9D9814F5ED</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">23079A70-8B37-56D2-9D37-F638EBF7F8B5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1DAYEXPLOIT:CVE-2026-119618</elem>
+<elem key="type">1dayexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">1091F577-AFBB-56D8-BB05-09C354112354</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">8.1</elem>
+</table>
+<table>
+<elem key="id">SSV:99857</elem>
+<elem key="type">seebug</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63718</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63686</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63292</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-63045</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-59685</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56449</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-56153</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-49975</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-48005</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-46729</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42536</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34356</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34355</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34059</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29169</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-59775</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-55753</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-53020</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-49630</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-47252</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-43394</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-43204</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-42516</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-39573</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38477</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-38472</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-27316</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30837</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30836</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16614</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16613</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16612</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16609</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16608</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-16603</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36393</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36390</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36389</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-20839</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CDC791CD-A414-5ABE-A897-7CFA3C2D3D29</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">BE6C2010-8382-5684-89A9-1FC6031EC6EC</elem>
+<elem key="type">sploithound</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">A5675239-3520-5F86-A975-8C0FBB77C2A9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">870911BF-5AC6-5253-9C61-EEB55CC505CC</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">83A428C4-BFA1-573B-A05F-7E0A55E119C5</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">742112F7-4755-5E94-8DD2-899160B59E5E</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">4B051C78-13E6-52F9-A39E-4C7E49ACB51A</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">45D138AD-BEC6-552A-91EA-8816914CA7F4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">238D27D0-2B6D-59DE-B1AC-12B79D1C507C</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-49812</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.4</elem>
+</table>
+<table>
+<elem key="id">B4DBC08B-FD86-5033-9708-4924C993CEDA</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">7.4</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-73637</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-48913</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44186</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44185</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29168</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-73637</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-48913</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44186</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44185</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29168</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2023-38709</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36395</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">7.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-79768</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-58415</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-43951</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-34032</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33857</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33523</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33007</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-65082</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.9</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-44119</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-43951</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33523</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-65082</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30833</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.5</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-33006</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-24795</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36394</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.3</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-29170</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-29170</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">6.1</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-44119</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.5</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2025-66200</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2025-66200</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CVE-2024-36387</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CNVD-2025-30835</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">CNVD-2024-36392</elem>
+<elem key="type">cnvd</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.4</elem>
+</table>
+<table>
+<elem key="id">MEND:CVE-2026-42528</elem>
+<elem key="type">mend</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-79768</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-58415</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-34032</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33857</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33007</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">5.3</elem>
+</table>
+<table>
+<elem key="id">EA6ADD14-D80B-5DC2-9991-1F9663E2D09F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">4.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-33006</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.8</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42528</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">4.3</elem>
+</table>
+<table>
+<elem key="id">CVE-2026-42356</elem>
+<elem key="type">cve</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">3.7</elem>
+</table>
+<table>
+<elem key="id">CDF59E85-8B42-5073-A637-B11580C962DE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">3.7</elem>
+</table>
+<table>
+<elem key="id">GHSA-XM48-VPF9-PGMX</elem>
+<elem key="type">github</elem>
+<elem key="is_exploit">false</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">F68B3E37-7029-5959-8AC3-B623213F0060</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">EF452BBF-C73D-5440-950F-45BF5BF154BD</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">E916291A-9600-55AA-A02C-F5B6868AEE45</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">E79A6741-30BC-5E5C-AAA5-B3FB5F378916</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">CCD67050-25F8-5CF4-9427-A10B0780D131</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">9BBE0311-663E-59D6-9070-273BE6CADABE</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">7A49EA55-EA79-51CB-BA97-DBF3C05CF885</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">75628651-35E8-58D7-B3E0-F41FEBE82433</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">74A7BA4E-D496-587B-A72A-FA0BE663F994</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">5E84C426-E374-5A47-AEDC-37EE818778BB</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">4E732919-19F8-57FA-900F-B41B2A62CC18</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">483C81F1-40D0-50DF-9A46-DD1A51EBC272</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">1309D7B1-FB86-50BB-9D65-9C4636E7DD11</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+<table>
+<elem key="id">053811C3-D263-581A-988E-2D2E8ACFAD4F</elem>
+<elem key="type">githubexploit</elem>
+<elem key="is_exploit">true</elem>
+<elem key="cvss">0.0</elem>
+</table>
+</table>
+</script></port>
+<port protocol="tcp" portid="5432"><state state="open" reason="syn-ack" reason_ttl="43"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+</ports>
+<times srtt="371066" rttvar="186561" to="1117310"/>
+</host>
+<runstats><finished time="1796811274" timestr="Wed Dec  9 12:14:34 2026" summary="Nmap done at Wed Dec  9 12:14:34 2026; 1 IP address (1 host up) scanned in 71.66 seconds" elapsed="71.66" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

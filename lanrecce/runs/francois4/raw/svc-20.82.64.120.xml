@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 12:07:26 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443,10124 -oX runs/francois4/raw/svc-20.82.64.120.xml 20.82.64.120 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443,10124 -oX runs/francois4/raw/svc-20.82.64.120.xml 20.82.64.120" start="1796810846" startstr="Wed Dec  9 12:07:26 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="443,10124"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796810846" endtime="1796810915"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="20.82.64.120" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="108"/><service name="https" method="table" conf="3"/><script id="ssl-cert" output="Subject: commonName=hensoldtcmg01.hensoldt.net&#xa;Subject Alternative Name: DNS:hensoldtcmg01.hensoldt.net, DNS:www.hensoldtcmg01.hensoldt.net&#xa;Issuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB&#xa;Public Key type: rsa&#xa;Public Key bits: 4096&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-09-11T00:00:00&#xa;Not valid after:  2027-03-17T23:59:59&#xa;MD5:     ee86 d1a6 b6da 70a0 f3a0 d1f7 14bb 1fa0&#xa;SHA-1:   7f66 3964 499f 4645 a99c fe5e 2ade 9e28 19cc 8bde&#xa;SHA-256: a092 a9af eada bb96 49e9 fbe3 38f0 e053 aa5b 5e51 72fa bb79 fd05 e584 78f3 e0c2"><table key="subject">
+<elem key="commonName">hensoldtcmg01.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Sectigo Public Server Authentication CA DV R36</elem>
+<elem key="countryName">GB</elem>
+<elem key="organizationName">Sectigo Limited</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">C580621E7B0D8CEEA5A827657D588FE57029008C0DCDDA50F3D86BD16B0D2BDEF3FB20D9357D33E0E63B1E6BF848749A814AEE3CEAFF4BFCDF84C754584C2F49FDF69E8B8BD33A95D97AF247BA043277A8514E852D32C29BA58F8737EDAD9CD081974BBDCBDEF8D70BFD85FCF26BC6D2894E7E2BEF066A345B40D4BC365744519ED90FBAB9DA12A1F8E7AB60208968CBF5F922F58144D68E630CBC0FDAD65DFB4F538EE545B9B1938695C856E40A0A2515A01DE50B7B681E13E3A2DB06BEC2EB118058281FD3E0EA1EA7466301FD32FB39FCFDBD0951D95F9FCF5CFB8C25351CB5C08D6781E54758696B62937853773ADE4CAA119588EF3736EA5021E10B72552B146A62AE0CE23D613DDE20BB8E2211048F670AA32B467B03ABB093BE7063F2ABDA677925F1B691ACF605432F0C8067769B0E514F8ED09CCB27E6CD49C635345DFC6A1871EE2EF2176A1EEC703753F4D58F711AF9213AA1E60022681CF35231C640509703442FA605500E24BF1E7451ACF0C2DCB0924B4E79671179510416A8E3082AFA34815E2843E4E5DA728DBEAEFDF86F3D0BC72A160F3A03CB095222C914ED8FAF62B12D3B96DB55A59C9D1D38D48CB4C54D87E4E2DE41B7BFC831652EFFB3488C0293081CCD2AB4C8B4E7DA182162CEBF01224D047788EED3E50A8505C926B68E37E7FC5D7019B59608C0D6DD4103106429F247ABD85A761C312FB001</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">68:C0:12:16:18:0E:AF:CE:F6:87:A6:32:57:A3:46:51:5D:CB:07:27</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">59:5A:49:B4:34:82:B3:18:95:89:99:D2:CB:3E:73:5C:BD:91:74:EE</elem>
+</table>
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication, TLS Web Client Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 1.3.6.1.4.1.6449.1.2.2.7&#xa;  CPS: https://sectigo.com/CPS&#xa;Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVR36.crt&#xa;OCSP - URI:http://ocsp.sectigo.com</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:hensoldtcmg01.hensoldt.net, DNS:www.hensoldtcmg01.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:&#xa;                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59&#xa;    Timestamp : Sep 11 19:53:58.645 2026 GMT&#xa;    Extensions: 00:00:05:00:04:1E:14:6C&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:21:00:B5:34:F5:C0:DA:93:7D:9B:62:E0:22:&#xa;                60:81:70:B6:1A:06:CE:58:5A:67:31:4D:BF:1D:37:5E:&#xa;                4A:FA:14:47:D0:02:20:71:C1:C4:03:B0:08:31:E6:F6:&#xa;                59:4B:7C:0B:08:2D:7E:FF:A8:38:27:AA:F4:73:03:93:&#xa;                03:DE:93:95:DF:02:7E&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:&#xa;                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F&#xa;    Timestamp : Sep 11 19:53:58.601 2026 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:46:02:21:00:A5:87:FC:83:FF:5C:59:2B:20:AE:C8:&#xa;                EB:C1:8C:42:FB:FA:7C:13:97:B1:7E:E4:AE:F3:5F:84:&#xa;                DB:54:4D:35:CE:02:21:00:C7:2A:DF:78:8C:42:23:B6:&#xa;                80:08:24:48:8A:21:B3:D3:D6:8C:0B:80:78:37:73:5C:&#xa;                03:91:9B:30:1B:C4:31:54&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : A2:81:00:18:73:4E:17:6E:1D:47:E0:95:40:F3:81:BA:&#xa;                54:66:97:CD:63:A8:43:50:71:6E:B8:09:4E:DA:F1:0D&#xa;    Timestamp : Sep 11 19:53:59.182 2026 GMT&#xa;    Extensions: 00:00:05:00:0C:F5:95:5F&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:46:02:21:00:CD:05:B6:16:46:54:39:54:97:69:21:&#xa;                FA:24:9F:EE:70:EC:26:03:44:FC:50:B3:EB:7F:60:5F:&#xa;                6E:2F:80:1A:6E:02:21:00:E3:C6:10:1F:B6:FE:E2:AF:&#xa;                D1:02:90:A6:05:51:96:F0:AF:43:B1:D1:EE:A5:FF:F4:&#xa;                18:27:15:1E:67:13:1A:2E</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-09-11T00:00:00</elem>
+<elem key="notAfter">2027-03-17T23:59:59</elem>
+</table>
+<elem key="md5">ee86d1a6b6da70a0f3a0d1f714bb1fa0</elem>
+<elem key="sha1">7f663964499f4645a99cfe5e2ade9e2819cc8bde</elem>
+<elem key="sha256">a092a9afeadabb9649e9fbe338f0e053aa5b5e5172fabb79fd05e58478f3e0c2</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIHwDCCBiigAwIBAgIRAKBGG9v7g8D1lZVbj5aHKbUwDQYJKoZIhvcNAQELBQAw&#xa;YDELMAkGA1UEBhMCR0IxGDAWBgNVBAoTD1NlY3RpZ28gTGltaXRlZDE3MDUGA1UE&#xa;AxMuU2VjdGlnbyBQdWJsaWMgU2VydmVyIEF1dGhlbnRpY2F0aW9uIENBIERWIFIz&#xa;NjAeFw0yNjA5MTEwMDAwMDBaFw0yNzAzMTcyMzU5NTlaMCUxIzAhBgNVBAMTGmhl&#xa;bnNvbGR0Y21nMDEuaGVuc29sZHQubmV0MIICIjANBgkqhkiG9w0BAQEFAAOCAg8A&#xa;MIICCgKCAgEAxYBiHnsNjO6lqCdlfViP5XApAIwNzdpQ89hr0WsNK97z+yDZNX0z&#xa;4OY7Hmv4SHSagUruPOr/S/zfhMdUWEwvSf32nouL0zqV2XryR7oEMneoUU6FLTLC&#xa;m6WPhzftrZzQgZdLvcve+NcL/YX88mvG0olOfivvBmo0W0DUvDZXRFGe2Q+6udoS&#xa;ofjnq2AgiWjL9fki9YFE1o5jDLwP2tZd+09TjuVFubGThpXIVuQKCiUVoB3lC3to&#xa;HhPjotsGvsLrEYBYKB/T4Ooep0ZjAf0y+zn8/b0JUdlfn89c+4wlNRy1wI1ngeVH&#xa;WGlrYpN4U3c63kyqEZWI7zc26lAh4QtyVSsUamKuDOI9YT3eILuOIhEEj2cKoytG&#xa;ewOrsJO+cGPyq9pneSXxtpGs9gVDLwyAZ3abDlFPjtCcyyfmzUnGNTRd/GoYce4u&#xa;8hdqHuxwN1P01Y9xGvkhOqHmACJoHPNSMcZAUJcDRC+mBVAOJL8edFGs8MLcsJJL&#xa;TnlnEXlRBBao4wgq+jSBXihD5OXaco2+rv34bz0LxyoWDzoDywlSIskU7Y+vYrEt&#xa;O5bbVaWcnR041Iy0xU2H5OLeQbe/yDFlLv+zSIwCkwgczSq0yLTn2hghYs6/ASJN&#xa;BHeI7tPlCoUFySa2jjfn/F1wGbWWCMDW3UEDEGQp8ker2Fp2HDEvsAECAwEAAaOC&#xa;Ay4wggMqMB8GA1UdIwQYMBaAFGjAEhYYDq/O9oemMlejRlFdywcnMB0GA1UdDgQW&#xa;BBRZWkm0NIKzGJWJmdLLPnNcvZF07jAOBgNVHQ8BAf8EBAMCBaAwDAYDVR0TAQH/&#xa;BAIwADAdBgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwSQYDVR0gBEIwQDA0&#xa;BgsrBgEEAbIxAQICBzAlMCMGCCsGAQUFBwIBFhdodHRwczovL3NlY3RpZ28uY29t&#xa;L0NQUzAIBgZngQwBAgEwgYQGCCsGAQUFBwEBBHgwdjBPBggrBgEFBQcwAoZDaHR0&#xa;cDovL2NydC5zZWN0aWdvLmNvbS9TZWN0aWdvUHVibGljU2VydmVyQXV0aGVudGlj&#xa;YXRpb25DQURWUjM2LmNydDAjBggrBgEFBQcwAYYXaHR0cDovL29jc3Auc2VjdGln&#xa;by5jb20wRQYDVR0RBD4wPIIaaGVuc29sZHRjbWcwMS5oZW5zb2xkdC5uZXSCHnd3&#xa;dy5oZW5zb2xkdGNtZzAxLmhlbnNvbGR0Lm5ldDCCAZAGCisGAQQB1nkCBAIEggGA&#xa;BIIBfAF6AH4AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGgkgiy&#xa;dQAIAAAFAAQeFGwEAwBHMEUCIQC1NPXA2pN9m2LgImCBcLYaBs5YWmcxTb8dN15K&#xa;+hRH0AIgccHEA7AIMeb2WUt8Cwgtfv+oOCeq9HMDkwPek5XfAn4AdwAcn2gs6frw&#xa;RWlQ+BuWiofd2zIQ2EzmyLLjglJKxM9ZnwAAAaCSCLJJAAAEAwBIMEYCIQClh/yD&#xa;/1xZKyCuyOvBjEL7+nwTl7F+5K7zX4TbVE01zgIhAMcq33iMQiO2gAgkSIohs9PW&#xa;jAuAeDdzXAORmzAbxDFUAH8AooEAGHNOF24dR+CVQPOBulRml81jqENQcW64CU7a&#xa;8Q0AAAGgkgi0jgAIAAAFAAz1lV8EAwBIMEYCIQDNBbYWRlQ5VJdpIfokn+5w7CYD&#xa;RPxQs+t/YF9uL4AabgIhAOPGEB+2/uKv0QKQpgVRlvCvQ7HR7qX/9BgnFR5nExou&#xa;MA0GCSqGSIb3DQEBCwUAA4IBgQAKCG1Ve7UwsZsV97N40Non0GwB3WPZ0LCf38bA&#xa;szozrL8vOQ7E/paxfT/uFbgorYodbnaQIvnvxSMeHJk0gC6DTTBHPo4BCfbIK/S6&#xa;CnlBZpLi0ASdsTywGUqaPuCc4h5Bx+/+XYHlKVcIOTtsxXQczwx3mIZisa6/6TlO&#xa;Jhigrf6aOBQ0eTvgAxBhgIb45Y0qpNxYaAQ+ZhrSCanUZBQ2HfMb4cDZ4s7+TyPZ&#xa;XuRIBekrzTDb0XCKwUVnG+OFmZCl/eU4JJRpnXqLWZI0uCZnhSr3p1H4hmYY1atf&#xa;gbxj44z6vOJX1vQhfvJucyf08S/44wTQsu/uZyLFNM/NzMqbti87DthQ1edh55/u&#xa;UzR+CyPexZ6bsmPbiBA8EW5XMYaTwOkSU3Xx5erKo+Piwtc0u+BQtWkIyO5dPIth&#xa;O5O+/zwxTBMcx2i+5i+uWb5DvAgbyeqJAxBalic93jqFfHPVeGjaOtHlHJ3vDCXk&#xa;XIlqry/hgMWblUR8lyQYVr26XiA=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.2: &#xa;    ciphers: &#xa;      TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (secp384r1) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A&#xa;    compressors: &#xa;      NULL&#xa;    cipher preference: server&#xa;    warnings: &#xa;      Key exchange (secp256r1) of lower strength than certificate key&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (secp384r1) - A&#xa;      TLS_AKE_WITH_AES_128_GCM_SHA256 (secp256r1) - A&#xa;    cipher preference: server&#xa;  least strength: A"><table key="TLSv1.2">
+<table key="ciphers">
+<table>
+<elem key="kex_info">secp384r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<table key="compressors">
+<elem>NULL</elem>
+</table>
+<elem key="cipher preference">server</elem>
+<table key="warnings">
+<elem>Key exchange (secp256r1) of lower strength than certificate key</elem>
+</table>
+</table>
+<table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="kex_info">secp384r1</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_AKE_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<elem key="least strength">A</elem>
+</script></port>
+<port protocol="tcp" portid="10124"><state state="open" reason="syn-ack" reason_ttl="109"/></port>
+</ports>
+<times srtt="285936" rttvar="214460" to="1143776"/>
+</host>
+<runstats><finished time="1796810915" timestr="Wed Dec  9 12:08:35 2026" summary="Nmap done at Wed Dec  9 12:08:35 2026; 1 IP address (1 host up) scanned in 69.17 seconds" elapsed="69.17" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

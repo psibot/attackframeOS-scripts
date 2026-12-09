@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 06:15:25 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 25 -oX runs/francois/raw/svc-62.159.42.136.xml 62.159.42.136 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 25 -oX runs/francois/raw/svc-62.159.42.136.xml 62.159.42.136" start="1796789725" startstr="Wed Dec  9 06:15:25 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="25"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796789726" endtime="1796789731"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="62.159.42.136" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="25"><state state="open" reason="syn-ack" reason_ttl="51"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+</ports>
+<times srtt="202825" rttvar="202825" to="1014125"/>
+</host>
+<runstats><finished time="1796789731" timestr="Wed Dec  9 06:15:31 2026" summary="Nmap done at Wed Dec  9 06:15:31 2026; 1 IP address (1 host up) scanned in 5.56 seconds" elapsed="5.56" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

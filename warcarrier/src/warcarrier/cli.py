@@ -2,8 +2,9 @@
 
   warcarrier                 open the helm (Kismet must be running: af-wardrive start)
   warcarrier doctor          check Kismet, its login, gpsd and the Python bits
+  warcarrier report          write GeoJSON, KML, WiGLE CSV and an offline map of the survey
 
-On the helm: w waypoint, s snapshot, c Catchme targets, g clear graph, q quit.
+On the helm: w waypoint, s snapshot, c Catchme targets, f spectrum, g clear graph, q quit.
 Waypoints, snapshots and Catchme hits go to the running af-wardrive session folder
 (else ~/wardrive/warcarrier-<time>), or to --out.
 
@@ -14,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import json
 import shutil
 import subprocess
 import sys
@@ -25,6 +27,7 @@ from .config import load_creds
 from .gpsd import gpsd_reports, parse_hostport
 from .kismet import KismetAuthError, KismetClient, KismetError
 from .session import SessionLog, af_session_dir, default_dir
+from .spectrum import spectrum_command, spectrum_samples
 
 C, M, Y, G, R = "\033[38;2;0;240;255m", "\033[38;2;255;43;214m", "\033[38;2;245;255;59m", "\033[38;2;0;255;179m", "\033[0m"
 
@@ -32,7 +35,7 @@ C, M, Y, G, R = "\033[38;2;0;240;255m", "\033[38;2;255;43;214m", "\033[38;2;245;
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="warcarrier", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", nargs="?", default="run", choices=["run", "doctor"])
+    p.add_argument("command", nargs="?", default="run", choices=["run", "doctor", "report"])
     p.add_argument("--url", help="Kismet web address (default: from af-wardrive, else http://localhost:2501)")
     p.add_argument("--user", help="Kismet login name (password: WARCARRIER_KISMET_PASSWORD)")
     p.add_argument("--gpsd", default="127.0.0.1:2947", metavar="HOST[:PORT]", help="gpsd address (default %(default)s)")
@@ -44,6 +47,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--catch", metavar="TARGETS",
                    help="Catchme targets to watch from the start, comma-separated (SSID, BSSID, BT name or MAC)")
     p.add_argument("--no-sound", action="store_true", help="Catchme alerts without the sound")
+    p.add_argument("--spectrum", metavar="TOOL", choices=["ubertooth", "hackrf"],
+                   help="enable the spectrum view (press f): ubertooth (ubertooth-specan) or hackrf (hackrf_sweep)")
+    p.add_argument("--spectrum-range", metavar="LOW:HIGH", help="spectrum range in MHz (default: the tool's own)")
+    p.add_argument("--spectrum-bin", type=float, metavar="KHZ", help="hackrf bin width in kHz (default: the tool's own)")
+    p.add_argument("--spectrum-device", metavar="ID", help="which SDR to use (ubertooth -U number, hackrf serial)")
+    p.add_argument("--format", metavar="LIST", default="geojson,kml,wigle,map",
+                   help="report: which files to write, comma-separated (geojson, kml, wigle, map; default all)")
     p.add_argument("--version", action="version", version=f"warcarrier {__version__}")
     return p
 
@@ -51,6 +61,20 @@ def build_parser() -> argparse.ArgumentParser:
 def make_client(args) -> tuple[KismetClient, str]:
     creds = load_creds(args.url, args.user)
     return KismetClient(creds.url, creds.user, creds.password, creds.api_key), creds.source
+
+
+def spectrum_from_args(args):
+    """(source, label, command) for the spectrum view, or (None, '', []) when it's off."""
+    if not args.spectrum:
+        return None, "", []
+    low = high = None
+    if args.spectrum_range:
+        lo, _, hi = args.spectrum_range.partition(":")
+        low = float(lo) if lo.strip() else None
+        high = float(hi) if hi.strip() else None
+    cmd = spectrum_command(args.spectrum, low, high, args.spectrum_bin, args.spectrum_device)
+    source = lambda: spectrum_samples(cmd, args.spectrum)  # noqa: E731
+    return source, " ".join(cmd), cmd
 
 
 async def _doctor(args) -> int:
@@ -127,6 +151,15 @@ async def _doctor(args) -> int:
             else:
                 note(f"gpsd {host}:{port}: receiver present, no fix yet ({', '.join(devices or ['?'])})")
 
+    if args.spectrum:
+        _, label, cmd = spectrum_from_args(args)
+        sbin = shutil.which(cmd[0])
+        if sbin:
+            good(f"spectrum: {cmd[0]} ({sbin}); will run: {label}")
+        else:
+            bad(f"spectrum tool {cmd[0]} is not installed",
+                "install hackrf or ubertooth, or drop --spectrum")
+
     out = args.out or af_session_dir()
     note(f"recordings go to: {out or default_dir()}" + ("" if out else "  (no af-wardrive session running)"))
 
@@ -134,10 +167,64 @@ async def _doctor(args) -> int:
     return 0 if ok else 1
 
 
+def _read_waypoints(folder: Path) -> list[dict]:
+    """Waypoints recorded this session, if waypoints.jsonl is in the report folder."""
+    path = folder / "waypoints.jsonl"
+    out: list[dict] = []
+    try:
+        for line in path.read_text().splitlines():
+            line = line.strip()
+            if line:
+                out.append(json.loads(line))
+    except (OSError, ValueError):
+        pass
+    return out
+
+
+async def _report(args) -> int:
+    from .model import Survey
+    from .report import write_reports
+
+    folder = Path(args.out) if args.out else default_dir()
+    fmts = [f.strip() for f in args.format.split(",") if f.strip()]
+    client, source = make_client(args)
+    survey = Survey()
+    try:
+        survey.update(await client.access_points())
+        try:
+            survey.update_bt(await client.bt_devices())
+        except KismetError:
+            pass  # no Bluetooth view (no BT source this session); Wi-Fi report still stands
+    except KismetAuthError as e:
+        print(f"{M}!!{R}  {e}", file=sys.stderr)
+        return 1
+    except KismetError as e:
+        print(f"{M}!!{R}  {e}\n    start a session first: af-wardrive start", file=sys.stderr)
+        return 1
+    finally:
+        await client.aclose()
+
+    waypoints = _read_waypoints(folder)
+    written, stats = write_reports(folder, survey.aps.values(), survey.bt.values(),
+                                   waypoints, formats=fmts)
+    print(f"{C}>>{R} survey: {stats.aps} access points, {stats.bt} Bluetooth devices, "
+          f"{stats.waypoints} waypoints  (login from {source})")
+    if stats.unlocated:
+        print(f"{Y}--{R}  {stats.located} located; {stats.unlocated} device(s) had no position and were left off the map/geo files")
+    if not written:
+        print(f"{M}!!{R}  no formats selected (--format geojson,kml,wigle,map)", file=sys.stderr)
+        return 1
+    for p in written:
+        print(f"{G}ok{R}  {p}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     if args.command == "doctor":
         return asyncio.run(_doctor(args))
+    if args.command == "report":
+        return asyncio.run(_report(args))
 
     from .app import WarCarrier
 
@@ -148,8 +235,10 @@ def main(argv: list[str] | None = None) -> int:
         gps_source = lambda: gpsd_reports(host, port)  # noqa: E731
     session = SessionLog(Path(args.out) if args.out else default_dir())
     catch = parse_targets(args.catch) if args.catch else None
+    spectrum_source, spectrum_label, _ = spectrum_from_args(args)
     WarCarrier(client, gps_source, session=session, catch=catch, sound=not args.no_sound,
-               window=args.window, interval=args.interval).run()
+               window=args.window, interval=args.interval,
+               spectrum_source=spectrum_source, spectrum_label=spectrum_label).run()
     return 0
 
 

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=WarCarrier
+Comment=Live wardriving helm (Kismet + GPS)
+Exec=warcarrier
+Terminal=true
+Icon=network-wireless
+Categories=Network;Security;

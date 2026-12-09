@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 08:37:48 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80 -oX runs/francois1/raw/svc-62.159.42.131.xml 62.159.42.131 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80 -oX runs/francois1/raw/svc-62.159.42.131.xml 62.159.42.131" start="1796798268" startstr="Wed Dec  9 08:37:48 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="80"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796798268" endtime="1796798291"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="62.159.42.131" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="51"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="http-title" output="Did not follow redirect to https://62.159.42.131/"><elem key="redirect_url">https://62.159.42.131/</elem>
+</script><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script></port>
+</ports>
+<times srtt="313409" rttvar="313409" to="1250000"/>
+</host>
+<runstats><finished time="1796798291" timestr="Wed Dec  9 08:38:11 2026" summary="Nmap done at Wed Dec  9 08:38:11 2026; 1 IP address (1 host up) scanned in 23.47 seconds" elapsed="23.47" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

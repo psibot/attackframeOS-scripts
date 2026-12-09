@@ -1,6 +1,6 @@
 """The helm screen: GPS, Wi-Fi, Bluetooth, security mix, channel use and activity on one page.
 
-Keys: w waypoint, s snapshot, c Catchme targets, g clear graph, q quit.
+Keys: w waypoint, s snapshot, c Catchme targets, f spectrum, g clear graph, q quit.
 """
 
 from __future__ import annotations
@@ -27,6 +27,7 @@ from .config import af_web_file
 from .kismet import KismetAuthError, KismetClient, KismetError
 from .model import CRYPT_CLASSES, AccessPoint, BtDevice, GpsState, Survey, compact_crypt, fmt_coord
 from .session import SessionLog
+from .spectrum import Spectrum
 
 # attackframeOS palette (same as the af-* scripts)
 CYAN, MAGENTA, YELLOW, GREEN, DIM = "#00f0ff", "#ff2bd6", "#f5ff3b", "#00ffb3", "#5a6e8c"
@@ -100,6 +101,139 @@ class ChannelBars(Widget):
         return out
 
 
+class SpectrumBars(Widget):
+    """A terminal spectrum analyser: one column per frequency, bar height is signal, peak-hold on top."""
+
+    def __init__(self, **kw) -> None:
+        super().__init__(**kw)
+        self.spectrum = Spectrum()
+
+    def set_spectrum(self, spectrum: Spectrum) -> None:
+        self.spectrum = spectrum
+        self.refresh()
+
+    def render(self) -> Text:
+        rows = self.spectrum.rows()
+        frange, drange = self.spectrum.freq_range(), self.spectrum.dbm_range()
+        if not rows or frange is None or drange is None:
+            return Text("waiting for samples…", style=DIM)
+        width = max(self.size.width, 10)
+        height = max(self.size.height - 1, 1)  # last line holds the frequency axis
+        fmin, fmax = frange
+        lo, hi = drange
+        if hi - lo < 10:
+            lo = hi - 10  # keep a sensible vertical scale when everything is flat
+        span = max(fmax - fmin, 1)
+        cur: list[float | None] = [None] * width
+        peak: list[float | None] = [None] * width
+        for freq, c, p in rows:
+            x = min(max(int((freq - fmin) / span * (width - 1)), 0), width - 1)
+            cur[x] = c if cur[x] is None else max(cur[x], c)
+            peak[x] = p if peak[x] is None else max(peak[x], p)
+
+        def bar_h(value: float | None) -> int:
+            return 0 if value is None else max(0, min(height, round((value - lo) / (hi - lo) * height)))
+
+        out = Text(no_wrap=True, overflow="crop")
+        for row in range(height, 0, -1):
+            for x in range(width):
+                ch, ph = bar_h(cur[x]), bar_h(peak[x])
+                if cur[x] is not None and ch >= row:
+                    v = cur[x]
+                    out.append("█", style=GREEN if v > -60 else YELLOW if v > -80 else CYAN)
+                elif peak[x] is not None and ph >= row:
+                    out.append("·", style=DIM)
+                else:
+                    out.append(" ")
+            out.append("\n")
+        axis = [" "] * width
+
+        def place(label: str, start: int) -> None:
+            start = min(max(start, 0), width - len(label))
+            for i, chr_ in enumerate(label):
+                if 0 <= start + i < width:
+                    axis[start + i] = chr_
+        place(str(fmin), 0)
+        mid = str((fmin + fmax) // 2)
+        place(mid, width // 2 - len(mid) // 2)
+        place(str(fmax), width - len(str(fmax)))
+        out.append("".join(axis) + " MHz", style=DIM)
+        return out
+
+
+class SpectrumScreen(ModalScreen[None]):
+    """Full-screen RF spectrum from an SDR (hackrf_sweep or ubertooth-specan). Opened with `f`."""
+
+    DEFAULT_CSS = f"""
+    SpectrumScreen {{ background: #0a0e14; }}
+    #spec_head {{ height: 1; background: #101824; color: {CYAN}; }}
+    #spec {{ height: 1fr; border: round {DIM}; border-title-color: {CYAN}; border-title-style: bold; padding: 0 1; }}
+    #spec_foot {{ height: 1; color: {DIM}; padding: 0 1; }}
+    """
+    BINDINGS = [
+        ("escape", "close", "Close"), ("f", "close", "Close"), ("q", "close", "Close"),
+        ("p", "clear_peak", "Clear peak"),
+    ]
+
+    def __init__(self, source: Callable[[], AsyncIterator[tuple[float, float]]], label: str = "") -> None:
+        super().__init__()
+        self.source = source
+        self.label = label
+        self.spectrum = Spectrum()
+        self.error = ""
+
+    def compose(self) -> ComposeResult:
+        yield Static(id="spec_head")
+        yield SpectrumBars(id="spec")
+        yield Static(id="spec_foot")
+
+    def on_mount(self) -> None:
+        self.query_one("#spec").border_title = f"Spectrum — {self.label}" if self.label else "Spectrum"
+        self.query_one("#spec_foot", Static).update(Text("p clear peak-hold · Esc / f / q close"))
+        self.update_head()
+        self.read_spectrum()
+        self.set_interval(0.25, self.refresh_plot)
+
+    @work(exclusive=True, group="spectrum")
+    async def read_spectrum(self) -> None:
+        try:
+            async for freq, dbm in self.source():
+                self.spectrum.add(freq, dbm)
+        except FileNotFoundError:
+            self.error = "tool not installed — see warcarrier doctor"
+        except NoMatches:
+            return  # screen closed
+        except Exception as e:  # keep the view up; show what the tool did
+            self.error = f"{e.__class__.__name__}: {e}"
+
+    def refresh_plot(self) -> None:
+        try:
+            self.query_one("#spec", SpectrumBars).set_spectrum(self.spectrum)
+            self.update_head()
+        except NoMatches:
+            return
+
+    def update_head(self) -> None:
+        s = self.spectrum
+        t = Text(" ◢ SPECTRUM ", style=f"bold {MAGENTA}")
+        frange = s.freq_range()
+        if frange:
+            t.append(f" {frange[0]}–{frange[1]} MHz", style=CYAN)
+        t.append(f"   {s.count} bins · {s.samples} samples", style=DIM)
+        if s.peak:
+            t.append(f"   peak {max(s.peak.values()):.0f} dBm", style=YELLOW)
+        if self.error:
+            t.append(f"   {self.error}", style=f"bold {MAGENTA}")
+        self.query_one("#spec_head", Static).update(t)
+
+    def action_close(self) -> None:
+        self.dismiss(None)
+
+    def action_clear_peak(self) -> None:
+        self.spectrum.clear_peak()
+        self.refresh_plot()
+
+
 class Prompt(ModalScreen[str | None]):
     """One-line question. Enter answers, Esc cancels (returns None)."""
 
@@ -158,6 +292,7 @@ class WarCarrier(App):
         ("w", "waypoint", "Waypoint"),
         ("s", "snapshot", "Snapshot"),
         ("c", "catchme", "Catchme"),
+        ("f", "spectrum", "Spectrum"),
         ("g", "clear_graph", "Clear graph"),
         ("q", "quit", "Quit"),
     ]
@@ -172,10 +307,14 @@ class WarCarrier(App):
         sound: bool = True,
         window: float = 120.0,
         interval: float = 1.0,
+        spectrum_source: Callable[[], AsyncIterator[tuple[float, float]]] | None = None,
+        spectrum_label: str = "",
     ) -> None:
         super().__init__()
         self.kismet = kismet
         self.gps_source = gps_source
+        self.spectrum_source = spectrum_source
+        self.spectrum_label = spectrum_label
         self.session = session
         self.catch = Catchme(catch)
         self.sound = sound
@@ -554,6 +693,13 @@ class WarCarrier(App):
                 key=d.key,
             )
         self._restore_cursor(table, keep)
+
+    def action_spectrum(self) -> None:
+        if self.spectrum_source is None:
+            self.notify("No spectrum source. Start with --spectrum ubertooth or --spectrum hackrf.",
+                        severity="warning")
+            return
+        self.push_screen(SpectrumScreen(self.spectrum_source, self.spectrum_label))
 
     def action_clear_graph(self) -> None:
         self.history.clear()

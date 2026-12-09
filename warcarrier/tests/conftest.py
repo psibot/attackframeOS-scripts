@@ -62,3 +62,12 @@ def fake_gpsd(*msgs):
             yield m
         await asyncio.sleep(3600)
     return stream
+
+
+def fake_spectrum(*samples):
+    """A spectrum source yielding (freq_MHz, dBm) tuples, then idling like a live radio."""
+    async def stream():
+        for s in samples:
+            yield s
+        await asyncio.sleep(3600)
+    return stream

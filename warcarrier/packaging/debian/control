@@ -1,0 +1,32 @@
+Source: warcarrier
+Section: net
+Priority: optional
+Maintainer: Coenraad <coenraad@techsurve.com>
+Build-Depends: debhelper-compat (= 13),
+               dh-python,
+               python3-all,
+               python3-setuptools,
+               pybuild-plugin-pyproject
+Standards-Version: 4.6.2
+Homepage: https://github.com/techsurve/attackframeOS-scripts
+Rules-Requires-Root: no
+
+Package: warcarrier
+Architecture: all
+Depends: ${python3:Depends},
+         ${misc:Depends},
+         python3-textual,
+         python3-httpx
+Recommends: kismet,
+            gpsd,
+            gpsd-clients
+Suggests: hackrf,
+          ubertooth
+Description: live wardriving helm on Kismet and gpsd
+ WarCarrier is a one-screen wardriving dashboard: GPS position and satellites,
+ live Wi-Fi access points with security and clients, Bluetooth Classic and LE,
+ channel use and an activity graph, while Kismet does the capturing.
+ .
+ It records waypoints, snapshots and Catchme alerts, exports GeoJSON, KML and
+ WiGLE CSV with an offline Leaflet/OpenStreetMap map, and can show a live RF
+ spectrum from a HackRF (hackrf_sweep) or Ubertooth (ubertooth-specan).

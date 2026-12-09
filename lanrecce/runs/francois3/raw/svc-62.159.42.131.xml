@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.93 scan initiated Wed Dec  9 08:37:11 2026 as: /usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-62.159.42.131.xml 62.159.42.131 -->
+<nmaprun scanner="nmap" args="/usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-62.159.42.131.xml 62.159.42.131" start="1796805431" startstr="Wed Dec  9 08:37:11 2026" version="7.93" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796805484" endtime="1796805560"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="62.159.42.131" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="http-title" output="Did not follow redirect to https://62.159.42.131/"><elem key="redirect_url">https://62.159.42.131/</elem>
+</script><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="http" product="Apache httpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="ssl-cert" output="Subject: commonName=fileexchange.app.hensoldt.net&#xa;Subject Alternative Name: DNS:fileexchange.app.hensoldt.net, DNS:www.fileexchange.app.hensoldt.net&#xa;Issuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB&#xa;Public Key type: rsa&#xa;Public Key bits: 4096&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-07-15T00:00:00&#xa;Not valid after:  2027-01-29T23:59:59&#xa;MD5:   201c22582a9ad87fb7148e84338468a9&#xa;SHA-1: 84469ae34f30f95f760ce63ba6388166295bb124"><table key="subject">
+<elem key="commonName">fileexchange.app.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">Sectigo Public Server Authentication CA DV R36</elem>
+<elem key="countryName">GB</elem>
+<elem key="organizationName">Sectigo Limited</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">D3700C06AD6E0D4F52CBADAA906D5595056694FF09AFB23919490B0FEC1544DB319CB746498A15CE052BE138464C42BED77989F3B47FC8A1EBCD85BF512DC2572C2CF3ED2E4A4BB1D292D7B7F82AE699C1BF7600E924B184A0F97C8265BC8D536145DB9AFBE513CA6DBEA71F575F1FAC2D5AE8D57F4D12EE7B773DCAC44478614E85974DA28472843A25DC0382DE1899C2702C65065C58A781F78562B19BB5DF5D07AE7BB00299695CA82A5699941180764F8FA3DB121F52AFC850F685B1759FC93BC358D4A2CB792E3A345E522BAB1303FC775C126E31F07664305CEFDBC9369A41D75350F00439B56C74C79CB2D12ED50A2EEEA3049BAFDBA4F0FD5E29323C372EAD906A8A5D46CE0A6CE5E14863BB6DC80848A37C41C66903724834D71971F98E6E76D0CD7725821D512D162CD82A7B8723C16A33E224E1B0A3F60BAFE9B8A9784960C49AFBA3C7D9B8C824F4A1DDAC0D46FE16751F15E8302F07243EC47A480E7F774E45A52FDBDEC68675E4DA097A920F5559F9175E1AA8687AFEC0731C58D524B886D5E94AB53919A384F067971F63B41D08189E239D97BA0F764D6C7A6B8BB7514D3BEAE02E35BDAA5B8173209F153C3925ED1D75AC01496E3F240BF0D04EE2A4660871E184FE2B52C4814940A5DF7D75E498334B205E6E1EADB5EE315B7285646C99501201DBF588ECB5FA77FDC0A3606C35C002195CE86F0117F5B9</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">68:C0:12:16:18:0E:AF:CE:F6:87:A6:32:57:A3:46:51:5D:CB:07:27</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">A4:46:AA:B5:27:39:E6:6F:5A:97:72:20:84:2F:DD:31:D7:B0:D3:A8</elem>
+</table>
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication, TLS Web Client Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 1.3.6.1.4.1.6449.1.2.2.7&#xa;  CPS: https://sectigo.com/CPS&#xa;Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVR36.crt&#xa;OCSP - URI:http://ocsp.sectigo.com</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:fileexchange.app.hensoldt.net, DNS:www.fileexchange.app.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:&#xa;                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F&#xa;    Timestamp : Jul 15 11:32:03.600 2026 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:44:02:20:11:43:BA:62:E4:72:64:21:32:AF:10:9F:&#xa;                47:64:72:D6:1E:D0:B2:DD:24:C2:F9:C6:30:65:51:3E:&#xa;                70:2C:24:84:02:20:6E:11:28:DE:A1:95:F0:AB:68:23:&#xa;                F3:30:E4:10:59:53:EA:97:7F:16:AD:C5:BD:67:B8:4B:&#xa;                95:F1:D6:2E:B7:2F&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:&#xa;                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8&#xa;    Timestamp : Jul 15 11:32:04.255 2026 GMT&#xa;    Extensions: 00:00:05:00:06:1D:A9:5A&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:21:00:8D:CC:B0:62:E3:68:1C:E3:54:7D:13:&#xa;                49:10:FF:0B:79:E1:5E:D3:B4:41:B4:E5:6B:11:39:6F:&#xa;                D2:97:56:46:C6:02:20:53:8D:6C:82:15:8F:8F:6A:F2:&#xa;                B1:29:1F:D1:F1:71:33:7A:58:39:62:76:B9:6C:B3:29:&#xa;                0F:4D:78:57:B9:2F:5F&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:&#xa;                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59&#xa;    Timestamp : Jul 15 11:32:03.831 2026 GMT&#xa;    Extensions: 00:00:05:00:00:4C:A5:90&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:21:00:E2:AB:23:25:C0:8E:06:4A:40:D9:22:&#xa;                65:70:C2:9D:1C:17:E3:BA:F4:07:04:71:8A:76:46:BB:&#xa;                30:AF:BD:CB:BB:02:20:39:6D:8D:26:F0:A4:F1:23:AE:&#xa;                56:0E:42:FE:2D:95:BD:70:6A:F8:9E:0A:65:94:D6:19:&#xa;                D2:69:AB:2B:49:D4:9D</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-07-15T00:00:00</elem>
+<elem key="notAfter">2027-01-29T23:59:59</elem>
+</table>
+<elem key="md5">201c22582a9ad87fb7148e84338468a9</elem>
+<elem key="sha1">84469ae34f30f95f760ce63ba6388166295bb124</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIHxjCCBi6gAwIBAgIRAN0it9zxnMlXpF4S5ps+TNEwDQYJKoZIhvcNAQELBQAw&#xa;YDELMAkGA1UEBhMCR0IxGDAWBgNVBAoTD1NlY3RpZ28gTGltaXRlZDE3MDUGA1UE&#xa;AxMuU2VjdGlnbyBQdWJsaWMgU2VydmVyIEF1dGhlbnRpY2F0aW9uIENBIERWIFIz&#xa;NjAeFw0yNjA3MTUwMDAwMDBaFw0yNzAxMjkyMzU5NTlaMCgxJjAkBgNVBAMTHWZp&#xa;bGVleGNoYW5nZS5hcHAuaGVuc29sZHQubmV0MIICIjANBgkqhkiG9w0BAQEFAAOC&#xa;Ag8AMIICCgKCAgEA03AMBq1uDU9Sy62qkG1VlQVmlP8Jr7I5GUkLD+wVRNsxnLdG&#xa;SYoVzgUr4ThGTEK+13mJ87R/yKHrzYW/US3CVyws8+0uSkux0pLXt/gq5pnBv3YA&#xa;6SSxhKD5fIJlvI1TYUXbmvvlE8ptvqcfV18frC1a6NV/TRLue3c9ysREeGFOhZdN&#xa;ooRyhDol3AOC3hiZwnAsZQZcWKeB94VisZu1310HrnuwAplpXKgqVpmUEYB2T4+j&#xa;2xIfUq/IUPaFsXWfyTvDWNSiy3kuOjReUiurEwP8d1wSbjHwdmQwXO/byTaaQddT&#xa;UPAEObVsdMecstEu1Qou7qMEm6/bpPD9XikyPDcurZBqil1Gzgps5eFIY7ttyAhI&#xa;o3xBxmkDckg01xlx+Y5udtDNdyWCHVEtFizYKnuHI8FqM+Ik4bCj9guv6bipeElg&#xa;xJr7o8fZuMgk9KHdrA1G/hZ1HxXoMC8HJD7EekgOf3dORaUv297GhnXk2gl6kg9V&#xa;WfkXXhqoaHr+wHMcWNUkuIbV6Uq1ORmjhPBnlx9jtB0IGJ4jnZe6D3ZNbHpri7dR&#xa;TTvq4C41vapbgXMgnxU8OSXtHXWsAUluPyQL8NBO4qRmCHHhhP4rUsSBSUCl3311&#xa;5JgzSyBebh6tte4xW3KFZGyZUBIB2/WI7LX6d/3Ao2BsNcACGVzobwEX9bkCAwEA&#xa;AaOCAzEwggMtMB8GA1UdIwQYMBaAFGjAEhYYDq/O9oemMlejRlFdywcnMB0GA1Ud&#xa;DgQWBBSkRqq1Jznmb1qXciCEL90x17DTqDAOBgNVHQ8BAf8EBAMCBaAwDAYDVR0T&#xa;AQH/BAIwADAdBgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwSQYDVR0gBEIw&#xa;QDA0BgsrBgEEAbIxAQICBzAlMCMGCCsGAQUFBwIBFhdodHRwczovL3NlY3RpZ28u&#xa;Y29tL0NQUzAIBgZngQwBAgEwgYQGCCsGAQUFBwEBBHgwdjBPBggrBgEFBQcwAoZD&#xa;aHR0cDovL2NydC5zZWN0aWdvLmNvbS9TZWN0aWdvUHVibGljU2VydmVyQXV0aGVu&#xa;dGljYXRpb25DQURWUjM2LmNydDAjBggrBgEFBQcwAYYXaHR0cDovL29jc3Auc2Vj&#xa;dGlnby5jb20wSwYDVR0RBEQwQoIdZmlsZWV4Y2hhbmdlLmFwcC5oZW5zb2xkdC5u&#xa;ZXSCIXd3dy5maWxlZXhjaGFuZ2UuYXBwLmhlbnNvbGR0Lm5ldDCCAY0GCisGAQQB&#xa;1nkCBAIEggF9BIIBeQF3AHUAHJ9oLOn68EVpUPgbloqH3dsyENhM5siy44JSSsTP&#xa;WZ8AAAGfZYxVkAAABAMARjBEAiARQ7pi5HJkITKvEJ9HZHLWHtCy3STC+cYwZVE+&#xa;cCwkhAIgbhEo3qGV8KtoI/Mw5BBZU+qXfxatxb1nuEuV8dYuty8AfgCOykcLrN5q&#xa;86IGsKR6hLdG/h/Gv5U+JeabTuQCSPPG6AAAAZ9ljFgfAAgAAAUABh2pWgQDAEcw&#xa;RQIhAI3MsGLjaBzjVH0TSRD/C3nhXtO0QbTlaxE5b9KXVkbGAiBTjWyCFY+PavKx&#xa;KR/R8XEzelg5Yna5bLMpD014V7kvXwB+AFlubDOGlLJZcqJWyKDo3ZBKdugIPdqH&#xa;OwEIOCgUPO5ZAAABn2WMVncACAAABQAATKWQBAMARzBFAiEA4qsjJcCOBkpA2SJl&#xa;cMKdHBfjuvQHBHGKdka7MK+9y7sCIDltjSbwpPEjrlYOQv4tlb1wavieCmWU1hnS&#xa;aasrSdSdMA0GCSqGSIb3DQEBCwUAA4IBgQA8X4j+JmwFO3YZm8JgVQfs3C8pF7pE&#xa;AhmWFrXgb55CHlS9jlXhQmUkfPZbPS4st0VbuGIOz4FYwsoG0znGMe3V/ro8lPXf&#xa;LKbT8cO3Rcsp//KlwSySWP0dxguj+A+I1J61pf0l7Urtuh+CWITm1QmYtoL5OV/B&#xa;K2tppIJ/YYRvYT6EyPXgQCKHN0OFwKz6ME5uFHsli6sUfhCO1jt2EbXpt0Q9uImX&#xa;lxJrcQBzqjDBLhWWLrMUtoJmTlbO48f3Nk8+wgCG6B97rDdx7q+49O2/t5uF3eBi&#xa;jvUWRmDoDlPmnjfP/d1oes39DZsUneikKOV6IlQC7pD1mQzGLoekwhmGuJqqbOUN&#xa;N0FWf3StXMyI6vRiV8D+52c5BceimuLx/HF4uX2735pFQPKJFd+Aq4uoy7ZM3Asb&#xa;ctNwKgifOUhuk43lOxSBVZaOvIuLAXiHU9MFPSTqLh0v00OM83sWW4qiU1JdjKC7&#xa;DHfLPHQoKAwnnqOcI0Xi2t2eJV4/qvIqWig=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="http-title" output="400 Bad Request"><elem key="title">400 Bad Request</elem>
+</script><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A&#xa;      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A&#xa;    cipher preference: server&#xa;  least strength: A"><table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="strength">A</elem>
+<elem key="name">TLS_AKE_WITH_CHACHA20_POLY1305_SHA256</elem>
+</table>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<elem key="least strength">A</elem>
+</script><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script></port>
+</ports>
+<times srtt="682300" rttvar="581572" to="1250000"/>
+</host>
+<postscript><script id="vulners" output="&#xa;  Ran without an API key.&#xa;  A key adds more detail per finding - exploitation status, titles&#xa;  and dates - and can identify software this scan could not name&#xa;  from its raw banner alone.&#xa;  Get a free key at https://vulners.com/userinfo&#xa;  (register first at https://vulners.com/), then either:&#xa;    * put it in ~/.nmap/vulners.key   - picked up automatically&#xa;    * or set VULNERS_API_KEY in the environment&#xa;&#xa;  the catalogue at&#xa;  https://raw.githubusercontent.com/vulnersCom/nmap-vulners/catalog/&#xa;  answered, but one of its dictionaries could not be read, so no web&#xa;  fingerprinting was done; the software nmap itself identified was still&#xa;  looked up."/></postscript><runstats><finished time="1796805560" timestr="Wed Dec  9 08:39:20 2026" summary="Nmap done at Wed Dec  9 08:39:20 2026; 1 IP address (1 host up) scanned in 128.95 seconds" elapsed="128.95" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

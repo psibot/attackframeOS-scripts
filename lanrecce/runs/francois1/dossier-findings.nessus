@@ -1,0 +1,2065 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+  <Report name="lanrecce francois1">
+    <ReportHost name="164.30.19.153">
+      <HostProperties>
+        <tag name="host-ip">164.30.19.153</tag>
+      </HostProperties>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="961629" pluginName="CVE-2024-38475 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38475 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority fire, CISA KEV: YES, EPSS 100.0%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2024-38475</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38475</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="4" pluginID="635820" pluginName="CVE-2026-123158 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-123158 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority fire, CISA KEV: YES, EPSS 89.6%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-123158</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-123158</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="778859" pluginName="CVE-2024-38474 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38474 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 2.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2024-38474</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38474</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="790407" pluginName="CVE-2024-38476 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38476 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 41.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2024-38476</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38476</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="888381" pluginName="CVE-2026-28780 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-28780 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-28780</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-28780</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="403623" pluginName="CVE-2026-29167 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-29167 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-29167</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29167</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="260943" pluginName="CVE-2026-44631 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-44631 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-44631</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44631</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="570584" pluginName="CVE-2026-56154 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-56154 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-56154</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56154</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="496139" pluginName="CVE-2026-57941 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-57941 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-57941</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-57941</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="171850" pluginName="CVE-2026-59797 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-59797 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-59797</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59797</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="4" pluginID="769107" pluginName="CVE-2026-60002 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-60002 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>9.4</cvss3_base_score>
+        <cve>CVE-2026-60002</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-60002</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="595381" pluginName="CVE-2024-40898 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-40898 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2024-40898</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-40898</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="584858" pluginName="CVE-2025-23048 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-23048 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.1%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2025-23048</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-23048</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="127955" pluginName="CVE-2026-42535 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-42535 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-42535</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42535</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="216638" pluginName="CVE-2026-89282 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-89282 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.3%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-89282</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89282</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="656599" pluginName="CVE-2024-6387 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2024-6387 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority fire, CISA KEV: no, EPSS 99.5%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2024-6387</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-6387</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="294082" pluginName="CVE-2024-27316 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-27316 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority fire, CISA KEV: no, EPSS 88.8%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-27316</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-27316</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="655774" pluginName="CVE-2024-38472 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38472 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority fire, CISA KEV: no, EPSS 69.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-38472</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38472</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="644099" pluginName="CVE-2026-24072 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-24072 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-24072</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-24072</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="258586" pluginName="CVE-2026-93546 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-93546 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-93546</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-93546</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="698916" pluginName="CVE-2026-89281 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-89281 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.1%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.4</cvss3_base_score>
+        <cve>CVE-2026-89281</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89281</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="370054" pluginName="CVE-2025-58098 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-58098 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.3</cvss3_base_score>
+        <cve>CVE-2025-58098</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-58098</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="113891" pluginName="CVE-2026-35385 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-35385 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-35385</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-35385</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="453049" pluginName="CVE-2026-35386 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-35386 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-35386</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-35386</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="454649" pluginName="CVE-2026-35414 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-35414 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.2%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-35414</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-35414</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="936424" pluginName="CVE-2024-38473 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38473 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 25.9%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2024-38473</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38473</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="344473" pluginName="CVE-2026-119618 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-119618 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 28.2%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-119618</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-119618</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="525189" pluginName="CVE-2026-73636 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-73636 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-73636</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73636</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="588263" pluginName="CVE-2026-106583 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-106583 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.2%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.8</cvss3_base_score>
+        <cve>CVE-2026-106583</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-106583</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="699652" pluginName="CVE-2024-39894 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2024-39894 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.6%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-39894</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-39894</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="518570" pluginName="CVE-2026-106553 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-106553 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.1%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-106553</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-106553</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="414751" pluginName="CVE-2026-106555 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-106555 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.1%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-106555</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-106555</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="385479" pluginName="CVE-2026-59999 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-59999 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.2%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-59999</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59999</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="3" pluginID="682687" pluginName="CVE-2026-60000 in OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 on 164.30.19.153:22 matches CVE-2026-60000 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update OpenSSH to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:22 OpenSSH 9.6p1 Ubuntu 3ubuntu13.20  cpe=cpe:/a:openbsd:openssh:9.6p1,cpe:/o:linux:linux_kernel</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-60000</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-60000</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="701009" pluginName="CVE-2024-38477 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-38477 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 3.2%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-38477</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-38477</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="316666" pluginName="CVE-2024-39573 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-39573 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 35.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-39573</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-39573</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="371106" pluginName="CVE-2024-42516 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-42516 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-42516</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-42516</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="736175" pluginName="CVE-2024-43204 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-43204 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43204</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43204</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="209105" pluginName="CVE-2024-43394 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-43394 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.3%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43394</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43394</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="136680" pluginName="CVE-2024-47252 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2024-47252 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-47252</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-47252</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="608121" pluginName="CVE-2025-49630 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-49630 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-49630</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49630</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="843134" pluginName="CVE-2025-53020 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-53020 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 5.1%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-53020</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-53020</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="499450" pluginName="CVE-2025-55753 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-55753 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-55753</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-55753</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="536693" pluginName="CVE-2025-59775 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-59775 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-59775</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-59775</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="136640" pluginName="CVE-2026-29169 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-29169 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-29169</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29169</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="244889" pluginName="CVE-2026-34059 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-34059 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34059</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34059</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="808043" pluginName="CVE-2026-34355 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-34355 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.2%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34355</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34355</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="745713" pluginName="CVE-2026-34356 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-34356 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34356</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34356</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="986409" pluginName="CVE-2026-42536 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-42536 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.0%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-42536</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42536</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="763392" pluginName="CVE-2026-46729 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-46729 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-46729</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-46729</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="724095" pluginName="CVE-2026-48005 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-48005 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-48005</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48005</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="129074" pluginName="CVE-2026-49975 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-49975 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 31.7%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-49975</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-49975</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="311515" pluginName="CVE-2026-56153 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-56153 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56153</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56153</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="425263" pluginName="CVE-2026-56449 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-56449 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56449</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56449</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="424336" pluginName="CVE-2026-59685 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-59685 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-59685</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59685</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="756282" pluginName="CVE-2026-63045 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-63045 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63045</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63045</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="482522" pluginName="CVE-2026-63292 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-63292 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63292</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63292</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="247102" pluginName="CVE-2026-63686 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-63686 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63686</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63686</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="630151" pluginName="CVE-2026-63718 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-63718 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63718</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63718</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="986205" pluginName="CVE-2025-49812 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2025-49812 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.4</cvss3_base_score>
+        <cve>CVE-2025-49812</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49812</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="685990" pluginName="CVE-2023-38709 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2023-38709 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 3.9%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2023-38709</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2023-38709</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="299894" pluginName="CVE-2026-29168 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-29168 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-29168</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29168</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="574008" pluginName="CVE-2026-44185 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-44185 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44185</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44185</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="619330" pluginName="CVE-2026-44186 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-44186 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44186</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44186</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="199524" pluginName="CVE-2026-48913 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-48913 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-48913</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48913</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="161395" pluginName="CVE-2026-73637 in Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.58 on 164.30.19.153:80 matches CVE-2026-73637 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+164.30.19.153:80 Apache httpd 2.4.58  cpe=cpe:/a:apache:http_server:2.4.58</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-73637</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73637</see_also>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" svc_name="ssh" severity="1" pluginID="412139" pluginName="23 lower-severity CVEs match OpenSSH 9.6p1 Ubuntu 3ubuntu13.20" pluginFamily="lanrecce/vulners">
+        <risk_factor>Low</risk_factor>
+        <synopsis>Version-matched CVEs below the reporting threshold.</synopsis>
+        <solution>Update OpenSSH.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+
+CVE-2025-26465  6.8
+CVE-2026-60001  6.5
+CVE-2026-59998  6.5
+CVE-2026-35387  6.5
+CVE-2026-106585  6.5
+CVE-2026-106552  6.5
+CVE-2025-26466  5.9
+CVE-2026-59997  5.4
+CVE-2026-59996  5.4
+CVE-2026-59995  5.4
+CVE-2026-73282  4.8
+CVE-2026-106586  4.3
+CVE-2025-32728  4.3
+CVE-2026-106582  3.7
+CVE-2026-106587  3.6
+CVE-2025-61985  3.6
+CVE-2025-61984  3.6
+CVE-2026-73281  3.5
+CVE-2026-106584  3.3
+CVE-2026-106588  3.1
+CVE-2026-106589  2.9
+CVE-2026-73283  2.5
+CVE-2026-35388  2.5</plugin_output>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="1" pluginID="412139" pluginName="16 lower-severity CVEs match Apache httpd 2.4.58" pluginFamily="lanrecce/vulners">
+        <risk_factor>Low</risk_factor>
+        <synopsis>Version-matched CVEs below the reporting threshold.</synopsis>
+        <solution>Update Apache httpd.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+
+CVE-2026-43951  6.5
+CVE-2026-33523  6.5
+CVE-2025-65082  6.5
+CVE-2024-24795  6.3
+CVE-2026-29170  6.1
+CVE-2026-44119  5.5
+CVE-2025-66200  5.4
+CVE-2024-36387  5.4
+CVE-2026-79768  5.3
+CVE-2026-58415  5.3
+CVE-2026-34032  5.3
+CVE-2026-33857  5.3
+CVE-2026-33007  5.3
+CVE-2026-33006  4.8
+CVE-2026-42528  4.3
+CVE-2026-42356  3.7</plugin_output>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="tcpwrapped" severity="1" pluginID="795088" pluginName="Expired TLS certificate" pluginFamily="lanrecce/check">
+        <risk_factor>Low</risk_factor>
+        <synopsis>Certificate expired 2026-11-14T23:59:59.</synopsis>
+        <solution>Renew the certificate.</solution>
+        <plugin_output>Source: lanrecce check tls-expired
+
+Subject: commonName=hhte.hensoldt.net
+Subject Alternative Name: DNS:hhte.hensoldt.net, DNS:www.hhte.hensoldt.net
+Issuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB
+Public Key type: rsa
+Public Key bits: 4096
+Signature Algorithm: sha256WithRSAEncryption
+Not valid before: 2025-11-14T00:00:00
+Not valid after:  2026-11-14T23:59:59
+MD5:     8a82 ac1c 438c 67f9 6db3 ae9a 2f59 feb7
+SHA-1:   6620 736c 8a13 d221 bf03 9c4b 5afc 4b96 be07 c8d7
+SHA-256: b687 ffb1 469b e6c4 6860 9acd 3df0 ed39 84df 7438 1c8c 9769 ce26 abf6 1d50 eb02</plugin_output>
+      </ReportItem>
+    </ReportHost>
+    <ReportHost name="62.159.42.138">
+      <HostProperties>
+        <tag name="host-ip">62.159.42.138</tag>
+      </HostProperties>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="0" pluginID="267479" pluginName="Self-signed TLS certificate" pluginFamily="lanrecce/check">
+        <risk_factor>None</risk_factor>
+        <synopsis>Clients can't distinguish this certificate from an attacker's.</synopsis>
+        <solution>Issue from an internal CA.</solution>
+        <plugin_output>Source: lanrecce check tls-selfsigned
+
+Subject: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE
+Subject Alternative Name: DNS:0.0.0.0
+Issuer: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE
+Public Key type: rsa
+Public Key bits: 2048
+Signature Algorithm: sha256WithRSAEncryption
+Not valid before: 2026-12-07T10:56:45
+Not valid after:  2036-12-04T10:56:45
+MD5:     7948 52a2 c9e5 1ce3 605d 426c 8f02 6ec2
+SHA-1:   7b91 f5db 77c5 0981 a52b 3cad 1b88 ae19 1133 0521
+SHA-256: a0d2 eee4 98c1 4614 3166 4b25 8733 7ec2 5632 45ad ceb5 5486 5a5e 861e 42cb 13c4</plugin_output>
+      </ReportItem>
+    </ReportHost>
+    <ReportHost name="80.158.110.43">
+      <HostProperties>
+        <tag name="host-ip">80.158.110.43</tag>
+        <tag name="host-fqdn">ecs-80-158-110-43.reverse.open-telekom-cloud.com</tag>
+      </HostProperties>
+      <ReportItem port="443" protocol="tcp" svc_name="tcpwrapped" severity="0" pluginID="267479" pluginName="Self-signed TLS certificate (443/tcp)" pluginFamily="lanrecce/check">
+        <risk_factor>None</risk_factor>
+        <synopsis>Clients can't distinguish this certificate from an attacker's.</synopsis>
+        <solution>Issue from an internal CA.</solution>
+        <plugin_output>Source: lanrecce check tls-selfsigned
+
+Subject: commonName=TRAEFIK DEFAULT CERT
+Subject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default
+Issuer: commonName=TRAEFIK DEFAULT CERT
+Public Key type: rsa
+Public Key bits: 2048
+Signature Algorithm: sha256WithRSAEncryption
+Not valid before: 2026-11-27T14:24:28
+Not valid after:  2027-11-27T14:24:28
+MD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654
+SHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248
+SHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d</plugin_output>
+      </ReportItem>
+      <ReportItem port="5432" protocol="tcp" svc_name="http" severity="0" pluginID="267479" pluginName="Self-signed TLS certificate (5432/tcp)" pluginFamily="lanrecce/check">
+        <risk_factor>None</risk_factor>
+        <synopsis>Clients can't distinguish this certificate from an attacker's.</synopsis>
+        <solution>Issue from an internal CA.</solution>
+        <plugin_output>Source: lanrecce check tls-selfsigned
+
+Subject: commonName=TRAEFIK DEFAULT CERT
+Subject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default
+Issuer: commonName=TRAEFIK DEFAULT CERT
+Public Key type: rsa
+Public Key bits: 2048
+Signature Algorithm: sha256WithRSAEncryption
+Not valid before: 2026-11-27T14:24:28
+Not valid after:  2027-11-27T14:24:28
+MD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654
+SHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248
+SHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d</plugin_output>
+      </ReportItem>
+    </ReportHost>
+    <ReportHost name="212.237.172.7">
+      <HostProperties>
+        <tag name="host-ip">212.237.172.7</tag>
+      </HostProperties>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="888381" pluginName="CVE-2026-28780 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-28780 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-28780</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-28780</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="403623" pluginName="CVE-2026-29167 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-29167 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-29167</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29167</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="260943" pluginName="CVE-2026-44631 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-44631 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-44631</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44631</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="570584" pluginName="CVE-2026-56154 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-56154 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-56154</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56154</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="496139" pluginName="CVE-2026-57941 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-57941 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-57941</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-57941</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="171850" pluginName="CVE-2026-59797 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-59797 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-59797</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59797</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="888381" pluginName="CVE-2026-28780 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-28780 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-28780</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-28780</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="403623" pluginName="CVE-2026-29167 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-29167 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-29167</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29167</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="260943" pluginName="CVE-2026-44631 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-44631 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-44631</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44631</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="570584" pluginName="CVE-2026-56154 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-56154 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-56154</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56154</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="496139" pluginName="CVE-2026-57941 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-57941 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-57941</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-57941</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="171850" pluginName="CVE-2026-59797 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-59797 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.8</cvss3_base_score>
+        <cve>CVE-2026-59797</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59797</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="584858" pluginName="CVE-2025-23048 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-23048 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.1%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2025-23048</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-23048</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="127955" pluginName="CVE-2026-42535 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-42535 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-42535</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42535</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="4" pluginID="216638" pluginName="CVE-2026-89282 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-89282 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.3%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-89282</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89282</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="584858" pluginName="CVE-2025-23048 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-23048 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.1%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2025-23048</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-23048</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="127955" pluginName="CVE-2026-42535 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-42535 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-42535</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42535</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="4" pluginID="216638" pluginName="CVE-2026-89282 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Critical</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-89282 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.3%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>9.1</cvss3_base_score>
+        <cve>CVE-2026-89282</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89282</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="644099" pluginName="CVE-2026-24072 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-24072 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-24072</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-24072</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="258586" pluginName="CVE-2026-93546 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-93546 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-93546</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-93546</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="644099" pluginName="CVE-2026-24072 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-24072 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-24072</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-24072</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="258586" pluginName="CVE-2026-93546 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-93546 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.8</cvss3_base_score>
+        <cve>CVE-2026-93546</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-93546</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="698916" pluginName="CVE-2026-89281 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-89281 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.1%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.4</cvss3_base_score>
+        <cve>CVE-2026-89281</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89281</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="698916" pluginName="CVE-2026-89281 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-89281 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.1%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.4</cvss3_base_score>
+        <cve>CVE-2026-89281</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-89281</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="370054" pluginName="CVE-2025-58098 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-58098 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.3</cvss3_base_score>
+        <cve>CVE-2025-58098</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-58098</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="370054" pluginName="CVE-2025-58098 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-58098 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.3</cvss3_base_score>
+        <cve>CVE-2025-58098</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-58098</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="344473" pluginName="CVE-2026-119618 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-119618 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 28.2%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-119618</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-119618</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="525189" pluginName="CVE-2026-73636 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-73636 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-73636</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73636</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="344473" pluginName="CVE-2026-119618 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-119618 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 28.2%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-119618</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-119618</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="525189" pluginName="CVE-2026-73636 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-73636 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>8.1</cvss3_base_score>
+        <cve>CVE-2026-73636</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73636</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="371106" pluginName="CVE-2024-42516 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2024-42516 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-42516</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-42516</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="736175" pluginName="CVE-2024-43204 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2024-43204 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43204</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43204</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="209105" pluginName="CVE-2024-43394 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2024-43394 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.3%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43394</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43394</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="136680" pluginName="CVE-2024-47252 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2024-47252 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-47252</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-47252</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="608121" pluginName="CVE-2025-49630 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-49630 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-49630</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49630</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="843134" pluginName="CVE-2025-53020 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-53020 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 5.1%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-53020</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-53020</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="499450" pluginName="CVE-2025-55753 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-55753 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-55753</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-55753</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="536693" pluginName="CVE-2025-59775 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-59775 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-59775</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-59775</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="136640" pluginName="CVE-2026-29169 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-29169 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-29169</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29169</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="244889" pluginName="CVE-2026-34059 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-34059 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34059</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34059</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="808043" pluginName="CVE-2026-34355 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-34355 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.2%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34355</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34355</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="745713" pluginName="CVE-2026-34356 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-34356 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34356</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34356</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="986409" pluginName="CVE-2026-42536 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-42536 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.0%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-42536</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42536</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="763392" pluginName="CVE-2026-46729 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-46729 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-46729</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-46729</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="554905" pluginName="CVE-2026-47360 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-47360 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-47360</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-47360</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="724095" pluginName="CVE-2026-48005 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-48005 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-48005</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48005</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="129074" pluginName="CVE-2026-49975 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-49975 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 31.7%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-49975</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-49975</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="311515" pluginName="CVE-2026-56153 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-56153 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56153</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56153</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="425263" pluginName="CVE-2026-56449 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-56449 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56449</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56449</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="424336" pluginName="CVE-2026-59685 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-59685 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-59685</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59685</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="756282" pluginName="CVE-2026-63045 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-63045 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63045</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63045</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="482522" pluginName="CVE-2026-63292 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-63292 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63292</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63292</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="247102" pluginName="CVE-2026-63686 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-63686 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63686</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63686</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="630151" pluginName="CVE-2026-63718 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-63718 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63718</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63718</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="371106" pluginName="CVE-2024-42516 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2024-42516 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-42516</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-42516</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="736175" pluginName="CVE-2024-43204 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2024-43204 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43204</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43204</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="209105" pluginName="CVE-2024-43394 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2024-43394 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.3%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-43394</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-43394</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="136680" pluginName="CVE-2024-47252 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2024-47252 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2024-47252</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2024-47252</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="608121" pluginName="CVE-2025-49630 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-49630 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-49630</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49630</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="843134" pluginName="CVE-2025-53020 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-53020 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 5.1%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-53020</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-53020</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="499450" pluginName="CVE-2025-55753 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-55753 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-55753</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-55753</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="536693" pluginName="CVE-2025-59775 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-59775 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2025-59775</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-59775</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="136640" pluginName="CVE-2026-29169 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-29169 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-29169</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29169</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="244889" pluginName="CVE-2026-34059 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-34059 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34059</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34059</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="808043" pluginName="CVE-2026-34355 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-34355 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.2%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34355</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34355</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="745713" pluginName="CVE-2026-34356 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-34356 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-34356</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-34356</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="986409" pluginName="CVE-2026-42536 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-42536 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 1.0%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-42536</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-42536</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="763392" pluginName="CVE-2026-46729 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-46729 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-46729</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-46729</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="554905" pluginName="CVE-2026-47360 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-47360 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-47360</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-47360</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="724095" pluginName="CVE-2026-48005 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-48005 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-48005</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48005</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="129074" pluginName="CVE-2026-49975 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-49975 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 31.7%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-49975</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-49975</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="311515" pluginName="CVE-2026-56153 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-56153 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56153</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56153</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="425263" pluginName="CVE-2026-56449 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-56449 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-56449</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-56449</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="424336" pluginName="CVE-2026-59685 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-59685 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-59685</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-59685</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="756282" pluginName="CVE-2026-63045 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-63045 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63045</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63045</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="482522" pluginName="CVE-2026-63292 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-63292 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.9%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63292</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63292</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="247102" pluginName="CVE-2026-63686 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-63686 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63686</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63686</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="630151" pluginName="CVE-2026-63718 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-63718 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.4%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <cve>CVE-2026-63718</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-63718</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="986205" pluginName="CVE-2025-49812 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2025-49812 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.4</cvss3_base_score>
+        <cve>CVE-2025-49812</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49812</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="986205" pluginName="CVE-2025-49812 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2025-49812 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.8%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.4</cvss3_base_score>
+        <cve>CVE-2025-49812</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2025-49812</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="299894" pluginName="CVE-2026-29168 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-29168 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-29168</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29168</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="574008" pluginName="CVE-2026-44185 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-44185 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44185</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44185</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="619330" pluginName="CVE-2026-44186 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-44186 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44186</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44186</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="199524" pluginName="CVE-2026-48913 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-48913 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-48913</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48913</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="3" pluginID="161395" pluginName="CVE-2026-73637 in Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:80 matches CVE-2026-73637 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:80 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-73637</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73637</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="299894" pluginName="CVE-2026-29168 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-29168 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-29168</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-29168</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="574008" pluginName="CVE-2026-44185 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-44185 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.7%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44185</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44185</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="619330" pluginName="CVE-2026-44186 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-44186 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.6%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-44186</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-44186</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="199524" pluginName="CVE-2026-48913 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-48913 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-48913</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-48913</see_also>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="3" pluginID="161395" pluginName="CVE-2026-73637 in Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>High</risk_factor>
+        <synopsis>Apache httpd 2.4.62 on 212.237.172.7:443 matches CVE-2026-73637 by version (vulners). Version matching can over-report: backported distro patches are common, so verify before reporting.</synopsis>
+        <solution>Update Apache httpd to a fixed version.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+CVE intel: priority smoke, CISA KEV: no, EPSS 0.5%
+
+212.237.172.7:443 Apache httpd 2.4.62  cpe=cpe:/a:apache:http_server:2.4.62</plugin_output>
+        <cvss3_base_score>7.3</cvss3_base_score>
+        <cve>CVE-2026-73637</cve>
+        <see_also>https://nvd.nist.gov/vuln/detail/CVE-2026-73637</see_also>
+      </ReportItem>
+      <ReportItem port="80" protocol="tcp" svc_name="http" severity="1" pluginID="412139" pluginName="14 lower-severity CVEs match Apache httpd 2.4.62 (80/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Low</risk_factor>
+        <synopsis>Version-matched CVEs below the reporting threshold.</synopsis>
+        <solution>Update Apache httpd.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+
+CVE-2026-43951  6.5
+CVE-2026-33523  6.5
+CVE-2025-65082  6.5
+CVE-2026-29170  6.1
+CVE-2026-44119  5.5
+CVE-2025-66200  5.4
+CVE-2026-79768  5.3
+CVE-2026-58415  5.3
+CVE-2026-34032  5.3
+CVE-2026-33857  5.3
+CVE-2026-33007  5.3
+CVE-2026-33006  4.8
+CVE-2026-42528  4.3
+CVE-2026-42356  3.7</plugin_output>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" svc_name="http" severity="1" pluginID="412139" pluginName="14 lower-severity CVEs match Apache httpd 2.4.62 (443/tcp)" pluginFamily="lanrecce/vulners">
+        <risk_factor>Low</risk_factor>
+        <synopsis>Version-matched CVEs below the reporting threshold.</synopsis>
+        <solution>Update Apache httpd.</solution>
+        <plugin_output>Source: nmap vulners (version match)
+
+CVE-2026-43951  6.5
+CVE-2026-33523  6.5
+CVE-2025-65082  6.5
+CVE-2026-29170  6.1
+CVE-2026-44119  5.5
+CVE-2025-66200  5.4
+CVE-2026-79768  5.3
+CVE-2026-58415  5.3
+CVE-2026-34032  5.3
+CVE-2026-33857  5.3
+CVE-2026-33007  5.3
+CVE-2026-33006  4.8
+CVE-2026-42528  4.3
+CVE-2026-42356  3.7</plugin_output>
+      </ReportItem>
+    </ReportHost>
+  </Report>
+</NessusClientData_v2>

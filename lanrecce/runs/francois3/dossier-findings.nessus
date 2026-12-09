@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+  <Report name="lanrecce francois3">
+    <ReportHost name="212.237.172.18">
+      <HostProperties>
+        <tag name="host-ip">212.237.172.18</tag>
+      </HostProperties>
+      <ReportItem port="443" protocol="tcp" svc_name="https" severity="0" pluginID="267479" pluginName="Self-signed TLS certificate" pluginFamily="lanrecce/check">
+        <risk_factor>None</risk_factor>
+        <synopsis>Clients can't distinguish this certificate from an attacker's.</synopsis>
+        <solution>Issue from an internal CA.</solution>
+        <plugin_output>Source: lanrecce check tls-selfsigned
+
+Subject: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA
+Issuer: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA
+Public Key type: rsa
+Public Key bits: 2048
+Signature Algorithm: sha256WithRSAEncryption
+Not valid before: 2023-01-30T06:51:00
+Not valid after:  2056-12-31T06:51:00
+MD5:   2812ad67d415e1f604ef95049811c5ac
+SHA-1: cd39a591d853b1d30d14b97e73f0a6c7bb009849</plugin_output>
+      </ReportItem>
+    </ReportHost>
+  </Report>
+</NessusClientData_v2>

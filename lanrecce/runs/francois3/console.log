@@ -1,0 +1,41 @@
+
+# 2026-12-09 07:59:33 lanrecce scan --resume /data/runs/francois3 --yes
+[*] resuming /data/runs/francois3
+
+[*] scope    185.29.29.85/32, 164.30.19.153/32, 164.30.24.235/32, 212.237.172.18/32, 164.30.7.82/32, 212.237.172.18/32, 62.159.42.138/32, 212.237.172.19/32, 80.158.110.43/32, 212.237.172.17/32, 212.237.172.8/32, 62.159.42.136/32, 62.159.42.138/32, 164.30.2.206/32, 164.30.24.235/32, 62.159.42.131/32, 20.82.64.120/32, 62.159.42.131/32, 212.237.172.29/32, 212.237.172.7/32, 212.237.172.7/32, 62.157.162.211/32
+[*] size     22 addresses   profile=full: All 65535 TCP ports, top UDP (root), nuclei incl. info, TLS cipher audit.
+[*] output   /data/runs/francois3
+[*] mode     privileged
+==> discovery
+[+] 22 live hosts
+==> ports
+[*] naabu SYN scan, ports=full, 17 hosts
+[+] 18 open TCP ports across 13 hosts
+==> services
+[*] nmap -sV + 27 NSE scripts on 13 hosts (6 in parallel)
+[*]   [1/13] 80.158.110.43  5432/?
+[*]   [2/13] 20.82.64.120  10124/?
+[*]   [3/13] 164.30.19.153  22/ssh
+[*]   [4/13] 164.30.24.235  80/http
+[*]   [5/13] 62.159.42.131  80/http, 443/http
+[*]   [6/13] 62.159.42.138  80/http
+[*]   [7/13] 212.237.172.17  80/tcpwrapped
+[*]   [8/13] 164.30.2.206  80/tcpwrapped, 22/ssh, 443/http
+[*]   [9/13] 62.157.162.211  443/https
+[*]   [10/13] 212.237.172.8  80/http, 443/https
+[*]   [11/13] 212.237.172.19  80/http
+[*]   [12/13] 212.237.172.18  443/https, 80/http
+[*]   [13/13] 212.237.172.29  443/https
+[*] nmap UDP top-25 (snmp, ipmi, nbns, ntp, mdns ...)
+==> web
+[*] httpx on 15 host:port candidates
+[+] 15 web services
+==> nuclei
+[*] nuclei web pass: 14 targets, types=http
+[*] nuclei network pass: 18 targets, types=tcp,javascript,ssl
+[+] nuclei: 0 results
+==> checks
+==> intel
+
+[+] 17 hosts, 18 open ports, findings: critical=0, high=0, medium=0, low=0, info=1
+[+] report   /data/runs/francois3/report.html

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 12:13:46 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443 -oX runs/francois4/raw/svc-185.29.29.85.xml 185.29.29.85 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443 -oX runs/francois4/raw/svc-185.29.29.85.xml 185.29.29.85" start="1796811226" startstr="Wed Dec  9 12:13:46 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796811226" endtime="1796811326"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="185.29.29.85" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="115"/><service name="https" method="table" conf="3"/><script id="ssl-cert" output="Subject: commonName=my.hensoldt.net&#xa;Subject Alternative Name: DNS:my.hensoldt.net&#xa;Issuer: commonName=YR2/organizationName=Let&apos;s Encrypt/countryName=US&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-12-05T17:17:00&#xa;Not valid after:  2027-03-05T17:16:59&#xa;MD5:     7e73 5dd7 8321 08d5 ecfd 9296 9de7 c73a&#xa;SHA-1:   ff42 1cdf 01da ddce d839 b05f 79a0 577f 795c 8d0e&#xa;SHA-256: 9494 6704 ca0c b040 1fb0 6136 a08f 40f1 4bf2 50d6 670e cf3e ff24 ab7a 7ce3 e5b8"><table key="subject">
+<elem key="commonName">my.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">YR2</elem>
+<elem key="countryName">US</elem>
+<elem key="organizationName">Let&apos;s Encrypt</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">9A764A178DEB575B1FCA78F54A76C8A45B657A2F2E6FE98A041DC9BC185EA2EECCACAC38BF82AB38FAACDFD0C7EA1C1CF9E3F28D1BCC34842CCE63E226545ACB7FC963A0BFDBDBCF211E708EE61D629F2A9DC3B5778C7BFCEEBC07764F65AC6C86592A17C095D70052123A2BB1A84B00878E058597FB38C0A6D6C56EEC74408AE6C66F9C20EACEAB17505FDD924406C59E526433D633B62BDE0B45552DD494B076BDF581029B5A14ACF2286E40D44B570F86496D98A21FE6449D1FB5A3F12958F64BD9CFA7518EC35CDB2EFFEFA99774EBE20A913509E5F80D0D7DF28FB4754025599D0A9BA40CD74836DA214D7D50D7D8339367D33DD249361907C86F6D99BF</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">C4:FB:E4:23:36:9D:E3:7A:48:E6:6E:9B:8B:CF:F0:4B:17:8C:40:B7</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://yr2.i.lencr.org/</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:my.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">X509v3 CRL Distribution Points</elem>
+<elem key="value">Full Name:&#xa;  URI:http://yr2.c.lencr.org/45.crl&#xa;</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:&#xa;                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59&#xa;    Timestamp : Dec  5 18:15:31.192 2026 GMT&#xa;    Extensions: 00:00:05:00:3B:57:63:7E&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:44:02:20:4E:94:2C:F7:0F:50:0B:BE:80:81:AD:1C:&#xa;                F1:2D:2D:4E:98:79:D9:BA:23:A6:AC:6A:FC:30:6E:35:&#xa;                32:C6:B8:CE:02:20:66:0E:66:3A:9B:92:F2:D2:D7:2E:&#xa;                A7:B6:45:ED:30:71:3B:72:46:2E:33:72:8C:A0:39:AA:&#xa;                63:20:F7:9D:25:66&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 1A:8B:9D:6B:8D:D7:91:D1:CD:05:49:ED:B6:03:55:D6:&#xa;                06:B6:4F:AD:30:DB:71:FE:78:8F:0F:C7:C8:FB:C4:B1&#xa;    Timestamp : Dec  5 18:15:31.293 2026 GMT&#xa;    Extensions: 00:00:05:00:28:D5:21:BD&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:21:00:FE:9A:BC:B9:D1:B5:EB:88:22:B1:A9:&#xa;                FC:01:F5:DE:01:CE:63:F8:FB:90:B1:8B:AF:06:43:49:&#xa;                6E:49:40:F5:A9:02:20:37:0B:3C:3E:E4:87:AB:C0:7D:&#xa;                5F:B7:AF:AF:89:5A:B8:8E:0E:59:AA:27:FF:89:75:50:&#xa;                DD:0E:3B:99:4A:5D:4E</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-12-05T17:17:00</elem>
+<elem key="notAfter">2027-03-05T17:16:59</elem>
+</table>
+<elem key="md5">7e735dd7832108d5ecfd92969de7c73a</elem>
+<elem key="sha1">ff421cdf01daddced839b05f79a0577f795c8d0e</elem>
+<elem key="sha256">94946704ca0cb0401fb06136a08f40f14bf250d6670ecf3eff24ab7a7ce3e5b8</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIFATCCA+mgAwIBAgISBVB0DK0MVS3DcE1IhngWSXCsMA0GCSqGSIb3DQEBCwUA&#xa;MDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD&#xa;EwNZUjIwHhcNMjYxMjA1MTcxNzAwWhcNMjcwMzA1MTcxNjU5WjAaMRgwFgYDVQQD&#xa;Ew9teS5oZW5zb2xkdC5uZXQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB&#xa;AQCadkoXjetXWx/KePVKdsikW2V6Ly5v6YoEHcm8GF6i7sysrDi/gqs4+qzf0Mfq&#xa;HBz54/KNG8w0hCzOY+ImVFrLf8ljoL/b288hHnCO5h1inyqdw7V3jHv87rwHdk9l&#xa;rGyGWSoXwJXXAFISOiuxqEsAh44FhZf7OMCm1sVu7HRAiubGb5wg6s6rF1Bf3ZJE&#xa;BsWeUmQz1jO2K94LRVUt1JSwdr31gQKbWhSs8ihuQNRLVw+GSW2Yoh/mRJ0ftaPx&#xa;KVj2S9nPp1GOw1zbLv/vqZd06+IKkTUJ5fgNDX3yj7R1QCVZnQqbpAzXSDbaIU19&#xa;UNfYM5Nn0z3SSTYZB8hvbZm/AgMBAAGjggImMIICIjAOBgNVHQ8BAf8EBAMCBaAw&#xa;EwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUxPvk&#xa;Izad43pI5m6bi8/wSxeMQLcwHwYDVR0jBBgwFoAUQBUtJnntMiCe35pyHdYyH4EM&#xa;gQwwMwYIKwYBBQUHAQEEJzAlMCMGCCsGAQUFBzAChhdodHRwOi8veXIyLmkubGVu&#xa;Y3Iub3JnLzAaBgNVHREEEzARgg9teS5oZW5zb2xkdC5uZXQwEwYDVR0gBAwwCjAI&#xa;BgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3lyMi5jLmxlbmNyLm9y&#xa;Zy80NS5jcmwwggEVBgorBgEEAdZ5AgQCBIIBBQSCAQEA/wB9AFlubDOGlLJZcqJW&#xa;yKDo3ZBKdugIPdqHOwEIOCgUPO5ZAAABokdrGngACAAABQA7V2N+BAMARjBEAiBO&#xa;lCz3D1ALvoCBrRzxLS1OmHnZuiOmrGr8MG41Msa4zgIgZg5mOpuS8tLXLqe2Re0w&#xa;cTtyRi4zcoygOapjIPedJWYAfgAai51rjdeR0c0FSe22A1XWBrZPrTDbcf54jw/H&#xa;yPvEsQAAAaJHaxrdAAgAAAUAKNUhvQQDAEcwRQIhAP6avLnRteuIIrGp/AH13gHO&#xa;Y/j7kLGLrwZDSW5JQPWpAiA3Czw+5IerwH1ft6+viVq4jg5Zqif/iXVQ3Q47mUpd&#xa;TjANBgkqhkiG9w0BAQsFAAOCAQEAn0x7OoWW0RmcAUL7/gbfQAg1wxTjCbnET7IA&#xa;hxJ5zcR0+XuubHH+HsWIaMtVIiLT2NFkLZWJv5721iuZEyidY4yVVAXogsyU2+Lb&#xa;R4PMx3fWuE4v3HeOljfM97BX5ovuauYkAdl8LaAXTRkeJ0dhbY/+BmAr+sZy3yPy&#xa;Bgp+k4WWxsBjbjU2E/W0MvcJvObxwoENCJRjyBq1UDakK09zQbgyXKjDHtrh03U+&#xa;aM9F0NM21QhgANjVVkd/FoTWhl3fsVw4B7I2YjNwlu+qzWvXFaRC3OdROCX/mpzb&#xa;LLuXGd1BvRHuQmVnYvE89//sC0bzEejSxXxz/Xnz0ZGXl31sVw==&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="427580" rttvar="427580" to="1250000"/>
+</host>
+<runstats><finished time="1796811326" timestr="Wed Dec  9 12:15:26 2026" summary="Nmap done at Wed Dec  9 12:15:26 2026; 1 IP address (1 host up) scanned in 100.60 seconds" elapsed="100.60" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

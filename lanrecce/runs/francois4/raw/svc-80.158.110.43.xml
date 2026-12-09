@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 12:07:26 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443,5432 -oX runs/francois4/raw/svc-80.158.110.43.xml 80.158.110.43 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 443,5432 -oX runs/francois4/raw/svc-80.158.110.43.xml 80.158.110.43" start="1796810846" startstr="Wed Dec  9 12:07:26 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="443,5432"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796810846" endtime="1796810887"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="80.158.110.43" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="http" product="Golang net/http server" extrainfo="Go-IPFS json-rpc or InfluxDB API" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:protocol_labs:go-ipfs</cpe></service><script id="ssl-cert" output="Subject: commonName=TRAEFIK DEFAULT CERT&#xa;Subject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default&#xa;Issuer: commonName=TRAEFIK DEFAULT CERT&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-11-27T14:24:28&#xa;Not valid after:  2027-11-27T14:24:28&#xa;MD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654&#xa;SHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248&#xa;SHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d"><table key="subject">
+<elem key="commonName">TRAEFIK DEFAULT CERT</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">TRAEFIK DEFAULT CERT</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">B2F60B0BDE0FFA768D369A47FE1A3E8973894004F0E0E7F824D4BEAE0345C8882378F81F158494C7526742A3049F4C80978CB4321B7244E9C6FB8A5105F4BEE622F2CC49B5087FC59C5CA5765B3C05437FD07BAB3DF0B97D5CA36EE2BD4A0F4D3CD2BBF4B5FAFA54654EBE592D0C01FB040DDBAE050BA669DE18326C49EAFB90C24DA7B067973FD4E07EFB9CE1B199B0D32589DFB0EC87CE161474E85989099DE389CD46EADEE2E4807F2C99F7E5693CE31DF8D31395EC72239B9B9CD826E6ED7144F692C3B144706C7D9877FCC5447BC620E6A419285C5A562148D3F41408FC941486E87CB83A17D9130BF58274624D9C8CBB9DDA759DDA885F100A201F3B9B</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment, Data Encipherment, Key Agreement</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-27T14:24:28</elem>
+<elem key="notAfter">2027-11-27T14:24:28</elem>
+</table>
+<elem key="md5">0aec76e4e3900daa465b48d719789654</elem>
+<elem key="sha1">041d2f7f4ff33013a92eb26b0c9f4cbb8a988248</elem>
+<elem key="sha256">9d978ae4ac2bf0b6adb684a9cfe4ccc4acc055f76ee89a768d9b6b66acf6b48d</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIDXjCCAkagAwIBAgIRAIc132MoB/Pa37z/Ks1XAFQwDQYJKoZIhvcNAQELBQAw&#xa;HzEdMBsGA1UEAxMUVFJBRUZJSyBERUZBVUxUIENFUlQwHhcNMjYxMTI3MTQyNDI4&#xa;WhcNMjcxMTI3MTQyNDI4WjAfMR0wGwYDVQQDExRUUkFFRklLIERFRkFVTFQgQ0VS&#xa;VDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALL2CwveD/p2jTaaR/4a&#xa;PolziUAE8ODn+CTUvq4DRciII3j4HxWElMdSZ0KjBJ9MgJeMtDIbckTpxvuKUQX0&#xa;vuYi8sxJtQh/xZxcpXZbPAVDf9B7qz3wuX1co27ivUoPTTzSu/S1+vpUZU6+WS0M&#xa;AfsEDduuBQumad4YMmxJ6vuQwk2nsGeXP9Tgfvuc4bGZsNMlid+w7IfOFhR06FmJ&#xa;CZ3jic1G6t7i5IB/LJn35Wk84x340xOV7HIjm5uc2Cbm7XFE9pLDsURwbH2Yd/zF&#xa;RHvGIOakGShcWlYhSNP0FAj8lBSG6Hy4OhfZEwv1gnRiTZyMu53adZ3aiF8QCiAf&#xa;O5sCAwEAAaOBlDCBkTAOBgNVHQ8BAf8EBAMCA7gwEwYDVR0lBAwwCgYIKwYBBQUH&#xa;AwEwDAYDVR0TAQH/BAIwADBcBgNVHREEVTBTglE5ZWJkNTZkM2ZjMGQ2MWMzNjM3&#xa;YzFjZDI0MjQ1MzVhOC5hZDliNzFmNmZlNzBhOTgxZmQ1MWJlMDNiNTRiYzZiNC50&#xa;cmFlZmlrLmRlZmF1bHQwDQYJKoZIhvcNAQELBQADggEBAFLdc/keUykWRX4iKXlW&#xa;pK1zO9RvaKX9p3UGeKxmancre2Vs1F8LRmNFhebWqOlb/ptL6ogip5djNovYZtad&#xa;2nXRW3t+1fcJ6x5iOXxq3yX6zKpkT4mz6ZXGxlDoBaScIFaC+u+zL6ybFaQtyHMm&#xa;gAVbSZp5Bfp9Y+nNEdqQdWZirmlv2nM5CWWeaF9i3nTrzbwBuNXxJrmmhCuyHyFX&#xa;b0QKyfeM4JibYPhjetTPqfrarJESmwiz3BS+pBxuf6aBo7+1FoxuvjlIf5NPOX9k&#xa;sk1xsXY5USSJtFSOHM9riSwSFBG29Ry7rMwguGcSABlt+2CFibYoMqy7yVQ9NS8O&#xa;XzQ=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="http-title" output="Site doesn&apos;t have a title (text/plain; charset=utf-8)."></script><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.2: &#xa;    ciphers: &#xa;      TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (secp256r1) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (secp256r1) - A&#xa;    compressors: &#xa;      NULL&#xa;    cipher preference: server&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_128_GCM_SHA256 (X25519MLKEM768) - A&#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (X25519MLKEM768) - A&#xa;      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (X25519MLKEM768) - A&#xa;    cipher preference: server&#xa;  least strength: A"><table key="TLSv1.2">
+<table key="ciphers">
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">secp256r1</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<table key="compressors">
+<elem>NULL</elem>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<elem key="least strength">A</elem>
+</script></port>
+<port protocol="tcp" portid="5432"><state state="open" reason="syn-ack" reason_ttl="46"/><service name="http" product="Golang net/http server" extrainfo="Go-IPFS json-rpc or InfluxDB API" method="probed" conf="10"><cpe>cpe:/a:protocol_labs:go-ipfs</cpe></service><script id="http-title" output="Site doesn&apos;t have a title (text/plain; charset=utf-8)."></script><script id="ssl-cert" output="Subject: commonName=TRAEFIK DEFAULT CERT&#xa;Subject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default&#xa;Issuer: commonName=TRAEFIK DEFAULT CERT&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-11-27T14:24:28&#xa;Not valid after:  2027-11-27T14:24:28&#xa;MD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654&#xa;SHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248&#xa;SHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d"><table key="subject">
+<elem key="commonName">TRAEFIK DEFAULT CERT</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">TRAEFIK DEFAULT CERT</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">B2F60B0BDE0FFA768D369A47FE1A3E8973894004F0E0E7F824D4BEAE0345C8882378F81F158494C7526742A3049F4C80978CB4321B7244E9C6FB8A5105F4BEE622F2CC49B5087FC59C5CA5765B3C05437FD07BAB3DF0B97D5CA36EE2BD4A0F4D3CD2BBF4B5FAFA54654EBE592D0C01FB040DDBAE050BA669DE18326C49EAFB90C24DA7B067973FD4E07EFB9CE1B199B0D32589DFB0EC87CE161474E85989099DE389CD46EADEE2E4807F2C99F7E5693CE31DF8D31395EC72239B9B9CD826E6ED7144F692C3B144706C7D9877FCC5447BC620E6A419285C5A562148D3F41408FC941486E87CB83A17D9130BF58274624D9C8CBB9DDA759DDA885F100A201F3B9B</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment, Data Encipherment, Key Agreement</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-27T14:24:28</elem>
+<elem key="notAfter">2027-11-27T14:24:28</elem>
+</table>
+<elem key="md5">0aec76e4e3900daa465b48d719789654</elem>
+<elem key="sha1">041d2f7f4ff33013a92eb26b0c9f4cbb8a988248</elem>
+<elem key="sha256">9d978ae4ac2bf0b6adb684a9cfe4ccc4acc055f76ee89a768d9b6b66acf6b48d</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIDXjCCAkagAwIBAgIRAIc132MoB/Pa37z/Ks1XAFQwDQYJKoZIhvcNAQELBQAw&#xa;HzEdMBsGA1UEAxMUVFJBRUZJSyBERUZBVUxUIENFUlQwHhcNMjYxMTI3MTQyNDI4&#xa;WhcNMjcxMTI3MTQyNDI4WjAfMR0wGwYDVQQDExRUUkFFRklLIERFRkFVTFQgQ0VS&#xa;VDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALL2CwveD/p2jTaaR/4a&#xa;PolziUAE8ODn+CTUvq4DRciII3j4HxWElMdSZ0KjBJ9MgJeMtDIbckTpxvuKUQX0&#xa;vuYi8sxJtQh/xZxcpXZbPAVDf9B7qz3wuX1co27ivUoPTTzSu/S1+vpUZU6+WS0M&#xa;AfsEDduuBQumad4YMmxJ6vuQwk2nsGeXP9Tgfvuc4bGZsNMlid+w7IfOFhR06FmJ&#xa;CZ3jic1G6t7i5IB/LJn35Wk84x340xOV7HIjm5uc2Cbm7XFE9pLDsURwbH2Yd/zF&#xa;RHvGIOakGShcWlYhSNP0FAj8lBSG6Hy4OhfZEwv1gnRiTZyMu53adZ3aiF8QCiAf&#xa;O5sCAwEAAaOBlDCBkTAOBgNVHQ8BAf8EBAMCA7gwEwYDVR0lBAwwCgYIKwYBBQUH&#xa;AwEwDAYDVR0TAQH/BAIwADBcBgNVHREEVTBTglE5ZWJkNTZkM2ZjMGQ2MWMzNjM3&#xa;YzFjZDI0MjQ1MzVhOC5hZDliNzFmNmZlNzBhOTgxZmQ1MWJlMDNiNTRiYzZiNC50&#xa;cmFlZmlrLmRlZmF1bHQwDQYJKoZIhvcNAQELBQADggEBAFLdc/keUykWRX4iKXlW&#xa;pK1zO9RvaKX9p3UGeKxmancre2Vs1F8LRmNFhebWqOlb/ptL6ogip5djNovYZtad&#xa;2nXRW3t+1fcJ6x5iOXxq3yX6zKpkT4mz6ZXGxlDoBaScIFaC+u+zL6ybFaQtyHMm&#xa;gAVbSZp5Bfp9Y+nNEdqQdWZirmlv2nM5CWWeaF9i3nTrzbwBuNXxJrmmhCuyHyFX&#xa;b0QKyfeM4JibYPhjetTPqfrarJESmwiz3BS+pBxuf6aBo7+1FoxuvjlIf5NPOX9k&#xa;sk1xsXY5USSJtFSOHM9riSwSFBG29Ry7rMwguGcSABlt+2CFibYoMqy7yVQ9NS8O&#xa;XzQ=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="303861" rttvar="227898" to="1215453"/>
+</host>
+<runstats><finished time="1796810887" timestr="Wed Dec  9 12:08:07 2026" summary="Nmap done at Wed Dec  9 12:08:07 2026; 1 IP address (1 host up) scanned in 41.27 seconds" elapsed="41.27" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

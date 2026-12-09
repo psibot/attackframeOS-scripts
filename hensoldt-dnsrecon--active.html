@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!-- This file was created with the aha Ansi HTML Adapter. https://github.com/theZiz/aha -->
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="application/xml+xhtml; charset=UTF-8"/>
+<title>hensoldt.net DNS recon</title>
+</head>
+<body>
+<pre>
+<span style="color:#00ffff;">    ╔═══════════════════════════════════════════════════════════════╗
+    ║   █████╗ ████████╗████████╗ █████╗  ██████╗██╗  ██╗            ║
+    ║  ██╔══██╗╚══██╔══╝╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝            ║
+    ║  ███████║   ██║      ██║   ███████║██║     █████╔╝  F R A M E   ║
+    ║  ██╔══██║   ██║      ██║   ██╔══██║██║     ██╔═██╗             ║
+    ║  ██║  ██║   ██║      ██║   ██║  ██║╚██████╗██║  ██╗            ║
+    ║  ╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝            ║
+    ║            D N S   /   I N T E R N E T   R E C O N             ║
+    ╚═══════════════════════════════════════════════════════════════╝
+</span>
+<span style="color:#00ffff;">  TARGET   </span><span style="color:#39ff14;">hensoldt.net</span>
+<span style="color:#00ffff;">  MODE     </span><span style="color:#39ff14;">ACTIVE (zone-transfer + NS probes enabled)</span>
+<span style="color:#00ffff;">  DATE     </span><span style="color:#39ff14;">2026-12-09 09:32 UTC</span>
+<span style="color:#00ffff;">  TOOLS    </span><span style="color:#39ff14;">dig curl jq openssl </span>
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 01 ]</span> <span style="font-weight:bold;">Name servers (NS)</span>
+<span style="color:#78828c;">  ╰─ why: Who is authoritative for the zone. Check provider diversity — a single provider is a single point of failure, and tells us which servers to probe.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">pns.dtag.de.</span>
+      <span style="color:#39ff14;">secondary004.dtag.net.</span>
+  <span style="color:#39ff14;">[+]</span> NS spread across 2 provider domains
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 02 ]</span> <span style="font-weight:bold;">Start of Authority (SOA)</span>
+<span style="color:#78828c;">  ╰─ why: Primary master, admin contact, and serial. A non-date serial or odd timers hint at the management style / provider.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">pns.dtag.de. root.hensoldt.net. 2018096369 10000 1800 604800 40000</span>
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 03 ]</span> <span style="font-weight:bold;">Apex + www addresses (A / AAAA / CNAME)</span>
+<span style="color:#78828c;">  ╰─ why: Where the primary web presence lives. CNAMEs to a SaaS/CDN flag hosting dependencies and possible takeover surface.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#00ffff;">[*]</span> hensoldt.net
+      <span style="color:#39ff14;">76.76.21.21</span>
+  <span style="color:#00ffff;">[*]</span> www.hensoldt.net
+      <span style="color:#39ff14;">cname.vercel-dns.com.</span>
+      <span style="color:#39ff14;">66.33.60.129</span>
+      <span style="color:#39ff14;">76.76.21.22</span>
+      <span style="color:#39ff14;">cname.vercel-dns.com.</span>
+      <span style="color:#39ff14;">cname.vercel-dns.com.</span>
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 04 ]</span> <span style="font-weight:bold;">Mail exchangers (MX)</span>
+<span style="color:#78828c;">  ╰─ why: Inbound mail path. Count of records = redundancy; the host(s) feed the SMTP + DANE checks later.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">0 mx.hensoldt.net.</span>
+  <span style="color:#ffbe00;">[!]</span> Single MX published — no inbound redundancy
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 05 ]</span> <span style="font-weight:bold;">SPF — Sender Policy Framework</span>
+<span style="color:#78828c;">  ╰─ why: Which senders may use the domain. We check the 'all' qualifier (-all = hard fail) and count DNS lookups (RFC 7208 cap is 10).</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">v=spf1 mx ip4:195.34.188.30 ip4:62.159.42.133 ip4:109.70.193.182 ip4:109.70.193.183 ip4:212.237.172.14 ip4:109.70.193.185 ip4:212.237.172.20 ip4:185.161.152.136 ip4:185.161.152.137 ip4:194.15.135.91 include:_spf.cmail.ondemand.com include:spf.crsend.com i nclude:spf.protection.outlook.com -all</span>
+  <span style="color:#39ff14;">[+]</span> Ends in -all (hard fail)
+  <span style="color:#00ffff;">[*]</span> Lookup-generating mechanisms (flat, recurse manually): 3
+      ↳ include:_spf.cmail.ondemand.com
+      ↳ include:spf.crsend.com
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 06 ]</span> <span style="font-weight:bold;">DMARC — policy &amp; enforcement</span>
+<span style="color:#78828c;">  ╰─ why: The real anti-spoof control. p= policy, and crucially pct= : a low pct means most failing mail is NOT enforced.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">v=DMARC1; p=quarantine; rua=mailto:dmarc@hensoldt.net; ruf=mailto:dmarc@hensoldt.net; fo=0:1:d:s; pct=10;  </span>
+  <span style="color:#ffbe00;">[!]</span> Policy p=quarantine
+  <span style="color:#ff2d55;">[-]</span> pct=10 — only 10% of failing mail is enforced; the rest is delivered
+  <span style="color:#ffbe00;">[!]</span> No sp= — subdomains inherit p (quarantine) with default relaxed alignment
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 07 ]</span> <span style="font-weight:bold;">DKIM — selector sweep + key strength</span>
+<span style="color:#78828c;">  ╰─ why: Signing keys. We probe common selectors and flag keys under 2048-bit (RFC 8301).</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#00ffff;">[*]</span> selector: selector1
+      <span style="color:#39ff14;">selector1-hensoldt-net._domainkey.hensoldtgroup.onmicrosoft.com.</span>
+      <span style="color:#39ff14;">&quot;v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDmfx4bSUtk+R/Cyg1PGWiBze06VeX2UsYJXjf10FR+C98ecVf+pj/GVcEMsy1UvaXT3LXRtDbUCfxENBcU+yXBG5I2j8mSNjCfgCaQxJxuwFBGpEe3GEFt6J37mHjbntbvBTpWcNopFimCQVrvfGgaVV08pMY0YAQiF/eEzzqL6QIDAQAB;&quot;</span>
+      <span style="color:#39ff14;">selector1-hensoldt-net._domainkey.hensoldtgroup.onmicrosoft.com.</span>
+  <span style="color:#ff2d55;">[-]</span> Key is 1024 bit (weak, &lt; 2048)
+  <span style="color:#00ffff;">[*]</span> selector: selector2
+      <span style="color:#39ff14;">selector2-hensoldt-net._domainkey.hensoldtgroup.onmicrosoft.com.</span>
+      <span style="color:#39ff14;">&quot;v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSGm3LcwPiwpZsCcbX2buLZeY37HjEAh4m/7bqQimWKCVx1swAHZ/0vAWv3KFzN0MkM3NN1rb/mz4DgyJggJKm6s1NJIHuCyCdcmyxrVac6chm+ncdUZ6jZGPy2n1dABKRg4P+Jlg6VfwL2XQVmwkgkG+N4iYAOdPnmBnMLmCwzQIDAQAB;&quot;</span>
+      <span style="color:#39ff14;">selector2-hensoldt-net._domainkey.hensoldtgroup.onmicrosoft.com.</span>
+  <span style="color:#ff2d55;">[-]</span> Key is 1024 bit (weak, &lt; 2048)
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 08 ]</span> <span style="font-weight:bold;">MTA-STS &amp; TLS-RPT</span>
+<span style="color:#78828c;">  ╰─ why: SMTP transport hardening. MTA-STS stops STARTTLS downgrade; TLS-RPT gives failure telemetry. Absence = both missing.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#ff2d55;">[-]</span> _mta-sts.hensoldt.net — not deployed
+  <span style="color:#ff2d55;">[-]</span> _smtp._tls.hensoldt.net — not deployed
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 09 ]</span> <span style="font-weight:bold;">CAA — certificate issuance control</span>
+<span style="color:#78828c;">  ╰─ why: Restricts which CAs may issue for the domain. Empty = any public CA can issue.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#ff2d55;">[-]</span> No CAA — any CA may issue certificates
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 10 ]</span> <span style="font-weight:bold;">DNSSEC — zone signing &amp; chain of trust</span>
+<span style="color:#78828c;">  ╰─ why: Signed zones resist cache poisoning and enable DANE. We check for a DS at the parent and DNSKEY in the zone.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#ff2d55;">[-]</span> DNSSEC not deployed (no DS / DNSKEY) — DANE impossible, spoofing risk
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 11 ]</span> <span style="font-weight:bold;">DANE / TLSA on MX</span>
+<span style="color:#78828c;">  ╰─ why: TLSA pins the MX certificate. Only meaningful with DNSSEC; recommended by BSI TR-03108.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#ffbe00;">[!]</span> No TLSA on _25._tcp.mx.hensoldt.net
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 12 ]</span> <span style="font-weight:bold;">Certificate Transparency — subdomain inventory</span>
+<span style="color:#78828c;">  ╰─ why: CT logs leak every hostname a cert was issued for — the fastest passive subdomain source, no traffic to the target.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#39ff14;">[+]</span> 195 unique names from crt.sh:
+      <span style="color:#39ff14;">access.hensoldt.net</span>
+      <span style="color:#39ff14;">aibot360-de.hensoldt.net</span>
+      <span style="color:#39ff14;">aibot360.hensoldt.net</span>
+      <span style="color:#39ff14;">analytics.hensoldt.net</span>
+      <span style="color:#39ff14;">annualreport2020.hensoldt.net</span>
+      <span style="color:#39ff14;">annualreport2021.hensoldt.net</span>
+      <span style="color:#39ff14;">annualreport2022.hensoldt.net</span>
+      <span style="color:#39ff14;">annualreport2023.hensoldt.net</span>
+      <span style="color:#39ff14;">annualreport.hensoldt.net</span>
+      <span style="color:#39ff14;">app.hensoldt.net</span>
+      <span style="color:#39ff14;">apps-test.hensoldt.net</span>
+      <span style="color:#39ff14;">autodiscover.hensoldt.net</span>
+      <span style="color:#39ff14;">avionics.hensoldt.net</span>
+      <span style="color:#39ff14;">av.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">bugtracker.hensoldt.net</span>
+      <span style="color:#39ff14;">cloud.test.my.hensoldt.net</span>
+      <span style="color:#39ff14;">collab-edge.hensoldt.net</span>
+      <span style="color:#39ff14;">conferencing2.hensoldt.net</span>
+      <span style="color:#39ff14;">conferencing.hensoldt.net</span>
+      <span style="color:#39ff14;">confluence-rag.app.hensoldt.net</span>
+      <span style="color:#39ff14;">core.hensoldt.net</span>
+      <span style="color:#39ff14;">crl.app.hensoldt.net</span>
+      <span style="color:#39ff14;">crl.hensoldt.net</span>
+      <span style="color:#39ff14;">dam.hensoldt.net</span>
+      <span style="color:#39ff14;">datax.hensoldt.net</span>
+      <span style="color:#39ff14;">deokorevpx01.hensoldt.net</span>
+      <span style="color:#39ff14;">deokorevpx01-mgmt.hensoldt.net</span>
+      <span style="color:#39ff14;">deokosfboweb.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">deokowac.hensoldt.net</span>
+      <span style="color:#39ff14;">deokowac.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">dev21.hensoldt.net</span>
+      <span style="color:#39ff14;">devices.hensoldt.net</span>
+      <span style="color:#39ff14;">dialin.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">dwa.app.hensoldt.net</span>
+      <span style="color:#39ff14;">ems-dl.app.hensoldt.net</span>
+      <span style="color:#39ff14;">extranet.hensoldt.net</span>
+      <span style="color:#39ff14;">extranettest.hensoldt.net</span>
+      <span style="color:#39ff14;">fi1.app.hensoldt.net</span>
+      <span style="color:#39ff14;">fileexchange.app.hensoldt.net</span>
+      <span style="color:#39ff14;">fileexchange-dev.app.hensoldt.net</span>
+      <span style="color:#39ff14;">file.hensoldt.net</span>
+      <span style="color:#39ff14;">foss.hensoldt.net</span>
+      <span style="color:#39ff14;">fr.hensoldt.net</span>
+      <span style="color:#39ff14;">gi1.app.hensoldt.net</span>
+      <span style="color:#39ff14;">guest01.app.hensoldt.net</span>
+      <span style="color:#39ff14;">guest02.app.hensoldt.net</span>
+      <span style="color:#39ff14;">guest-access.hensoldt.net</span>
+      <span style="color:#39ff14;">guest-optronics.hensoldt.net</span>
+      <span style="color:#39ff14;">hensoldtcmg01.hensoldt.net</span>
+      <span style="color:#39ff14;">hensoldt.net</span>
+      <span style="color:#39ff14;">hhte.hensoldt.net</span>
+      <span style="color:#39ff14;">hub.hensoldt.net</span>
+      <span style="color:#39ff14;">hubopt.hensoldt.net</span>
+      <span style="color:#39ff14;">hybrid.hensoldt.net</span>
+      <span style="color:#39ff14;">ibt.app.hensoldt.net</span>
+      <span style="color:#39ff14;">ideas.hensoldt.net</span>
+      <span style="color:#39ff14;">idp-fac.app.hensoldt.net</span>
+      <span style="color:#39ff14;">intra.hensoldt.net</span>
+      <span style="color:#39ff14;">investors.hensoldt.net</span>
+      <span style="color:#39ff14;">jobs-esg.hensoldt.net</span>
+      <span style="color:#39ff14;">jobs.hensoldt.net</span>
+      <span style="color:#39ff14;">link.hensoldt.net</span>
+      <span style="color:#39ff14;">lyncdiscover.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">mail-vpn.hensoldt.net</span>
+      <span style="color:#39ff14;">malsplus.bugtracker.hensoldt.net</span>
+      <span style="color:#39ff14;">mdm2.hensoldt.net</span>
+      <span style="color:#39ff14;">mdm.hensoldt.net</span>
+      <span style="color:#39ff14;">meet.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">mx1.hensoldt.net</span>
+      <span style="color:#39ff14;">mx2.hensoldt.net</span>
+      <span style="color:#39ff14;">mx.hensoldt.net</span>
+      <span style="color:#39ff14;">my.hensoldt.net</span>
+      <span style="color:#39ff14;">ncloud.avionics.app.hensoldt.net</span>
+      <span style="color:#39ff14;">out-cx0.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">out-cx1.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">out-fx0.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">out-fx1.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">out-pepp-test.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">owatestwac.hensoldt.net</span>
+      <span style="color:#39ff14;">panorama.app.hensoldt.net</span>
+      <span style="color:#39ff14;">pi-cl.prod.hensoldt.net</span>
+      <span style="color:#39ff14;">pi-cl.test.hensoldt.net</span>
+      <span style="color:#39ff14;">pki2.app.hensoldt.net</span>
+      <span style="color:#39ff14;">pki2.hensoldt.net</span>
+      <span style="color:#39ff14;">pki.app.hensoldt.net</span>
+      <span style="color:#39ff14;">pki.hensoldt.net</span>
+      <span style="color:#39ff14;">planon.hensoldt.net</span>
+      <span style="color:#39ff14;">portal.hensoldt.net</span>
+      <span style="color:#39ff14;">sbc-fdh.hensoldt.net</span>
+      <span style="color:#39ff14;">sbc-fel.hensoldt.net</span>
+      <span style="color:#39ff14;">sbc.hensoldt.net</span>
+      <span style="color:#39ff14;">sbc-oko.hensoldt.net</span>
+      <span style="color:#39ff14;">sbc-otn.hensoldt.net</span>
+      <span style="color:#39ff14;">securemail.hensoldt.net</span>
+      <span style="color:#39ff14;">sentry-1.hensoldt.net</span>
+      <span style="color:#39ff14;">sentry-2.hensoldt.net</span>
+      <span style="color:#39ff14;">sentry-3.hensoldt.net</span>
+      <span style="color:#39ff14;">sentry-4.hensoldt.net</span>
+      <span style="color:#39ff14;">servicedesk.hensoldt.net</span>
+      <span style="color:#39ff14;">servicedesk-test.hensoldt.net</span>
+      <span style="color:#39ff14;">services.hensoldt.net</span>
+      <span style="color:#39ff14;">sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">share4ee.hensoldt.net</span>
+      <span style="color:#39ff14;">signiflow.za.app.hensoldt.net</span>
+      <span style="color:#39ff14;">sip.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">spambox.app.hensoldt.net</span>
+      <span style="color:#39ff14;">stage.my.hensoldt.net</span>
+      <span style="color:#39ff14;">staging.thermography.hensoldt.net</span>
+      <span style="color:#39ff14;">staging.xpeller.hensoldt.net</span>
+      <span style="color:#39ff14;">strapi.hensoldt.net</span>
+      <span style="color:#39ff14;">test.malsplus.bugtracker.hensoldt.net</span>
+      <span style="color:#39ff14;">test.my.hensoldt.net</span>
+      <span style="color:#39ff14;">thermography.hensoldt.net</span>
+      <span style="color:#39ff14;">uk.hensoldt.net</span>
+      <span style="color:#39ff14;">ulmg-vpn-gw002.app.hensoldt.net</span>
+      <span style="color:#39ff14;">userlogin.hensoldt.net</span>
+      <span style="color:#39ff14;">vcgateway01.hensoldt.net</span>
+      <span style="color:#39ff14;">vcgateway02.hensoldt.net</span>
+      <span style="color:#39ff14;">videoconferencing.hensoldt.net</span>
+      <span style="color:#39ff14;">w1.hensoldt.net</span>
+      <span style="color:#39ff14;">w2.hensoldt.net</span>
+      <span style="color:#39ff14;">w3.hensoldt.net</span>
+      <span style="color:#39ff14;">w4.hensoldt.net</span>
+      <span style="color:#39ff14;">w5.hensoldt.net</span>
+      <span style="color:#39ff14;">webconf.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">welcome.hensoldt.net</span>
+      <span style="color:#39ff14;">workplace.app.hensoldt.net</span>
+      <span style="color:#39ff14;">workplace-gov.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.access.hensoldt.net</span>
+      <span style="color:#39ff14;">www.analytics.hensoldt.net</span>
+      <span style="color:#39ff14;">www.apps-test.hensoldt.net</span>
+      <span style="color:#39ff14;">www.autodiscover.hensoldt.net</span>
+      <span style="color:#39ff14;">www.avionics.hensoldt.net</span>
+      <span style="color:#39ff14;">www.cloud.test.my.hensoldt.net</span>
+      <span style="color:#39ff14;">www.conferencing2.hensoldt.net</span>
+      <span style="color:#39ff14;">www.conferencing.hensoldt.net</span>
+      <span style="color:#39ff14;">www.core.hensoldt.net</span>
+      <span style="color:#39ff14;">www.datax.hensoldt.net</span>
+      <span style="color:#39ff14;">www.deokorevpx01.hensoldt.net</span>
+      <span style="color:#39ff14;">www.deokowac.hensoldt.net</span>
+      <span style="color:#39ff14;">www.dev21.hensoldt.net</span>
+      <span style="color:#39ff14;">www.devices.hensoldt.net</span>
+      <span style="color:#39ff14;">www.dwa.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.extranet.hensoldt.net</span>
+      <span style="color:#39ff14;">www.extranettest.hensoldt.net</span>
+      <span style="color:#39ff14;">www.fileexchange.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.fileexchange-dev.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.foss.hensoldt.net</span>
+      <span style="color:#39ff14;">www.fr.hensoldt.net</span>
+      <span style="color:#39ff14;">www.guest-access.hensoldt.net</span>
+      <span style="color:#39ff14;">www.guest-optronics.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hensoldtcmg01.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hhte.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hub.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hubopt.hensoldt.net</span>
+      <span style="color:#39ff14;">www.hybrid.hensoldt.net</span>
+      <span style="color:#39ff14;">www.intra.hensoldt.net</span>
+      <span style="color:#39ff14;">www.investors.hensoldt.net</span>
+      <span style="color:#39ff14;">www.jobs.hensoldt.net</span>
+      <span style="color:#39ff14;">www.mdm.hensoldt.net</span>
+      <span style="color:#39ff14;">www.my.hensoldt.net</span>
+      <span style="color:#39ff14;">www.out-pepp-test.sapcloud.hensoldt.net</span>
+      <span style="color:#39ff14;">www.owatestwac.hensoldt.net</span>
+      <span style="color:#39ff14;">www.pi-cl.prod.hensoldt.net</span>
+      <span style="color:#39ff14;">www.pi-cl.test.hensoldt.net</span>
+      <span style="color:#39ff14;">www.planon.hensoldt.net</span>
+      <span style="color:#39ff14;">www.portal.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sbc-fdh.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sbc-fel.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sbc.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sbc-oko.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sbc-otn.hensoldt.net</span>
+      <span style="color:#39ff14;">www.securemail.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sentry-1.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sentry-2.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sentry-3.hensoldt.net</span>
+      <span style="color:#39ff14;">www.sentry-4.hensoldt.net</span>
+      <span style="color:#39ff14;">www.servicedesk.hensoldt.net</span>
+      <span style="color:#39ff14;">www.services.hensoldt.net</span>
+      <span style="color:#39ff14;">www.stage.my.hensoldt.net</span>
+      <span style="color:#39ff14;">www.strapi.hensoldt.net</span>
+      <span style="color:#39ff14;">www.test.my.hensoldt.net</span>
+      <span style="color:#39ff14;">www.thermography.hensoldt.net</span>
+      <span style="color:#39ff14;">www.uk.hensoldt.net</span>
+      <span style="color:#39ff14;">www.ulmg-vpn-gw002.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.vcgateway01.hensoldt.net</span>
+      <span style="color:#39ff14;">www.vcgateway02.hensoldt.net</span>
+      <span style="color:#39ff14;">www.workplace.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.workplace-gov.app.hensoldt.net</span>
+      <span style="color:#39ff14;">www.xpeller.hensoldt.net</span>
+      <span style="color:#39ff14;">xmpp.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">xpeller.hensoldt.net</span>
+      <span style="color:#39ff14;">zaprysfboweb.sfbo.hensoldt.net</span>
+      <span style="color:#39ff14;">zaprywac.sfbo.hensoldt.net</span>
+  <span style="color:#00ffff;">[*]</span> Saved → ct_hensoldt.net.txt
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 13 ]</span> <span style="font-weight:bold;">Verification / ownership TXT tokens</span>
+<span style="color:#78828c;">  ╰─ why: SaaS verification tokens reveal which third-party platforms the org uses — useful context and phishing pretext intel.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+      <span style="color:#39ff14;">google-site-verification=pGMDaEiz5qRQ2zgX0wCOvaZ88DsfNgjx0xVdrLq6TUU</span>
+      <span style="color:#39ff14;">google-gws-recovery-domain-verification=49901005</span>
+      <span style="color:#39ff14;">apple-domain-verification=gcGH9XnyEOPvHdTi</span>
+      <span style="color:#39ff14;">docusign=ec0b889d-cb04-441e-ba59-3b51006a27d8</span>
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 14 ]</span> <span style="font-weight:bold;">Zone transfer (AXFR) — AUTHORISED ONLY</span>
+<span style="color:#78828c;">  ╰─ why: A misconfigured NS that allows AXFR dumps the entire zone. Throttled, one query per NS. Requires RoE sign-off.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#00ffff;">[*]</span> AXFR @ pns.dtag.de
+  <span style="color:#39ff14;">[+]</span> pns.dtag.de refused AXFR
+  <span style="color:#00ffff;">[*]</span> AXFR @ secondary004.dtag.net
+  <span style="color:#39ff14;">[+]</span> secondary004.dtag.net refused AXFR
+
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#00ffff;">[ STEP 15 ]</span> <span style="font-weight:bold;">NS fingerprint &amp; open-recursion — AUTHORISED ONLY</span>
+<span style="color:#78828c;">  ╰─ why: version.bind leaks the resolver build; open recursion on an authoritative NS enables amplification/poisoning.</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+  <span style="color:#ffbe00;">[!]</span> pns.dtag.de version.bind: DomainNameServer
+  <span style="color:#39ff14;">[+]</span> pns.dtag.de refuses recursion
+  <span style="color:#ffbe00;">[!]</span> secondary004.dtag.net version.bind: DomainNameServer
+  <span style="color:#39ff14;">[+]</span> secondary004.dtag.net refuses recursion
+
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+<span style="font-weight:bold;"></span><span style="font-weight:bold;color:#39ff14;">  RECON COMPLETE</span>  — <span style="color:#00ffff;">hensoldt.net</span>
+<span style="color:#78828c;">  Artefacts written to: /home/deamon/Git/attackframeOS-scripts</span>
+<span style="color:#ff00aa;">────────────────────────────────────────────────────────────────────</span>
+</pre>
+</body>
+</html>

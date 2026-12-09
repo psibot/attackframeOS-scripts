@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.93 scan initiated Wed Dec  9 08:38:47 2026 as: /usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-212.237.172.17.xml 212.237.172.17 -->
+<nmaprun scanner="nmap" args="/usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80 -oX /data/runs/francois3/raw/svc-212.237.172.17.xml 212.237.172.17" start="1796805527" startstr="Wed Dec  9 08:38:47 2026" version="7.93" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="80"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796805560" endtime="1796805578"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="212.237.172.17" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+</ports>
+<times srtt="418255" rttvar="418255" to="1250000"/>
+</host>
+<postscript><script id="vulners" output="&#xa;  Ran without an API key.&#xa;  A key adds more detail per finding - exploitation status, titles&#xa;  and dates - and can identify software this scan could not name&#xa;  from its raw banner alone.&#xa;  Get a free key at https://vulners.com/userinfo&#xa;  (register first at https://vulners.com/), then either:&#xa;    * put it in ~/.nmap/vulners.key   - picked up automatically&#xa;    * or set VULNERS_API_KEY in the environment"/></postscript><runstats><finished time="1796805578" timestr="Wed Dec  9 08:39:38 2026" summary="Nmap done at Wed Dec  9 08:39:38 2026; 1 IP address (1 host up) scanned in 51.19 seconds" elapsed="51.19" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,39 @@
+# Maintainer: Coenraad <coenraad@techsurve.com>
+# WarCarrier — live wardriving helm for attackframeOS (part of attackframeOS-scripts).
+#
+# Built in-tree: this PKGBUILD lives in warcarrier/packaging/arch/, so the project root is two
+# directories up. From this directory run:  makepkg -si
+# Bump pkgver together with src/warcarrier/__init__.py and pyproject.toml.
+pkgname=warcarrier
+pkgver=0.3.0
+pkgrel=1
+pkgdesc="Live wardriving helm on Kismet + gpsd: Wi-Fi/Bluetooth/GPS dashboard, SDR spectrum, GeoJSON/KML/WiGLE reports"
+arch=('any')
+url="https://github.com/techsurve/attackframeOS-scripts"
+license=('GPL-3.0-or-later')
+depends=('python' 'python-textual' 'python-httpx')
+optdepends=('kismet: Wi-Fi and Bluetooth capture (needed to run the helm)'
+            'gpsd: GPS position and satellites'
+            'hackrf: spectrum view via hackrf_sweep'
+            'ubertooth: 2.4 GHz spectrum view via ubertooth-specan')
+makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
+options=('!debug')
+
+_root="${startdir}/../.."
+
+build() {
+  # Copy only what the wheel needs into $srcdir so the repository tree stays clean.
+  rm -rf "$srcdir/tree"
+  mkdir -p "$srcdir/tree"
+  cp -r "$_root/pyproject.toml" "$_root/README.md" "$_root/src" "$srcdir/tree/"
+  cd "$srcdir/tree"
+  python -m build --wheel --no-isolation
+}
+
+package() {
+  python -m installer --destdir="$pkgdir" --prefix=/usr \
+    "$srcdir/tree/dist/${pkgname}-${pkgver}-py3-none-any.whl"
+  install -Dm644 "$_root/packaging/warcarrier.desktop" \
+    "$pkgdir/usr/share/applications/warcarrier.desktop"
+  install -Dm644 "$_root/README.md" "$pkgdir/usr/share/doc/$pkgname/README.md"
+}

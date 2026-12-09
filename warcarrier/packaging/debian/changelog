@@ -1,0 +1,7 @@
+warcarrier (0.3.0-1) unstable; urgency=medium
+
+  * Spectrum view (hackrf_sweep, ubertooth-specan) and GeoJSON/KML/WiGLE
+    reports with an offline map.
+  * Initial Debian packaging.
+
+ -- Coenraad <coenraad@techsurve.com>  Fri, 04 Dec 2026 13:50:00 +0200

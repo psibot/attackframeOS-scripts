@@ -1,4 +1,4 @@
-from conftest import SKY, TPV, fake_gpsd, kismet_transport
+from conftest import SKY, TPV, fake_gpsd, fake_spectrum, kismet_transport
 from textual.widgets import DataTable, Static
 
 import json
@@ -99,6 +99,40 @@ async def test_bluetooth_panel_and_recording_keys(tmp_path, kismet_aps, kismet_b
         rec = text_of(app, "#recorder")
         assert "Waypts  1" in rec and "Snaps   1" in rec and "2 targets" in rec and "Earbuds LE" in rec
         assert "catchme 2 hits" in text_of(app, "#topbar")
+
+
+async def test_spectrum_screen(kismet_aps):
+    from warcarrier.app import SpectrumScreen, SpectrumBars
+    src = fake_spectrum((2412, -55), (2412, -80), (2437, -60), (2462, -90))
+    k = KismetClient("http://k:2501", transport=kismet_transport(kismet_aps))
+    app = WarCarrier(k, None, interval=0.05, window=3600, spectrum_source=src, spectrum_label="hackrf")
+    async with app.run_test(size=(160, 45)) as pilot:
+        await pilot.pause(0.2)
+        await pilot.press("f")                      # open spectrum view
+        await pilot.pause(0.4)
+        screen = app.screen
+        assert isinstance(screen, SpectrumScreen)
+        assert screen.spectrum.count == 3           # 2412, 2437, 2462
+        assert screen.spectrum.peak[2412] == -55    # peak-hold kept the strongest
+        head = str(screen.query_one("#spec_head", Static).render())
+        assert "2412" in head and "2462 MHz" in head
+        await pilot.press("p")                       # clear peak-hold -> back to current
+        await pilot.pause(0.1)
+        assert screen.spectrum.peak[2412] == -80
+        await pilot.press("escape")                  # close, back to helm
+        await pilot.pause(0.1)
+        assert not isinstance(app.screen, SpectrumScreen)
+
+
+async def test_spectrum_absent_warns(kismet_aps):
+    k = KismetClient("http://k:2501", transport=kismet_transport(kismet_aps))
+    app = WarCarrier(k, None, interval=0.05, window=3600)  # no spectrum source
+    async with app.run_test(size=(140, 40)) as pilot:
+        await pilot.pause(0.2)
+        await pilot.press("f")  # should warn, not open a screen or crash
+        await pilot.pause(0.1)
+        from warcarrier.app import SpectrumScreen
+        assert not isinstance(app.screen, SpectrumScreen)
 
 
 async def test_bluetooth_absent(kismet_aps):

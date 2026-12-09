@@ -1,0 +1,10 @@
+Package: kali-anonsurf
+Version: 1.4.0.0
+Architecture: all
+Maintainer: Und3rf10w
+Installed-Size: 64
+Depends: secure-delete, tor, i2p
+Recommends: gtkdialog, socat, gufw, proxychains, openvpn
+Section: net
+Priority: optional
+Description: Parrot stealth and anon scripts, ported to work with Kali Linux

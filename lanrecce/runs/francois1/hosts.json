@@ -1,0 +1,621 @@
+{
+ "185.29.29.85": {
+  "ip": "185.29.29.85",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "164.30.19.153": {
+  "ip": "164.30.19.153",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "22/tcp": {
+    "port": 22,
+    "proto": "tcp",
+    "service": "ssh",
+    "product": "OpenSSH",
+    "version": "9.6p1 Ubuntu 3ubuntu13.20",
+    "extrainfo": "Ubuntu Linux; protocol 2.0",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:openbsd:openssh:9.6p1",
+     "cpe:/o:linux:linux_kernel"
+    ],
+    "scripts": {
+     "vulners": "\n  cpe:/a:openbsd:openssh:9.6p1: \n    \tPACKETSTORM:179290\t10.0\thttps://vulners.com/packetstorm/PACKETSTORM:179290\t*EXPLOIT*\n    \t1EEC8894-D2F7-547C-827C-915BE866875C\t10.0\thttps://vulners.com/githubexploit/1EEC8894-D2F7-547C-827C-915BE866875C\t*EXPLOIT*\n    \t09B905C6-CD97-54E6-AD97-B0DD1AC4771B\t10.0\thttps://vulners.com/githubexploit/09B905C6-CD97-54E6-AD97-B0DD1AC4771B\t*EXPLOIT*\n    \t9D6C1179-343F-5F43-9E3E-825A965D4E41\t9.8\thttps://vulners.com/githubexploit/9D6C1179-343F-5F43-9E3E-825A965D4E41\t*EXPLOIT*\n    \t33D623F7-98E0-5F75-80FA-81AA666D1340\t9.8\thttps://vulners.com/githubexploit/33D623F7-98E0-5F75-80FA-81AA666D1340\t*EXPLOIT*\n    \tPACKETSTORM:244535\t9.4\thttps://vulners.com/packetstorm/PACKETSTORM:244535\t*EXPLOIT*\n    \tCVE-2026-60002\t9.4\thttps://vulners.com/cve/CVE-2026-60002\n    \t9B79FBA3-FD5F-511A-A259-4168263DF661\t9.4\thttps://vulners.com/githubexploit/9B79FBA3-FD5F-511A-A259-4168263DF661\t*EXPLOIT*\n    \t8C1282C7-6C9E-554F-B11A-55F789291061\t9.4\thttps://vulners.com/sploithound/8C1282C7-6C9E-554F-B11A-55F789291061\t*EXPLOIT*\n    \tF8981437-1287-5B69-93F1-657DFB1DCE59\t9.3\thttps://vulners.com/githubexploit/F8981437-1287-5B69-93F1-657DFB1DCE59\t*EXPLOIT*\n    \tCB2926E1-2355-5C82-A42A-D4F72F114F9B\t9.3\thttps://vulners.com/githubexploit/CB2926E1-2355-5C82-A42A-D4F72F114F9B\t*EXPLOIT*\n    \tB6C4923E-8565-5D3E-8E68-8D182C3DAD5C\t9.3\thttps://vulners.com/githubexploit/B6C4923E-8565-5D3E-8E68-8D182C3DAD5C\t*EXPLOIT*\n    \t8DEE261C-33D4-5057-BA46-E4293B705BAE\t9.3\thttps://vulners.com/githubexploit/8DEE261C-33D4-5057-BA46-E4293B705BAE\t*EXPLOIT*\n    \t6FD8F914-B663-533D-8866-23313FD37804\t9.3\thttps://vulners.com/githubexploit/6FD8F914-B663-533D-8866-23313FD37804\t*EXPLOIT*\n    \tSNYK:CONAN-OPENSSH-10078687\t9.2\thttps://vulners.com/snyk/SNYK:CONAN-OPENSSH-10078687\n    \tPACKETSTORM:190587\t8.1\thttps://vulners.com/packetstorm/PACKETSTORM:190587\t*EXPLOIT*\n    \tMSF:EXPLOIT-LINUX-SSH-OPENSSH_MUSL_CRYPT_BYPASS-\t8.1\thttps://vulners.com/metasploit/MSF:EXPLOIT-LINUX-SSH-OPENSSH_MUSL_CRYPT_BYPASS-\t*EXPLOIT*\n    \tKS:SCANNER-SSH-OPENSSH_CVE_2026_123158_DETECT\t8.1\thttps://vulners.com/kittysploit/KS:SCANNER-SSH-OPENSSH_CVE_2026_123158_DETECT\t*EXPLOIT*\n    \tKS:EXPLOITS-LINUX-SSH-OPENSSH_CVE_2026_123158_SSHHOLE\t8.1\thttps://vulners.com/kittysploit/KS:EXPLOITS-LINUX-SSH-OPENSSH_CVE_2026_123158_SSHHOLE\t*EXPLOIT*\n    \tFB2E9ED1-43D7-585C-A197-0D6628B20134\t8.1\thttps://vulners.com/githubexploit/FB2E9ED1-43D7-585C-A197-0D6628B20134\t*EXPLOIT*\n    \tFA3992CE-9C4C-5350-8134-177126E0BD3F\t8.1\thttps://vulners.com/githubexploit/FA3992CE-9C4C-5350-8134-177126E0BD3F\t*EXPLOIT*\n    \tF8FFD1C8-DD2C-55E6-B8FB-2EB17A8DACA5\t8.1\thttps://vulners.com/sploithound/F8FFD1C8-DD2C-55E6-B8FB-2EB17A8DACA5\t*EXPLOIT*\n    \tF26738BD-EB3D-5373-8EB9-E8B44912B0FA\t8.1\thttps://vulners.com/githubexploit/F26738BD-EB3D-5373-8EB9-E8B44912B0FA\t*EXPLOIT*\n    \tEFD615F0-8F17-5471-AA83-0F491FD497AF\t8.1\thttps://vulners.com/githubexploit/EFD615F0-8F17-5471-AA83-0F491FD497AF\t*EXPLOIT*\n    \tEE69D1B3-D1C7-55D3-9E37-7795D7B663C4\t8.1\thttps://vulners.com/githubexploit/EE69D1B3-D1C7-55D3-9E37-7795D7B663C4\t*EXPLOIT*\n    \tEE3AD7F8-0B63-5222-AB99-E7BA7BA9A751\t8.1\thttps://vulners.com/githubexploit/EE3AD7F8-0B63-5222-AB99-E7BA7BA9A751\t*EXPLOIT*\n    \tEDB-ID:52269\t8.1\thttps://vulners.com/exploitdb/EDB-ID:52269\t*EXPLOIT*\n    \tEC20B9C2-6857-5848-848A-A9F430D13EEB\t8.1\thttps://vulners.com/githubexploit/EC20B9C2-6857-5848-848A-A9F430D13EEB\t*EXPLOIT*\n    \tEB13CBD6-BC93-5F14-A210-AC0B5A1D8572\t8.1\thttps://vulners.com/githubexploit/EB13CBD6-BC93-5F14-A210-AC0B5A1D8572\t*EXPLOIT*\n    \tE543E274-C20A-582A-8F8E-F8E3F381C345\t8.1\thttps://vulners.com/githubexploit/E543E274-C20A-582A-8F8E-F8E3F381C345\t*EXPLOIT*\n    \tE34FCCEC-226E-5A46-9B1C-BCD6EF7D3257\t8.1\thttps://vulners.com/githubexploit/E34FCCEC-226E-5A46-9B1C-BCD6EF7D3257\t*EXPLOIT*\n    \tE24EEC0A-40F7-5BBC-9E4D-7B13522FF915\t8.1\thttps://vulners.com/githubexploit/E24EEC0A-40F7-5BBC-9E4D-7B13522FF915\t*EXPLOIT*\n    \tDDA6EF40-B8C9-5A97-BAFB-E163F39AA332\t8.1\thttps://vulners.com/githubexploit/DDA6EF40-B8C9-5A97-BAFB-E163F39AA332\t*EXPLOIT*\n    \tDC1BB99A-8B57-5EE5-9AC4-3D9D59BFC346\t8.1\thttps://vulners.com/githubexploit/DC1BB99A-8B57-5EE5-9AC4-3D9D59BFC346\t*EXPLOIT*\n    \tDA18D761-BB81-54B6-85CB-CFD73CE33621\t8.1\thttps://vulners.com/githubexploit/DA18D761-BB81-54B6-85CB-CFD73CE33621\t*EXPLOIT*\n    \tD65E3FF5-61C7-5E46-BC76-13421221FB23\t8.1\thttps://vulners.com/githubexploit/D65E3FF5-61C7-5E46-BC76-13421221FB23\t*EXPLOIT*\n    \tD52370EF-02EE-507D-9212-2D8EA86CBA94\t8.1\thttps://vulners.com/githubexploit/D52370EF-02EE-507D-9212-2D8EA86CBA94\t*EXPLOIT*\n    \tCVE-2026-35414\t8.1\thttps://vulners.com/cve/CVE-2026-35414\n    \tCVE-2026-35386\t8.1\thttps://vulners.com/cve/CVE-2026-35386\n    \tCVE-2026-35385\t8.1\thttps://vulners.com/cve/CVE-2026-35385\n    \tCVE-2026-123158\t8.1\thttps://vulners.com/cve/CVE-2026-123158\n    \tCVE-2024-6387\t8.1\thttps://vulners.com/cve/CVE-2024-6387\n    \tCFEBF7AF-651A-5302-80B8-F8146D5B33A6\t8.1\thttps://vulners.com/githubexploit/CFEBF7AF-651A-5302-80B8-F8146D5B33A6\t*EXPLOIT*\n    \tCA24D32D-16A8-5A49-88BF-48D7CE062E8E\t8.1\thttps://vulners.com/githubexploit/CA24D32D-16A8-5A49-88BF-48D7CE062E8E\t*EXPLOIT*\n    \tC7BEBF2B-9C42-5FA8-80E1-3D371B3C964F\t8.1\thttps://vulners.com/githubexploit/C7BEBF2B-9C42-5FA8-80E1-3D371B3C964F\t*EXPLOIT*\n    \tC6FB6D50-F71D-5870-B671-D6A09A95627F\t8.1\thttps://vulners.com/githubexploit/C6FB6D50-F71D-5870-B671-D6A09A95627F\t*EXPLOIT*\n    \tC623D558-C162-5D17-88A5-4799A2BEC001\t8.1\thttps://vulners.com/githubexploit/C623D558-C162-5D17-88A5-4799A2BEC001\t*EXPLOIT*\n    \tC5B2D4A1-8C3B-5FF7-B620-EDE207B027A0\t8.1\thttps://vulners.com/githubexploit/C5B2D4A1-8C3B-5FF7-B620-EDE207B027A0\t*EXPLOIT*\n    \tC185263E-3E67-5550-B9C0-AB9C15351960\t8.1\thttps://vulners.com/githubexploit/C185263E-3E67-5550-B9C0-AB9C15351960\t*EXPLOIT*\n    \tC0D483B1-8E15-5E4B-BCCF-A69CAE6B07F2\t8.1\thttps://vulners.com/githubexploit/C0D483B1-8E15-5E4B-BCCF-A69CAE6B07F2\t*EXPLOIT*\n    \tBE833F9C-69B7-5632-B291-A9B34A4EEA93\t8.1\thttps://vulners.com/githubexploit/BE833F9C-69B7-5632-B291-A9B34A4EEA93\t*EXPLOIT*\n    \tBDA609DA-6936-50DC-A325-19FE2CC68562\t8.1\thttps://vulners.com/githubexploit/BDA609DA-6936-50DC-A325-19FE2CC68562\t*EXPLOIT*\n    \tBD6BCE9C-628A-5692-B6ED-917BA9E7D4E8\t8.1\thttps://vulners.com/githubexploit/BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8\t*EXPLOIT*\n    \tBA3887BD-F579-53B1-A4A4-FF49E953E1C0\t8.1\thttps://vulners.com/githubexploit/BA3887BD-F579-53B1-A4A4-FF49E953E1C0\t*EXPLOIT*\n    \tB3389CF1-F622-57BE-A586-70BF411281A9\t8.1\thttps://vulners.com/githubexploit/B3389CF1-F622-57BE-A586-70BF411281A9\t*EXPLOIT*\n    \tB1F444E0-F217-5FC0-B266-EBD48589940F\t8.1\thttps://vulners.com/githubexploit/B1F444E0-F217-5FC0-B266-EBD48589940F\t*EXPLOIT*\n    \tB168F601-4F15-5F19-B4D0-177B7B23B3E1\t8.1\thttps://vulners.com/githubexploit/B168F601-4F15-5F19-B4D0-177B7B23B3E1\t*EXPLOIT*\n    \tACB7FA4A-ECAB-5AA1-86F6-55600C3EA28A\t8.1\thttps://vulners.com/githubexploit/ACB7FA4A-ECAB-5AA1-86F6-55600C3EA28A\t*EXPLOIT*\n    \tA9CF00EB-B384-5844-A9F0-E84AC7F3589C\t8.1\thttps://vulners.com/githubexploit/A9CF00EB-B384-5844-A9F0-E84AC7F3589C\t*EXPLOIT*\n    \tA8C26D3C-EB82-528C-AA0A-8B828D6975D8\t8.1\thttps://vulners.com/githubexploit/A8C26D3C-EB82-528C-AA0A-8B828D6975D8\t*EXPLOIT*\n    \tA4F677B0-22A3-51E0-92A2-72493F722250\t8.1\thttps://vulners.com/githubexploit/A4F677B0-22A3-51E0-92A2-72493F722250\t*EXPLOIT*\n    \tA140AB08-7862-5F21-A6ED-B8C042E5E81D\t8.1\thttps://vulners.com/githubexploit/A140AB08-7862-5F21-A6ED-B8C042E5E81D\t*EXPLOIT*\n    \t92254168-3B26-54C9-B9BE-B4B7563586B5\t8.1\thttps://vulners.com/githubexploit/92254168-3B26-54C9-B9BE-B4B7563586B5\t*EXPLOIT*\n    \t91752937-D1C1-5913-A96F-72F8B8AB4280\t8.1\thttps://vulners.com/githubexploit/91752937-D1C1-5913-A96F-72F8B8AB4280\t*EXPLOIT*\n    \t912DE536-4FC7-52C7-A9FA-1A3E9C56FDBA\t8.1\thttps://vulners.com/githubexploit/912DE536-4FC7-52C7-A9FA-1A3E9C56FDBA\t*EXPLOIT*\n    \t90104C60-A887-5437-8521-545277685F55\t8.1\thttps://vulners.com/githubexploit/90104C60-A887-5437-8521-545277685F55\t*EXPLOIT*\n    \t89F96BAB-1624-51B5-B09E-E771D918D1E6\t8.1\thttps://vulners.com/githubexploit/89F96BAB-1624-51B5-B09E-E771D918D1E6\t*EXPLOIT*\n    \t872C3267-280A-5E33-967A-5A54B7C4417B\t8.1\thttps://vulners.com/githubexploit/872C3267-280A-5E33-967A-5A54B7C4417B\t*EXPLOIT*\n    \t866F6389-A244-5C05-B78E-F5F41ACDF24F\t8.1\thttps://vulners.com/sploithound/866F6389-A244-5C05-B78E-F5F41ACDF24F\t*EXPLOIT*\n    \t862A771E-3AF9-5036-B0CF-1256123760BD\t8.1\thttps://vulners.com/githubexploit/862A771E-3AF9-5036-B0CF-1256123760BD\t*EXPLOIT*\n    \t81F0C05A-8650-5DE8-97E9-0D89F1807E5D\t8.1\thttps://vulners.com/githubexploit/81F0C05A-8650-5DE8-97E9-0D89F1807E5D\t*EXPLOIT*\n    \t7E218A18-4BBA-5B7D-A537-D5DC12AC1D6C\t8.1\thttps://vulners.com/githubexploit/7E218A18-4BBA-5B7D-A537-D5DC12AC1D6C\t*EXPLOIT*\n    \t7C7167AF-E780-5506-BEFA-02E5362E8E48\t8.1\thttps://vulners.com/githubexploit/7C7167AF-E780-5506-BEFA-02E5362E8E48\t*EXPLOIT*\n    \t79FE1ED7-EB3D-5978-A12E-AAB1FFECCCAC\t8.1\thttps://vulners.com/githubexploit/79FE1ED7-EB3D-5978-A12E-AAB1FFECCCAC\t*EXPLOIT*\n    \t79D178C2-F8FE-5D7E-B082-111995D781DE\t8.1\thttps://vulners.com/githubexploit/79D178C2-F8FE-5D7E-B082-111995D781DE\t*EXPLOIT*\n    \t795762E3-BAB4-54C6-B677-83B0ACC2B163\t8.1\thttps://vulners.com/githubexploit/795762E3-BAB4-54C6-B677-83B0ACC2B163\t*EXPLOIT*\n    \t774022BB-71DA-57C4-9B8F-E21D667DE4BC\t8.1\thttps://vulners.com/githubexploit/774022BB-71DA-57C4-9B8F-E21D667DE4BC\t*EXPLOIT*\n    \t75006971-D0D1-57E8-A90C-C359FC3E451D\t8.1\thttps://vulners.com/githubexploit/75006971-D0D1-57E8-A90C-C359FC3E451D\t*EXPLOIT*\n    \t74ED054F-ACB8-5519-A1F4-7DA63E52D716\t8.1\thttps://vulners.com/sploithound/74ED054F-ACB8-5519-A1F4-7DA63E52D716\t*EXPLOIT*\n    \t743E5025-3BB8-5EC4-AC44-2AA679730661\t8.1\thttps://vulners.com/githubexploit/743E5025-3BB8-5EC4-AC44-2AA679730661\t*EXPLOIT*\n    \t73A19EF9-346D-5B2B-9792-05D9FE3414E2\t8.1\thttps://vulners.com/githubexploit/73A19EF9-346D-5B2B-9792-05D9FE3414E2\t*EXPLOIT*\n    \t6EB14C4C-2C3B-59F6-B306-71AD26EA264E\t8.1\thttps://vulners.com/githubexploit/6EB14C4C-2C3B-59F6-B306-71AD26EA264E\t*EXPLOIT*\n    \t6E81EAE5-2156-5ACB-9046-D792C7FAF698\t8.1\thttps://vulners.com/githubexploit/6E81EAE5-2156-5ACB-9046-D792C7FAF698\t*EXPLOIT*\n    \t6B78D204-22B0-5D11-8A0C-6313958B473F\t8.1\thttps://vulners.com/githubexploit/6B78D204-22B0-5D11-8A0C-6313958B473F\t*EXPLOIT*\n    \t670EA183-3BAE-5819-A237-BB07C8BCE43A\t8.1\thttps://vulners.com/sploithound/670EA183-3BAE-5819-A237-BB07C8BCE43A\t*EXPLOIT*\n    \t65650BAD-813A-565D-953D-2E7932B26094\t8.1\thttps://vulners.com/githubexploit/65650BAD-813A-565D-953D-2E7932B26094\t*EXPLOIT*\n    \t6500F430-B7C7-55F6-81B3-2C608C870BE4\t8.1\thttps://vulners.com/githubexploit/6500F430-B7C7-55F6-81B3-2C608C870BE4\t*EXPLOIT*\n    \t649197A2-0224-5B5C-9C4E-B5791D42A9FB\t8.1\thttps://vulners.com/githubexploit/649197A2-0224-5B5C-9C4E-B5791D42A9FB\t*EXPLOIT*\n    \t6306F278-56BD-5E52-89CC-A759602886BC\t8.1\thttps://vulners.com/githubexploit/6306F278-56BD-5E52-89CC-A759602886BC\t*EXPLOIT*\n    \t61DDEEE4-2146-5E84-9804-B780AA73E33C\t8.1\thttps://vulners.com/githubexploit/61DDEEE4-2146-5E84-9804-B780AA73E33C\t*EXPLOIT*\n    \t60E9BA48-CCDF-51EA-A785-598058F2A716\t8.1\thttps://vulners.com/githubexploit/60E9BA48-CCDF-51EA-A785-598058F2A716\t*EXPLOIT*\n    \t608FA50C-AEA1-5A83-8297-A15FC7D32A7C\t8.1\thttps://vulners.com/githubexploit/608FA50C-AEA1-5A83-8297-A15FC7D32A7C\t*EXPLOIT*\n    \t5D2CB1F8-DC04-5545-8BC7-29EE3DA8890E\t8.1\thttps://vulners.com/githubexploit/5D2CB1F8-DC04-5545-8BC7-29EE3DA8890E\t*EXPLOIT*\n    \t5C81C5C1-22D4-55B3-B843-5A9A60AAB6FD\t8.1\thttps://vulners.com/githubexploit/5C81C5C1-22D4-55B3-B843-5A9A60AAB6FD\t*EXPLOIT*\n    \t5BD3DADB-C399-5EBD-9F5D-B97B4E43BED3\t8.1\thttps://vulners.com/githubexploit/5BD3DADB-C399-5EBD-9F5D-B97B4E43BED3\t*EXPLOIT*\n    \t5882B152-99E5-5083-8C68-1A084F5B2978\t8.1\thttps://vulners.com/githubexploit/5882B152-99E5-5083-8C68-1A084F5B2978\t*EXPLOIT*\n    \t53BCD84F-BD22-5C9D-95B6-4B83627AB37F\t8.1\thttps://vulners.com/githubexploit/53BCD84F-BD22-5C9D-95B6-4B83627AB37F\t*EXPLOIT*\n    \t52C08341-D0DD-53F9-B903-8A2C5924FAE5\t8.1\thttps://vulners.com/githubexploit/52C08341-D0DD-53F9-B903-8A2C5924FAE5\t*EXPLOIT*\n    \t4FB01B00-F993-5CAF-BD57-D7E290D10C1F\t8.1\thttps://vulners.com/githubexploit/4FB01B00-F993-5CAF-BD57-D7E290D10C1F\t*EXPLOIT*\n    \t4F5FA7CB-4EDA-58D9-8D5B-C2F3E1DDC95A\t8.1\thttps://vulners.com/githubexploit/4F5FA7CB-4EDA-58D9-8D5B-C2F3E1DDC95A\t*EXPLOIT*\n    \t4893E340-2018-582E-B526-54B814736A43\t8.1\thttps://vulners.com/githubexploit/4893E340-2018-582E-B526-54B814736A43\t*EXPLOIT*\n    \t48603E8F-B170-57EE-85B9-67A7D9504891\t8.1\thttps://vulners.com/githubexploit/48603E8F-B170-57EE-85B9-67A7D9504891\t*EXPLOIT*\n    \t4786EC9A-75D9-5E56-9B80-D9AADC054FBF\t8.1\thttps://vulners.com/githubexploit/4786EC9A-75D9-5E56-9B80-D9AADC054FBF\t*EXPLOIT*\n    \t4748B283-C2F6-5924-8241-342F98EEC2EE\t8.1\thttps://vulners.com/githubexploit/4748B283-C2F6-5924-8241-342F98EEC2EE\t*EXPLOIT*\n    \t452ADB71-199C-561E-B949-FCDE6288B925\t8.1\thttps://vulners.com/githubexploit/452ADB71-199C-561E-B949-FCDE6288B925\t*EXPLOIT*\n    \t451A6E9F-423A-5AC6-9B90-82575D79B84C\t8.1\thttps://vulners.com/githubexploit/451A6E9F-423A-5AC6-9B90-82575D79B84C\t*EXPLOIT*\n    \t448F82C7-ABEB-5D95-9DCF-976089A71807\t8.1\thttps://vulners.com/githubexploit/448F82C7-ABEB-5D95-9DCF-976089A71807\t*EXPLOIT*\n    \t414DDD64-9396-5E39-87E7-BB68111AF347\t8.1\thttps://vulners.com/githubexploit/414DDD64-9396-5E39-87E7-BB68111AF347\t*EXPLOIT*\n    \t40E581D2-D099-5476-BAC8-5846DE102FAC\t8.1\thttps://vulners.com/githubexploit/40E581D2-D099-5476-BAC8-5846DE102FAC\t*EXPLOIT*\n    \t3D71AD6B-BED8-5525-9E73-753C33894A9F\t8.1\thttps://vulners.com/githubexploit/3D71AD6B-BED8-5525-9E73-753C33894A9F\t*EXPLOIT*\n    \t35D0368C-8440-59FE-8F9E-ED0F1C57D8A4\t8.1\thttps://vulners.com/githubexploit/35D0368C-8440-59FE-8F9E-ED0F1C57D8A4\t*EXPLOIT*\n    \t358B4923-5468-5A12-BE6A-D7E2483BECD9\t8.1\thttps://vulners.com/githubexploit/358B4923-5468-5A12-BE6A-D7E2483BECD9\t*EXPLOIT*\n    \t33EC583F-CD31-570F-BE24-2AA7619654BC\t8.1\thttps://vulners.com/githubexploit/33EC583F-CD31-570F-BE24-2AA7619654BC\t*EXPLOIT*\n    \t331B2B7F-FB25-55DB-B7A4-602E42448DB7\t8.1\thttps://vulners.com/githubexploit/331B2B7F-FB25-55DB-B7A4-602E42448DB7\t*EXPLOIT*\n    \t2AB4EF50-4ADC-5240-8795-A68B64A7A43B\t8.1\thttps://vulners.com/githubexploit/2AB4EF50-4ADC-5240-8795-A68B64A7A43B\t*EXPLOIT*\n    \t293CDBD4-6C46-5291-BF42-0F12BF7E8DCA\t8.1\thttps://vulners.com/githubexploit/293CDBD4-6C46-5291-BF42-0F12BF7E8DCA\t*EXPLOIT*\n    \t2837778E-053C-5F5D-903F-50242A7709CE\t8.1\thttps://vulners.com/githubexploit/2837778E-053C-5F5D-903F-50242A7709CE\t*EXPLOIT*\n    \t271CAB54-7F5A-5F2D-8147-30E7B6F29C49\t8.1\thttps://vulners.com/sploithound/271CAB54-7F5A-5F2D-8147-30E7B6F29C49\t*EXPLOIT*\n    \t20292CE5-57D9-5262-BDD5-9432B615EC6E\t8.1\thttps://vulners.com/githubexploit/20292CE5-57D9-5262-BDD5-9432B615EC6E\t*EXPLOIT*\n    \t1FFDA397-F480-5C74-90F3-060E1FE11B2E\t8.1\thttps://vulners.com/githubexploit/1FFDA397-F480-5C74-90F3-060E1FE11B2E\t*EXPLOIT*\n    \t1FA2B3DD-FC8F-5602-A1C9-2CF3F9536563\t8.1\thttps://vulners.com/githubexploit/1FA2B3DD-FC8F-5602-A1C9-2CF3F9536563\t*EXPLOIT*\n    \t1F7A6000-9E6D-511C-B0F6-7CADB7200761\t8.1\thttps://vulners.com/githubexploit/1F7A6000-9E6D-511C-B0F6-7CADB7200761\t*EXPLOIT*\n    \t1DD1FC40-E2F7-58A9-BEDD-896A88FC2C37\t8.1\thttps://vulners.com/githubexploit/1DD1FC40-E2F7-58A9-BEDD-896A88FC2C37\t*EXPLOIT*\n    \t1DAYEXPLOIT:CVE-2026-123158\t8.1\thttps://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-123158\t*EXPLOIT*\n    \t1CF00BB8-B891-5347-A2DC-2C6A6BFF7C99\t8.1\thttps://vulners.com/githubexploit/1CF00BB8-B891-5347-A2DC-2C6A6BFF7C99\t*EXPLOIT*\n    \t1AB9F1F4-9798-59A0-9213-1D907E81E7F6\t8.1\thttps://vulners.com/githubexploit/1AB9F1F4-9798-59A0-9213-1D907E81E7F6\t*EXPLOIT*\n    \t18512DC7-E38C-5F91-8809-5D15657F0C6E\t8.1\thttps://vulners.com/githubexploit/18512DC7-E38C-5F91-8809-5D15657F0C6E\t*EXPLOIT*\n    \t179F72B6-5619-52B5-A040-72F1ECE6CDD8\t8.1\thttps://vulners.com/githubexploit/179F72B6-5619-52B5-A040-72F1ECE6CDD8\t*EXPLOIT*\n    \t15C36683-070A-5CC1-B21F-5F0BF974D9D3\t8.1\thttps://vulners.com/githubexploit/15C36683-070A-5CC1-B21F-5F0BF974D9D3\t*EXPLOIT*\n    \t13D75AAD-71B7-5002-B568-916A55EFC964\t8.1\thttps://vulners.com/sploithound/13D75AAD-71B7-5002-B568-916A55EFC964\t*EXPLOIT*\n    \t1337DAY-ID-39674\t8.1\thttps://vulners.com/zdt/1337DAY-ID-39674\t*EXPLOIT*\n    \t11F020AC-F907-5606-8805-0516E06160EE\t8.1\thttps://vulners.com/githubexploit/11F020AC-F907-5606-8805-0516E06160EE\t*EXPLOIT*\n    \t0FC4BE81-312B-51F4-9D9B-66D8B5C093CD\t8.1\thttps://vulners.com/githubexploit/0FC4BE81-312B-51F4-9D9B-66D8B5C093CD\t*EXPLOIT*\n    \t0BFD1F09-9D43-5DC3-A7D8-C742A5A66C31\t8.1\thttps://vulners.com/githubexploit/0BFD1F09-9D43-5DC3-A7D8-C742A5A66C31\t*EXPLOIT*\n    \t0B165049-2374-5E2A-A27C-008BEA3D13F7\t8.1\thttps://vulners.com/githubexploit/0B165049-2374-5E2A-A27C-008BEA3D13F7\t*EXPLOIT*\n    \t08144020-2B5F-5EB9-9286-1ABD5477278E\t8.1\thttps://vulners.com/githubexploit/08144020-2B5F-5EB9-9286-1ABD5477278E\t*EXPLOIT*\n    \t04F75466-4EA8-5DF6-94A4-B42F1D72FD9D\t8.1\thttps://vulners.com/githubexploit/04F75466-4EA8-5DF6-94A4-B42F1D72FD9D\t*EXPLOIT*\n    \t037A8AB9-EB74-5605-9B15-6A2631078AE9\t8.1\thttps://vulners.com/githubexploit/037A8AB9-EB74-5605-9B15-6A2631078AE9\t*EXPLOIT*\n    \tCVE-2026-106583\t7.8\thttps://vulners.com/cve/CVE-2026-106583\n    \tCVE-2026-60000\t7.5\thttps://vulners.com/cve/CVE-2026-60000\n    \tCVE-2026-59999\t7.5\thttps://vulners.com/cve/CVE-2026-59999\n    \tCVE-2026-106555\t7.5\thttps://vulners.com/cve/CVE-2026-106555\n    \tCVE-2026-106553\t7.5\thttps://vulners.com/cve/CVE-2026-106553\n    \tCVE-2024-39894\t7.5\thttps://vulners.com/cve/CVE-2024-39894\n    \tPACKETSTORM:189283\t6.8\thttps://vulners.com/packetstorm/PACKETSTORM:189283\t*EXPLOIT*\n    \tCVE-2025-26465\t6.8\thttps://vulners.com/cve/CVE-2025-26465\n    \t9D8432B9-49EC-5F45-BB96-329B1F2B2254\t6.8\thttps://vulners.com/githubexploit/9D8432B9-49EC-5F45-BB96-329B1F2B2254\t*EXPLOIT*\n    \t85FCDCC6-9A03-597E-AB4F-FA4DAC04F8D0\t6.8\thttps://vulners.com/githubexploit/85FCDCC6-9A03-597E-AB4F-FA4DAC04F8D0\t*EXPLOIT*\n    \t1337DAY-ID-39918\t6.8\thttps://vulners.com/zdt/1337DAY-ID-39918\t*EXPLOIT*\n    \tCVE-2026-60001\t6.5\thttps://vulners.com/cve/CVE-2026-60001\n    \tCVE-2026-59998\t6.5\thttps://vulners.com/cve/CVE-2026-59998\n    \tCVE-2026-35387\t6.5\thttps://vulners.com/cve/CVE-2026-35387\n    \tCVE-2026-106585\t6.5\thttps://vulners.com/cve/CVE-2026-106585\n    \tCVE-2026-106552\t6.5\thttps://vulners.com/cve/CVE-2026-106552\n    \tCVE-2025-26466\t5.9\thttps://vulners.com/cve/CVE-2025-26466\n    \tBA7AC73B-AD50-5056-88E4-49E135337993\t5.9\thttps://vulners.com/githubexploit/BA7AC73B-AD50-5056-88E4-49E135337993\t*EXPLOIT*\n    \tB96EAFCA-CE3F-51B0-86CF-4EB92B1C4FEF\t5.9\thttps://vulners.com/githubexploit/B96EAFCA-CE3F-51B0-86CF-4EB92B1C4FEF\t*EXPLOIT*\n    \tCVE-2026-59997\t5.4\thttps://vulners.com/cve/CVE-2026-59997\n    \tCVE-2026-59996\t5.4\thttps://vulners.com/cve/CVE-2026-59996\n    \tCVE-2026-59995\t5.4\thttps://vulners.com/cve/CVE-2026-59995\n    \tCVE-2026-73282\t4.8\thttps://vulners.com/cve/CVE-2026-73282\n    \tCVE-2026-106586\t4.3\thttps://vulners.com/cve/CVE-2026-106586\n    \tCVE-2025-32728\t4.3\thttps://vulners.com/cve/CVE-2025-32728\n    \tCVE-2026-106582\t3.7\thttps://vulners.com/cve/CVE-2026-106582\n    \tCVE-2026-106587\t3.6\thttps://vulners.com/cve/CVE-2026-106587\n    \tCVE-2025-61985\t3.6\thttps://vulners.com/cve/CVE-2025-61985\n    \tCVE-2025-61984\t3.6\thttps://vulners.com/cve/CVE-2025-61984\n    \tB7EACB4F-A5CF-5C5A-809F-E03CCE2AB150\t3.6\thttps://vulners.com/githubexploit/B7EACB4F-A5CF-5C5A-809F-E03CCE2AB150\t*EXPLOIT*\n    \t4C6E2182-0E99-5626-83F6-1646DD648C57\t3.6\thttps://vulners.com/githubexploit/4C6E2182-0E99-5626-83F6-1646DD648C57\t*EXPLOIT*\n    \tCVE-2026-73281\t3.5\thttps://vulners.com/cve/CVE-2026-73281\n    \tCVE-2026-106584\t3.3\thttps://vulners.com/cve/CVE-2026-106584\n    \tCVE-2026-106588\t3.1\thttps://vulners.com/cve/CVE-2026-106588\n    \tCVE-2026-106589\t2.9\thttps://vulners.com/cve/CVE-2026-106589\n    \tCVE-2026-73283\t2.5\thttps://vulners.com/cve/CVE-2026-73283\n    \tCVE-2026-35388\t2.5\thttps://vulners.com/cve/CVE-2026-35388"
+    }
+   },
+   "5432/tcp": {
+    "port": 5432,
+    "proto": "tcp",
+    "service": "tcpwrapped",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {}
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "tcpwrapped",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "http-title": "400 Bad Request",
+     "http-server-header": "Apache/2.4.58 (Ubuntu)",
+     "ssl-cert": "Subject: commonName=hhte.hensoldt.net\nSubject Alternative Name: DNS:hhte.hensoldt.net, DNS:www.hhte.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2025-11-14T00:00:00\nNot valid after:  2026-11-14T23:59:59\nMD5:     8a82 ac1c 438c 67f9 6db3 ae9a 2f59 feb7\nSHA-1:   6620 736c 8a13 d221 bf03 9c4b 5afc 4b96 be07 c8d7\nSHA-256: b687 ffb1 469b e6c4 6860 9acd 3df0 ed39 84df 7438 1c8c 9769 ce26 abf6 1d50 eb02"
+    }
+   },
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": "2.4.58",
+    "extrainfo": "(Ubuntu)",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server:2.4.58"
+    ],
+    "scripts": {
+     "vulners": "\n  cpe:/a:apache:http_server:2.4.58: \n    \tMEND:CVE-2026-59797\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-59797\n    \tMEND:CVE-2026-57941\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-57941\n    \tMEND:CVE-2026-56154\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-56154\n    \tMEND:CVE-2026-44631\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-44631\n    \tMEND:CVE-2026-29167\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-29167\n    \tMEND:CVE-2026-119618\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-119618\n    \tCVE-2026-59797\t9.8\thttps://vulners.com/cve/CVE-2026-59797\n    \tCVE-2026-57941\t9.8\thttps://vulners.com/cve/CVE-2026-57941\n    \tCVE-2026-56154\t9.8\thttps://vulners.com/cve/CVE-2026-56154\n    \tCVE-2026-44631\t9.8\thttps://vulners.com/cve/CVE-2026-44631\n    \tCVE-2026-29167\t9.8\thttps://vulners.com/cve/CVE-2026-29167\n    \tCVE-2026-28780\t9.8\thttps://vulners.com/cve/CVE-2026-28780\n    \tCVE-2024-38476\t9.8\thttps://vulners.com/cve/CVE-2024-38476\n    \tCVE-2024-38474\t9.8\thttps://vulners.com/cve/CVE-2024-38474\n    \tCNVD-2024-36391\t9.8\thttps://vulners.com/cnvd/CNVD-2024-36391\n    \tCNVD-2024-36388\t9.8\thttps://vulners.com/cnvd/CNVD-2024-36388\n    \tMEND:CVE-2025-23048\t9.3\thttps://vulners.com/mend/MEND:CVE-2025-23048\n    \tMEND:CVE-2026-73636\t9.2\thttps://vulners.com/mend/MEND:CVE-2026-73636\n    \tPACKETSTORM:213257\t9.1\thttps://vulners.com/packetstorm/PACKETSTORM:213257\t*EXPLOIT*\n    \tMEND:CVE-2026-42535\t9.1\thttps://vulners.com/mend/MEND:CVE-2026-42535\n    \tMEND:CVE-2025-49812\t9.1\thttps://vulners.com/mend/MEND:CVE-2025-49812\n    \tKS:SCANNER-HTTP-CVE_2024_38475_DETECT\t9.1\thttps://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2024_38475_DETECT\t*EXPLOIT*\n    \tFD2EE3A5-BAEA-5845-BA35-E6889992214F\t9.1\thttps://vulners.com/githubexploit/FD2EE3A5-BAEA-5845-BA35-E6889992214F\t*EXPLOIT*\n    \tFBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7\t9.1\thttps://vulners.com/githubexploit/FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7\t*EXPLOIT*\n    \tE606D7F4-5FA2-5907-B30E-367D6FFECD89\t9.1\thttps://vulners.com/githubexploit/E606D7F4-5FA2-5907-B30E-367D6FFECD89\t*EXPLOIT*\n    \tD8A19443-2A37-5592-8955-F614504AAF45\t9.1\thttps://vulners.com/githubexploit/D8A19443-2A37-5592-8955-F614504AAF45\t*EXPLOIT*\n    \tCVE-2026-89282\t9.1\thttps://vulners.com/cve/CVE-2026-89282\n    \tCVE-2026-42535\t9.1\thttps://vulners.com/cve/CVE-2026-42535\n    \tCVE-2025-23048\t9.1\thttps://vulners.com/cve/CVE-2025-23048\n    \tCVE-2024-40898\t9.1\thttps://vulners.com/cve/CVE-2024-40898\n    \tCVE-2024-38475\t9.1\thttps://vulners.com/cve/CVE-2024-38475\n    \tCNVD-2025-16610\t9.1\thttps://vulners.com/cnvd/CNVD-2025-16610\n    \tCNVD-2024-36387\t9.1\thttps://vulners.com/cnvd/CNVD-2024-36387\n    \tCNVD-2024-33814\t9.1\thttps://vulners.com/cnvd/CNVD-2024-33814\n    \tB5E74010-A082-5ECE-AB37-623A5B33FE7D\t9.1\thttps://vulners.com/githubexploit/B5E74010-A082-5ECE-AB37-623A5B33FE7D\t*EXPLOIT*\n    \t704E98B8-3443-5ACE-B86E-C5DB7C712E71\t9.1\thttps://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71\t*EXPLOIT*\n    \t5418A85B-F4B7-5BBD-B106-0800AC961C7A\t9.1\thttps://vulners.com/githubexploit/5418A85B-F4B7-5BBD-B106-0800AC961C7A\t*EXPLOIT*\n    \tMEND:CVE-2026-93546\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-93546\n    \tMEND:CVE-2026-24072\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-24072\n    \tCVE-2026-93546\t8.8\thttps://vulners.com/cve/CVE-2026-93546\n    \tCVE-2026-24072\t8.8\thttps://vulners.com/cve/CVE-2026-24072\n    \t40379BCA-07F4-5401-B618-4640793D350D\t8.8\thttps://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D\t*EXPLOIT*\n    \tMEND:CVE-2026-63718\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63718\n    \tMEND:CVE-2026-63686\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63686\n    \tMEND:CVE-2026-63292\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63292\n    \tMEND:CVE-2026-63045\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63045\n    \tMEND:CVE-2026-59685\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-59685\n    \tMEND:CVE-2026-56153\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-56153\n    \tMEND:CVE-2026-49975\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-49975\n    \tMEND:CVE-2026-48005\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-48005\n    \tMEND:CVE-2026-47360\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-47360\n    \tMEND:CVE-2026-46729\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-46729\n    \tMEND:CVE-2026-42536\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-42536\n    \tMEND:CVE-2026-34356\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34356\n    \tMEND:CVE-2026-34355\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34355\n    \tMEND:CVE-2026-34059\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34059\n    \tMEND:CVE-2026-29169\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-29169\n    \tMEND:CVE-2026-106023\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-106023\n    \tMEND:CVE-2025-59775\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-59775\n    \tMEND:CVE-2025-58098\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-58098\n    \tMEND:CVE-2025-55753\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-55753\n    \tMEND:CVE-2025-53020\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-53020\n    \tMEND:CVE-2025-49630\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-49630\n    \tMEND:CVE-2024-47252\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-47252\n    \tMEND:CVE-2024-43204\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-43204\n    \tMEND:CVE-2024-42516\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-42516\n    \tCVE-2026-89281\t8.4\thttps://vulners.com/cve/CVE-2026-89281\n    \tCVE-2025-58098\t8.3\thttps://vulners.com/cve/CVE-2025-58098\n    \tB0A9E5E8-7CCC-5984-9922-A89F11D6BF38\t8.2\thttps://vulners.com/githubexploit/B0A9E5E8-7CCC-5984-9922-A89F11D6BF38\t*EXPLOIT*\n    \tMSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t8.1\thttps://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t*EXPLOIT*\n    \tCVE-2026-73636\t8.1\thttps://vulners.com/cve/CVE-2026-73636\n    \tCVE-2026-119618\t8.1\thttps://vulners.com/cve/CVE-2026-119618\n    \tCVE-2024-38473\t8.1\thttps://vulners.com/cve/CVE-2024-38473\n    \t5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t8.1\thttps://vulners.com/githubexploit/5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t*EXPLOIT*\n    \t23079A70-8B37-56D2-9D37-F638EBF7F8B5\t8.1\thttps://vulners.com/githubexploit/23079A70-8B37-56D2-9D37-F638EBF7F8B5\t*EXPLOIT*\n    \t1DAYEXPLOIT:CVE-2026-119618\t8.1\thttps://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-119618\t*EXPLOIT*\n    \t1091F577-AFBB-56D8-BB05-09C354112354\t8.1\thttps://vulners.com/githubexploit/1091F577-AFBB-56D8-BB05-09C354112354\t*EXPLOIT*\n    \tSSV:99857\t7.5\thttps://vulners.com/seebug/SSV:99857\t*EXPLOIT*\n    \tEDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t7.5\thttps://vulners.com/githubexploit/EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t*EXPLOIT*\n    \tCVE-2026-63718\t7.5\thttps://vulners.com/cve/CVE-2026-63718\n    \tCVE-2026-63686\t7.5\thttps://vulners.com/cve/CVE-2026-63686\n    \tCVE-2026-63292\t7.5\thttps://vulners.com/cve/CVE-2026-63292\n    \tCVE-2026-63045\t7.5\thttps://vulners.com/cve/CVE-2026-63045\n    \tCVE-2026-59685\t7.5\thttps://vulners.com/cve/CVE-2026-59685\n    \tCVE-2026-56449\t7.5\thttps://vulners.com/cve/CVE-2026-56449\n    \tCVE-2026-56153\t7.5\thttps://vulners.com/cve/CVE-2026-56153\n    \tCVE-2026-49975\t7.5\thttps://vulners.com/cve/CVE-2026-49975\n    \tCVE-2026-48005\t7.5\thttps://vulners.com/cve/CVE-2026-48005\n    \tCVE-2026-46729\t7.5\thttps://vulners.com/cve/CVE-2026-46729\n    \tCVE-2026-42536\t7.5\thttps://vulners.com/cve/CVE-2026-42536\n    \tCVE-2026-34356\t7.5\thttps://vulners.com/cve/CVE-2026-34356\n    \tCVE-2026-34355\t7.5\thttps://vulners.com/cve/CVE-2026-34355\n    \tCVE-2026-34059\t7.5\thttps://vulners.com/cve/CVE-2026-34059\n    \tCVE-2026-29169\t7.5\thttps://vulners.com/cve/CVE-2026-29169\n    \tCVE-2025-59775\t7.5\thttps://vulners.com/cve/CVE-2025-59775\n    \tCVE-2025-55753\t7.5\thttps://vulners.com/cve/CVE-2025-55753\n    \tCVE-2025-53020\t7.5\thttps://vulners.com/cve/CVE-2025-53020\n    \tCVE-2025-49630\t7.5\thttps://vulners.com/cve/CVE-2025-49630\n    \tCVE-2024-47252\t7.5\thttps://vulners.com/cve/CVE-2024-47252\n    \tCVE-2024-43394\t7.5\thttps://vulners.com/cve/CVE-2024-43394\n    \tCVE-2024-43204\t7.5\thttps://vulners.com/cve/CVE-2024-43204\n    \tCVE-2024-42516\t7.5\thttps://vulners.com/cve/CVE-2024-42516\n    \tCVE-2024-39573\t7.5\thttps://vulners.com/cve/CVE-2024-39573\n    \tCVE-2024-38477\t7.5\thttps://vulners.com/cve/CVE-2024-38477\n    \tCVE-2024-38472\t7.5\thttps://vulners.com/cve/CVE-2024-38472\n    \tCVE-2024-27316\t7.5\thttps://vulners.com/cve/CVE-2024-27316\n    \tCNVD-2025-30837\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30837\n    \tCNVD-2025-30836\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30836\n    \tCNVD-2025-16614\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16614\n    \tCNVD-2025-16613\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16613\n    \tCNVD-2025-16612\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16612\n    \tCNVD-2025-16609\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16609\n    \tCNVD-2025-16608\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16608\n    \tCNVD-2025-16603\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16603\n    \tCNVD-2024-36393\t7.5\thttps://vulners.com/cnvd/CNVD-2024-36393\n    \tCNVD-2024-36390\t7.5\thttps://vulners.com/cnvd/CNVD-2024-36390\n    \tCNVD-2024-36389\t7.5\thttps://vulners.com/cnvd/CNVD-2024-36389\n    \tCNVD-2024-20839\t7.5\thttps://vulners.com/cnvd/CNVD-2024-20839\n    \tCDC791CD-A414-5ABE-A897-7CFA3C2D3D29\t7.5\thttps://vulners.com/githubexploit/CDC791CD-A414-5ABE-A897-7CFA3C2D3D29\t*EXPLOIT*\n    \tC2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t7.5\thttps://vulners.com/githubexploit/C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t*EXPLOIT*\n    \tBE6C2010-8382-5684-89A9-1FC6031EC6EC\t7.5\thttps://vulners.com/sploithound/BE6C2010-8382-5684-89A9-1FC6031EC6EC\t*EXPLOIT*\n    \tA5675239-3520-5F86-A975-8C0FBB77C2A9\t7.5\thttps://vulners.com/githubexploit/A5675239-3520-5F86-A975-8C0FBB77C2A9\t*EXPLOIT*\n    \t92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t7.5\thttps://vulners.com/githubexploit/92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t*EXPLOIT*\n    \t8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t7.5\thttps://vulners.com/githubexploit/8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t*EXPLOIT*\n    \t870911BF-5AC6-5253-9C61-EEB55CC505CC\t7.5\thttps://vulners.com/githubexploit/870911BF-5AC6-5253-9C61-EEB55CC505CC\t*EXPLOIT*\n    \t83A428C4-BFA1-573B-A05F-7E0A55E119C5\t7.5\thttps://vulners.com/githubexploit/83A428C4-BFA1-573B-A05F-7E0A55E119C5\t*EXPLOIT*\n    \t742112F7-4755-5E94-8DD2-899160B59E5E\t7.5\thttps://vulners.com/githubexploit/742112F7-4755-5E94-8DD2-899160B59E5E\t*EXPLOIT*\n    \t5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t7.5\thttps://vulners.com/githubexploit/5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t*EXPLOIT*\n    \t4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t7.5\thttps://vulners.com/githubexploit/4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t*EXPLOIT*\n    \t45D138AD-BEC6-552A-91EA-8816914CA7F4\t7.5\thttps://vulners.com/githubexploit/45D138AD-BEC6-552A-91EA-8816914CA7F4\t*EXPLOIT*\n    \t2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t7.5\thttps://vulners.com/githubexploit/2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t*EXPLOIT*\n    \t238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t7.5\thttps://vulners.com/githubexploit/238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t*EXPLOIT*\n    \t0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t7.5\thttps://vulners.com/githubexploit/0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t*EXPLOIT*\n    \tCVE-2025-49812\t7.4\thttps://vulners.com/cve/CVE-2025-49812\n    \tB4DBC08B-FD86-5033-9708-4924C993CEDA\t7.4\thttps://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA\t*EXPLOIT*\n    \tMEND:CVE-2026-73637\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-73637\n    \tMEND:CVE-2026-48913\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-48913\n    \tMEND:CVE-2026-44186\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44186\n    \tMEND:CVE-2026-44185\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44185\n    \tMEND:CVE-2026-29168\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-29168\n    \tCVE-2026-73637\t7.3\thttps://vulners.com/cve/CVE-2026-73637\n    \tCVE-2026-48913\t7.3\thttps://vulners.com/cve/CVE-2026-48913\n    \tCVE-2026-44186\t7.3\thttps://vulners.com/cve/CVE-2026-44186\n    \tCVE-2026-44185\t7.3\thttps://vulners.com/cve/CVE-2026-44185\n    \tCVE-2026-29168\t7.3\thttps://vulners.com/cve/CVE-2026-29168\n    \tCVE-2023-38709\t7.3\thttps://vulners.com/cve/CVE-2023-38709\n    \tCNVD-2024-36395\t7.3\thttps://vulners.com/cnvd/CNVD-2024-36395\n    \tMEND:CVE-2026-79768\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-79768\n    \tMEND:CVE-2026-58415\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-58415\n    \tMEND:CVE-2026-43951\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-43951\n    \tMEND:CVE-2026-34032\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-34032\n    \tMEND:CVE-2026-33857\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33857\n    \tMEND:CVE-2026-33523\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33523\n    \tMEND:CVE-2026-33007\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33007\n    \tMEND:CVE-2025-65082\t6.9\thttps://vulners.com/mend/MEND:CVE-2025-65082\n    \tMEND:CVE-2026-44119\t6.8\thttps://vulners.com/mend/MEND:CVE-2026-44119\n    \tCVE-2026-43951\t6.5\thttps://vulners.com/cve/CVE-2026-43951\n    \tCVE-2026-33523\t6.5\thttps://vulners.com/cve/CVE-2026-33523\n    \tCVE-2025-65082\t6.5\thttps://vulners.com/cve/CVE-2025-65082\n    \tCNVD-2025-30833\t6.5\thttps://vulners.com/cnvd/CNVD-2025-30833\n    \tMEND:CVE-2026-33006\t6.3\thttps://vulners.com/mend/MEND:CVE-2026-33006\n    \tCVE-2024-24795\t6.3\thttps://vulners.com/cve/CVE-2024-24795\n    \tCNVD-2024-36394\t6.3\thttps://vulners.com/cnvd/CNVD-2024-36394\n    \tMEND:CVE-2026-29170\t6.1\thttps://vulners.com/mend/MEND:CVE-2026-29170\n    \tCVE-2026-29170\t6.1\thttps://vulners.com/cve/CVE-2026-29170\n    \tCVE-2026-44119\t5.5\thttps://vulners.com/cve/CVE-2026-44119\n    \tMEND:CVE-2025-66200\t5.4\thttps://vulners.com/mend/MEND:CVE-2025-66200\n    \tCVE-2025-66200\t5.4\thttps://vulners.com/cve/CVE-2025-66200\n    \tCVE-2024-36387\t5.4\thttps://vulners.com/cve/CVE-2024-36387\n    \tCNVD-2025-30835\t5.4\thttps://vulners.com/cnvd/CNVD-2025-30835\n    \tCNVD-2024-36392\t5.4\thttps://vulners.com/cnvd/CNVD-2024-36392\n    \tMEND:CVE-2026-42528\t5.3\thttps://vulners.com/mend/MEND:CVE-2026-42528\n    \tCVE-2026-79768\t5.3\thttps://vulners.com/cve/CVE-2026-79768\n    \tCVE-2026-58415\t5.3\thttps://vulners.com/cve/CVE-2026-58415\n    \tCVE-2026-34032\t5.3\thttps://vulners.com/cve/CVE-2026-34032\n    \tCVE-2026-33857\t5.3\thttps://vulners.com/cve/CVE-2026-33857\n    \tCVE-2026-33007\t5.3\thttps://vulners.com/cve/CVE-2026-33007\n    \tEA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t4.8\thttps://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t*EXPLOIT*\n    \tCVE-2026-33006\t4.8\thttps://vulners.com/cve/CVE-2026-33006\n    \tCVE-2026-42528\t4.3\thttps://vulners.com/cve/CVE-2026-42528\n    \tCVE-2026-42356\t3.7\thttps://vulners.com/cve/CVE-2026-42356\n    \tCDF59E85-8B42-5073-A637-B11580C962DE\t3.7\thttps://vulners.com/githubexploit/CDF59E85-8B42-5073-A637-B11580C962DE\t*EXPLOIT*\n    \tGHSA-XM48-VPF9-PGMX\t0.0\thttps://vulners.com/github/GHSA-XM48-VPF9-PGMX\n    \tF68B3E37-7029-5959-8AC3-B623213F0060\t0.0\thttps://vulners.com/githubexploit/F68B3E37-7029-5959-8AC3-B623213F0060\t*EXPLOIT*\n    \tEF452BBF-C73D-5440-950F-45BF5BF154BD\t0.0\thttps://vulners.com/githubexploit/EF452BBF-C73D-5440-950F-45BF5BF154BD\t*EXPLOIT*\n    \tE916291A-9600-55AA-A02C-F5B6868AEE45\t0.0\thttps://vulners.com/githubexploit/E916291A-9600-55AA-A02C-F5B6868AEE45\t*EXPLOIT*\n    \tE79A6741-30BC-5E5C-AAA5-B3FB5F378916\t0.0\thttps://vulners.com/githubexploit/E79A6741-30BC-5E5C-AAA5-B3FB5F378916\t*EXPLOIT*\n    \tCCD67050-25F8-5CF4-9427-A10B0780D131\t0.0\thttps://vulners.com/githubexploit/CCD67050-25F8-5CF4-9427-A10B0780D131\t*EXPLOIT*\n    \tC3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t0.0\thttps://vulners.com/githubexploit/C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t*EXPLOIT*\n    \t9BBE0311-663E-59D6-9070-273BE6CADABE\t0.0\thttps://vulners.com/githubexploit/9BBE0311-663E-59D6-9070-273BE6CADABE\t*EXPLOIT*\n    \t7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t0.0\thttps://vulners.com/githubexploit/7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t*EXPLOIT*\n    \t75628651-35E8-58D7-B3E0-F41FEBE82433\t0.0\thttps://vulners.com/githubexploit/75628651-35E8-58D7-B3E0-F41FEBE82433\t*EXPLOIT*\n    \t74A7BA4E-D496-587B-A72A-FA0BE663F994\t0.0\thttps://vulners.com/githubexploit/74A7BA4E-D496-587B-A72A-FA0BE663F994\t*EXPLOIT*\n    \t5E84C426-E374-5A47-AEDC-37EE818778BB\t0.0\thttps://vulners.com/githubexploit/5E84C426-E374-5A47-AEDC-37EE818778BB\t*EXPLOIT*\n    \t4E732919-19F8-57FA-900F-B41B2A62CC18\t0.0\thttps://vulners.com/githubexploit/4E732919-19F8-57FA-900F-B41B2A62CC18\t*EXPLOIT*\n    \t483C81F1-40D0-50DF-9A46-DD1A51EBC272\t0.0\thttps://vulners.com/githubexploit/483C81F1-40D0-50DF-9A46-DD1A51EBC272\t*EXPLOIT*\n    \t1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t0.0\thttps://vulners.com/githubexploit/1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t*EXPLOIT*\n    \t053811C3-D263-581A-988E-2D2E8ACFAD4F\t0.0\thttps://vulners.com/githubexploit/053811C3-D263-581A-988E-2D2E8ACFAD4F\t*EXPLOIT*",
+     "http-title": "Did not follow redirect to https://hhte.hensoldt.net/"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://164.30.19.153:80",
+    "status": 301,
+    "title": "301 Moved Permanently",
+    "server": "Apache/2.4.58 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.58",
+     "Ubuntu"
+    ],
+    "content_length": 313,
+    "tls": null
+   },
+   {
+    "url": "http://164.30.19.153:80",
+    "status": 301,
+    "title": "301 Moved Permanently",
+    "server": "Apache/2.4.58 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.58",
+     "Ubuntu"
+    ],
+    "content_length": 313,
+    "tls": null
+   }
+  ]
+ },
+ "164.30.24.235": {
+  "ip": "164.30.24.235",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": "Apache/2.4.52 (Ubuntu)",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "http-title": "400 Bad Request",
+     "http-server-header": "Apache/2.4.52 (Ubuntu)",
+     "ssl-cert": "Subject: commonName=strapi.hensoldt.net\nSubject Alternative Name: DNS:strapi.hensoldt.net, DNS:www.strapi.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-11-09T00:00:00\nNot valid after:  2027-05-26T23:59:59\nMD5:     300e 8b58 c762 7d47 22f9 e9ae e508 bc72\nSHA-1:   a8cc f9ee 1010 f6f5 5d45 d25c 86b7 13a3 bca7 92e1\nSHA-256: 6c6b 60ab 17e7 6241 0e6a 5ca7 bd63 b086 16f3 7b7e 8514 9748 365f 8972 7cc7 47f6"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://164.30.24.235:80",
+    "status": 503,
+    "title": "503 Service Unavailable",
+    "server": "Apache/2.4.52 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.52",
+     "Ubuntu"
+    ],
+    "content_length": 378,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.18": {
+  "ip": "212.237.172.18",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "http-title": " Server Unavailable ",
+     "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 06:43:56 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1\n  RTSPRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 06:44:05 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.18:80",
+    "status": 503,
+    "title": "Server Unavailable",
+    "server": null,
+    "tech": [],
+    "content_length": 57489,
+    "tls": null
+   }
+  ]
+ },
+ "164.30.7.82": {
+  "ip": "164.30.7.82",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [
+   "ecs-164-30-7-82.reverse.open-telekom-cloud.com"
+  ],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {},
+  "web": []
+ },
+ "62.159.42.138": {
+  "ip": "62.159.42.138",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "http-title": "Did not follow redirect to https://62.159.42.138/"
+    }
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "http-title": "400 Bad Request",
+     "http-server-header": "Apache",
+     "ssl-cert": "Subject: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE\nSubject Alternative Name: DNS:0.0.0.0\nIssuer: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE\nPublic Key type: rsa\nPublic Key bits: 2048\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-12-07T10:56:45\nNot valid after:  2036-12-04T10:56:45\nMD5:     7948 52a2 c9e5 1ce3 605d 426c 8f02 6ec2\nSHA-1:   7b91 f5db 77c5 0981 a52b 3cad 1b88 ae19 1133 0521\nSHA-256: a0d2 eee4 98c1 4614 3166 4b25 8733 7ec2 5632 45ad ceb5 5486 5a5e 861e 42cb 13c4"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://62.159.42.138:80",
+    "status": 302,
+    "title": "302 Found",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 206,
+    "tls": null
+   },
+   {
+    "url": "http://62.159.42.138:80",
+    "status": 302,
+    "title": "302 Found",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 206,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.19": {
+  "ip": "212.237.172.19",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "80.158.110.43": {
+  "ip": "80.158.110.43",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [
+   "ecs-80-158-110-43.reverse.open-telekom-cloud.com"
+  ],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "tcpwrapped",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "http-title": "Site doesn't have a title (text/plain; charset=utf-8).",
+     "ssl-cert": "Subject: commonName=TRAEFIK DEFAULT CERT\nSubject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default\nIssuer: commonName=TRAEFIK DEFAULT CERT\nPublic Key type: rsa\nPublic Key bits: 2048\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-11-27T14:24:28\nNot valid after:  2027-11-27T14:24:28\nMD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654\nSHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248\nSHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d"
+    }
+   },
+   "5432/tcp": {
+    "port": 5432,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Golang net/http server",
+    "version": null,
+    "extrainfo": "Go-IPFS json-rpc or InfluxDB API",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:protocol_labs:go-ipfs"
+    ],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=TRAEFIK DEFAULT CERT\nSubject Alternative Name: DNS:9ebd56d3fc0d61c3637c1cd2424535a8.ad9b71f6fe70a981fd51be03b54bc6b4.traefik.default\nIssuer: commonName=TRAEFIK DEFAULT CERT\nPublic Key type: rsa\nPublic Key bits: 2048\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-11-27T14:24:28\nNot valid after:  2027-11-27T14:24:28\nMD5:     0aec 76e4 e390 0daa 465b 48d7 1978 9654\nSHA-1:   041d 2f7f 4ff3 3013 a92e b26b 0c9f 4cbb 8a98 8248\nSHA-256: 9d97 8ae4 ac2b f0b6 adb6 84a9 cfe4 ccc4 acc0 55f7 6ee8 9a76 8d9b 6b66 acf6 b48d",
+     "http-title": "Site doesn't have a title (text/plain; charset=utf-8)."
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://80.158.110.43:5432",
+    "status": 404,
+    "title": null,
+    "server": null,
+    "tech": [],
+    "content_length": 19,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.17": {
+  "ip": "212.237.172.17",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "212.237.172.8": {
+  "ip": "212.237.172.8",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.1 500 Internal Server Error\n    Content-Length: 39096\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6",
+     "http-title": " The URL you requested has been blocked "
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.8:80",
+    "status": 500,
+    "title": "The URL you requested has been blocked",
+    "server": null,
+    "tech": [],
+    "content_length": 39109,
+    "tls": null
+   }
+  ]
+ },
+ "62.159.42.136": {
+  "ip": "62.159.42.136",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "164.30.2.206": {
+  "ip": "164.30.2.206",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "22/tcp": {
+    "port": 22,
+    "proto": "tcp",
+    "service": "ssh",
+    "product": "OpenSSH",
+    "version": "9.6p1 Ubuntu 3ubuntu13.20",
+    "extrainfo": "Ubuntu Linux; protocol 2.0",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:openbsd:openssh:9.6p1",
+     "cpe:/o:linux:linux_kernel"
+    ],
+    "scripts": {}
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": "Apache/2.4.58 (Ubuntu)",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "http-server-header": "Apache/2.4.58 (Ubuntu)",
+     "http-title": "400 Bad Request",
+     "ssl-cert": "Subject: commonName=pki.hensoldt.net\nSubject Alternative Name: DNS:pki.hensoldt.net, DNS:crl.app.hensoldt.net, DNS:crl.hensoldt.net, DNS:pki.app.hensoldt.net, DNS:pki2.app.hensoldt.net, DNS:pki2.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-09-23T00:00:00\nNot valid after:  2027-04-09T23:59:59\nMD5:     a0f8 9222 7c9d c386 eb72 2cae 190b 64d4\nSHA-1:   609c 6d59 3045 b7ee 863a 39fd ff3c cb32 b190 a860\nSHA-256: 1c91 cdcc 6378 805f dfa3 606a c1f0 0170 39c5 d30a 8ae5 58ef 1e68 05fb 5e83 1bee"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://164.30.2.206:80",
+    "status": 200,
+    "title": "Hensoldt PKI",
+    "server": "Apache/2.4.58 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.58",
+     "Ubuntu"
+    ],
+    "content_length": 2620,
+    "tls": null
+   }
+  ]
+ },
+ "62.159.42.131": {
+  "ip": "62.159.42.131",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "http-title": "Did not follow redirect to https://62.159.42.131/",
+     "http-server-header": "Apache"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://62.159.42.131:80",
+    "status": 302,
+    "title": "302 Found",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 206,
+    "tls": null
+   }
+  ]
+ },
+ "20.82.64.120": {
+  "ip": "20.82.64.120",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=hensoldtcmg01.hensoldt.net\nSubject Alternative Name: DNS:hensoldtcmg01.hensoldt.net, DNS:www.hensoldtcmg01.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-09-11T00:00:00\nNot valid after:  2027-03-17T23:59:59\nMD5:     ee86 d1a6 b6da 70a0 f3a0 d1f7 14bb 1fa0\nSHA-1:   7f66 3964 499f 4645 a99c fe5e 2ade 9e28 19cc 8bde\nSHA-256: a092 a9af eada bb96 49e9 fbe3 38f0 e053 aa5b 5e51 72fa bb79 fd05 e584 78f3 e0c2"
+    }
+   }
+  },
+  "web": []
+ },
+ "212.237.172.29": {
+  "ip": "212.237.172.29",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "fingerprint-strings": "\n  GetRequest, HTTPOptions: \n    HTTP/1.1 301 Moved Permanently\n    Location: https://vaultwarden.app.hensoldt.net/\n    Content-Length: 98\n    Content-Type: text/html\n    <head><title>Object moved permanently</title></head><body><h1>Object Moved Permanently</h1></body>",
+     "http-title": " The URL you requested has been blocked "
+    }
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=vaultwarden.app.hensoldt.net\nSubject Alternative Name: DNS:vaultwarden.app.hensoldt.net\nIssuer: commonName=YR1/organizationName=Let's Encrypt/countryName=US\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-12-04T12:12:00\nNot valid after:  2027-03-04T12:11:59\nMD5:     a069 ca34 8bf3 8109 8b26 8aff 6f34 f938\nSHA-1:   3c9d 6c4e 9540 8046 e017 3039 a2f5 be61 3477 a53a\nSHA-256: afaf 254b cb88 81b4 44fe 63c4 cac4 2773 a865 a6bb cce8 e0dc daef f525 687f 6c47"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.29:80",
+    "status": 301,
+    "title": "Object moved permanently",
+    "server": null,
+    "tech": [],
+    "content_length": 98,
+    "tls": null
+   },
+   {
+    "url": "http://212.237.172.29:80",
+    "status": 301,
+    "title": "Object moved permanently",
+    "server": null,
+    "tech": [],
+    "content_length": 98,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.7": {
+  "ip": "212.237.172.7",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": "2.4.62",
+    "extrainfo": "(Red Hat Enterprise Linux) OpenSSL/3.5.8",
+    "tunnel": "ssl",
+    "cpe": [
+     "cpe:/a:apache:http_server:2.4.62"
+    ],
+    "scripts": {
+     "http-title": "Nextcloud",
+     "http-server-header": "Apache/2.4.62 (Red Hat Enterprise Linux) OpenSSL/3.5.8",
+     "vulners": "\n  cpe:/a:apache:http_server:2.4.62: \n    \tMEND:CVE-2026-59797\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-59797\n    \tMEND:CVE-2026-57941\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-57941\n    \tMEND:CVE-2026-56154\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-56154\n    \tMEND:CVE-2026-44631\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-44631\n    \tMEND:CVE-2026-29167\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-29167\n    \tMEND:CVE-2026-119618\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-119618\n    \tCVE-2026-59797\t9.8\thttps://vulners.com/cve/CVE-2026-59797\n    \tCVE-2026-57941\t9.8\thttps://vulners.com/cve/CVE-2026-57941\n    \tCVE-2026-56154\t9.8\thttps://vulners.com/cve/CVE-2026-56154\n    \tCVE-2026-44631\t9.8\thttps://vulners.com/cve/CVE-2026-44631\n    \tCVE-2026-29167\t9.8\thttps://vulners.com/cve/CVE-2026-29167\n    \tCVE-2026-28780\t9.8\thttps://vulners.com/cve/CVE-2026-28780\n    \tMEND:CVE-2025-23048\t9.3\thttps://vulners.com/mend/MEND:CVE-2025-23048\n    \tMEND:CVE-2026-73636\t9.2\thttps://vulners.com/mend/MEND:CVE-2026-73636\n    \tPACKETSTORM:213257\t9.1\thttps://vulners.com/packetstorm/PACKETSTORM:213257\t*EXPLOIT*\n    \tMEND:CVE-2026-42535\t9.1\thttps://vulners.com/mend/MEND:CVE-2026-42535\n    \tMEND:CVE-2025-49812\t9.1\thttps://vulners.com/mend/MEND:CVE-2025-49812\n    \tCVE-2026-89282\t9.1\thttps://vulners.com/cve/CVE-2026-89282\n    \tCVE-2026-42535\t9.1\thttps://vulners.com/cve/CVE-2026-42535\n    \tCVE-2025-23048\t9.1\thttps://vulners.com/cve/CVE-2025-23048\n    \tCNVD-2025-16610\t9.1\thttps://vulners.com/cnvd/CNVD-2025-16610\n    \t704E98B8-3443-5ACE-B86E-C5DB7C712E71\t9.1\thttps://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71\t*EXPLOIT*\n    \tMEND:CVE-2026-93546\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-93546\n    \tMEND:CVE-2026-24072\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-24072\n    \tCVE-2026-93546\t8.8\thttps://vulners.com/cve/CVE-2026-93546\n    \tCVE-2026-24072\t8.8\thttps://vulners.com/cve/CVE-2026-24072\n    \t40379BCA-07F4-5401-B618-4640793D350D\t8.8\thttps://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D\t*EXPLOIT*\n    \tMEND:CVE-2026-63718\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63718\n    \tMEND:CVE-2026-63686\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63686\n    \tMEND:CVE-2026-63292\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63292\n    \tMEND:CVE-2026-63045\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63045\n    \tMEND:CVE-2026-59685\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-59685\n    \tMEND:CVE-2026-56153\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-56153\n    \tMEND:CVE-2026-49975\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-49975\n    \tMEND:CVE-2026-48005\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-48005\n    \tMEND:CVE-2026-47360\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-47360\n    \tMEND:CVE-2026-46729\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-46729\n    \tMEND:CVE-2026-42536\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-42536\n    \tMEND:CVE-2026-34356\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34356\n    \tMEND:CVE-2026-34355\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34355\n    \tMEND:CVE-2026-34059\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34059\n    \tMEND:CVE-2026-29169\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-29169\n    \tMEND:CVE-2026-106023\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-106023\n    \tMEND:CVE-2025-59775\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-59775\n    \tMEND:CVE-2025-58098\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-58098\n    \tMEND:CVE-2025-55753\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-55753\n    \tMEND:CVE-2025-53020\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-53020\n    \tMEND:CVE-2025-49630\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-49630\n    \tMEND:CVE-2024-47252\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-47252\n    \tMEND:CVE-2024-43204\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-43204\n    \tMEND:CVE-2024-42516\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-42516\n    \tCVE-2026-89281\t8.4\thttps://vulners.com/cve/CVE-2026-89281\n    \tCVE-2025-58098\t8.3\thttps://vulners.com/cve/CVE-2025-58098\n    \tMSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t8.1\thttps://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t*EXPLOIT*\n    \tCVE-2026-73636\t8.1\thttps://vulners.com/cve/CVE-2026-73636\n    \tCVE-2026-119618\t8.1\thttps://vulners.com/cve/CVE-2026-119618\n    \t5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t8.1\thttps://vulners.com/githubexploit/5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t*EXPLOIT*\n    \t1DAYEXPLOIT:CVE-2026-119618\t8.1\thttps://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-119618\t*EXPLOIT*\n    \t1091F577-AFBB-56D8-BB05-09C354112354\t8.1\thttps://vulners.com/githubexploit/1091F577-AFBB-56D8-BB05-09C354112354\t*EXPLOIT*\n    \tEDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t7.5\thttps://vulners.com/githubexploit/EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t*EXPLOIT*\n    \tCVE-2026-63718\t7.5\thttps://vulners.com/cve/CVE-2026-63718\n    \tCVE-2026-63686\t7.5\thttps://vulners.com/cve/CVE-2026-63686\n    \tCVE-2026-63292\t7.5\thttps://vulners.com/cve/CVE-2026-63292\n    \tCVE-2026-63045\t7.5\thttps://vulners.com/cve/CVE-2026-63045\n    \tCVE-2026-59685\t7.5\thttps://vulners.com/cve/CVE-2026-59685\n    \tCVE-2026-56449\t7.5\thttps://vulners.com/cve/CVE-2026-56449\n    \tCVE-2026-56153\t7.5\thttps://vulners.com/cve/CVE-2026-56153\n    \tCVE-2026-49975\t7.5\thttps://vulners.com/cve/CVE-2026-49975\n    \tCVE-2026-48005\t7.5\thttps://vulners.com/cve/CVE-2026-48005\n    \tCVE-2026-47360\t7.5\thttps://vulners.com/cve/CVE-2026-47360\n    \tCVE-2026-46729\t7.5\thttps://vulners.com/cve/CVE-2026-46729\n    \tCVE-2026-42536\t7.5\thttps://vulners.com/cve/CVE-2026-42536\n    \tCVE-2026-34356\t7.5\thttps://vulners.com/cve/CVE-2026-34356\n    \tCVE-2026-34355\t7.5\thttps://vulners.com/cve/CVE-2026-34355\n    \tCVE-2026-34059\t7.5\thttps://vulners.com/cve/CVE-2026-34059\n    \tCVE-2026-29169\t7.5\thttps://vulners.com/cve/CVE-2026-29169\n    \tCVE-2025-59775\t7.5\thttps://vulners.com/cve/CVE-2025-59775\n    \tCVE-2025-55753\t7.5\thttps://vulners.com/cve/CVE-2025-55753\n    \tCVE-2025-53020\t7.5\thttps://vulners.com/cve/CVE-2025-53020\n    \tCVE-2025-49630\t7.5\thttps://vulners.com/cve/CVE-2025-49630\n    \tCVE-2024-47252\t7.5\thttps://vulners.com/cve/CVE-2024-47252\n    \tCVE-2024-43394\t7.5\thttps://vulners.com/cve/CVE-2024-43394\n    \tCVE-2024-43204\t7.5\thttps://vulners.com/cve/CVE-2024-43204\n    \tCVE-2024-42516\t7.5\thttps://vulners.com/cve/CVE-2024-42516\n    \tCNVD-2025-30837\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30837\n    \tCNVD-2025-30836\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30836\n    \tCNVD-2025-16614\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16614\n    \tCNVD-2025-16613\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16613\n    \tCNVD-2025-16612\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16612\n    \tCNVD-2025-16609\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16609\n    \tCNVD-2025-16608\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16608\n    \tCNVD-2025-16603\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16603\n    \tC2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t7.5\thttps://vulners.com/githubexploit/C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t*EXPLOIT*\n    \tBE6C2010-8382-5684-89A9-1FC6031EC6EC\t7.5\thttps://vulners.com/sploithound/BE6C2010-8382-5684-89A9-1FC6031EC6EC\t*EXPLOIT*\n    \tA5675239-3520-5F86-A975-8C0FBB77C2A9\t7.5\thttps://vulners.com/githubexploit/A5675239-3520-5F86-A975-8C0FBB77C2A9\t*EXPLOIT*\n    \t92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t7.5\thttps://vulners.com/githubexploit/92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t*EXPLOIT*\n    \t8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t7.5\thttps://vulners.com/githubexploit/8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t*EXPLOIT*\n    \t870911BF-5AC6-5253-9C61-EEB55CC505CC\t7.5\thttps://vulners.com/githubexploit/870911BF-5AC6-5253-9C61-EEB55CC505CC\t*EXPLOIT*\n    \t83A428C4-BFA1-573B-A05F-7E0A55E119C5\t7.5\thttps://vulners.com/githubexploit/83A428C4-BFA1-573B-A05F-7E0A55E119C5\t*EXPLOIT*\n    \t742112F7-4755-5E94-8DD2-899160B59E5E\t7.5\thttps://vulners.com/githubexploit/742112F7-4755-5E94-8DD2-899160B59E5E\t*EXPLOIT*\n    \t5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t7.5\thttps://vulners.com/githubexploit/5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t*EXPLOIT*\n    \t4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t7.5\thttps://vulners.com/githubexploit/4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t*EXPLOIT*\n    \t2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t7.5\thttps://vulners.com/githubexploit/2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t*EXPLOIT*\n    \t238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t7.5\thttps://vulners.com/githubexploit/238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t*EXPLOIT*\n    \t0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t7.5\thttps://vulners.com/githubexploit/0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t*EXPLOIT*\n    \tCVE-2025-49812\t7.4\thttps://vulners.com/cve/CVE-2025-49812\n    \tB4DBC08B-FD86-5033-9708-4924C993CEDA\t7.4\thttps://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA\t*EXPLOIT*\n    \tMEND:CVE-2026-73637\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-73637\n    \tMEND:CVE-2026-48913\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-48913\n    \tMEND:CVE-2026-44186\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44186\n    \tMEND:CVE-2026-44185\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44185\n    \tMEND:CVE-2026-29168\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-29168\n    \tCVE-2026-73637\t7.3\thttps://vulners.com/cve/CVE-2026-73637\n    \tCVE-2026-48913\t7.3\thttps://vulners.com/cve/CVE-2026-48913\n    \tCVE-2026-44186\t7.3\thttps://vulners.com/cve/CVE-2026-44186\n    \tCVE-2026-44185\t7.3\thttps://vulners.com/cve/CVE-2026-44185\n    \tCVE-2026-29168\t7.3\thttps://vulners.com/cve/CVE-2026-29168\n    \tMEND:CVE-2026-79768\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-79768\n    \tMEND:CVE-2026-58415\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-58415\n    \tMEND:CVE-2026-43951\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-43951\n    \tMEND:CVE-2026-34032\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-34032\n    \tMEND:CVE-2026-33857\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33857\n    \tMEND:CVE-2026-33523\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33523\n    \tMEND:CVE-2026-33007\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33007\n    \tMEND:CVE-2025-65082\t6.9\thttps://vulners.com/mend/MEND:CVE-2025-65082\n    \tMEND:CVE-2026-44119\t6.8\thttps://vulners.com/mend/MEND:CVE-2026-44119\n    \tCVE-2026-43951\t6.5\thttps://vulners.com/cve/CVE-2026-43951\n    \tCVE-2026-33523\t6.5\thttps://vulners.com/cve/CVE-2026-33523\n    \tCVE-2025-65082\t6.5\thttps://vulners.com/cve/CVE-2025-65082\n    \tCNVD-2025-30833\t6.5\thttps://vulners.com/cnvd/CNVD-2025-30833\n    \tMEND:CVE-2026-33006\t6.3\thttps://vulners.com/mend/MEND:CVE-2026-33006\n    \tMEND:CVE-2026-29170\t6.1\thttps://vulners.com/mend/MEND:CVE-2026-29170\n    \tCVE-2026-29170\t6.1\thttps://vulners.com/cve/CVE-2026-29170\n    \tCVE-2026-44119\t5.5\thttps://vulners.com/cve/CVE-2026-44119\n    \tMEND:CVE-2025-66200\t5.4\thttps://vulners.com/mend/MEND:CVE-2025-66200\n    \tCVE-2025-66200\t5.4\thttps://vulners.com/cve/CVE-2025-66200\n    \tCNVD-2025-30835\t5.4\thttps://vulners.com/cnvd/CNVD-2025-30835\n    \tMEND:CVE-2026-42528\t5.3\thttps://vulners.com/mend/MEND:CVE-2026-42528\n    \tCVE-2026-79768\t5.3\thttps://vulners.com/cve/CVE-2026-79768\n    \tCVE-2026-58415\t5.3\thttps://vulners.com/cve/CVE-2026-58415\n    \tCVE-2026-34032\t5.3\thttps://vulners.com/cve/CVE-2026-34032\n    \tCVE-2026-33857\t5.3\thttps://vulners.com/cve/CVE-2026-33857\n    \tCVE-2026-33007\t5.3\thttps://vulners.com/cve/CVE-2026-33007\n    \tEA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t4.8\thttps://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t*EXPLOIT*\n    \tCVE-2026-33006\t4.8\thttps://vulners.com/cve/CVE-2026-33006\n    \tCVE-2026-42528\t4.3\thttps://vulners.com/cve/CVE-2026-42528\n    \tCVE-2026-42356\t3.7\thttps://vulners.com/cve/CVE-2026-42356\n    \tCDF59E85-8B42-5073-A637-B11580C962DE\t3.7\thttps://vulners.com/githubexploit/CDF59E85-8B42-5073-A637-B11580C962DE\t*EXPLOIT*\n    \tGHSA-XM48-VPF9-PGMX\t0.0\thttps://vulners.com/github/GHSA-XM48-VPF9-PGMX\n    \tF68B3E37-7029-5959-8AC3-B623213F0060\t0.0\thttps://vulners.com/githubexploit/F68B3E37-7029-5959-8AC3-B623213F0060\t*EXPLOIT*\n    \tEF452BBF-C73D-5440-950F-45BF5BF154BD\t0.0\thttps://vulners.com/githubexploit/EF452BBF-C73D-5440-950F-45BF5BF154BD\t*EXPLOIT*\n    \tE916291A-9600-55AA-A02C-F5B6868AEE45\t0.0\thttps://vulners.com/githubexploit/E916291A-9600-55AA-A02C-F5B6868AEE45\t*EXPLOIT*\n    \tE79A6741-30BC-5E5C-AAA5-B3FB5F378916\t0.0\thttps://vulners.com/githubexploit/E79A6741-30BC-5E5C-AAA5-B3FB5F378916\t*EXPLOIT*\n    \tCCD67050-25F8-5CF4-9427-A10B0780D131\t0.0\thttps://vulners.com/githubexploit/CCD67050-25F8-5CF4-9427-A10B0780D131\t*EXPLOIT*\n    \tC3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t0.0\thttps://vulners.com/githubexploit/C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t*EXPLOIT*\n    \t9BBE0311-663E-59D6-9070-273BE6CADABE\t0.0\thttps://vulners.com/githubexploit/9BBE0311-663E-59D6-9070-273BE6CADABE\t*EXPLOIT*\n    \t7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t0.0\thttps://vulners.com/githubexploit/7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t*EXPLOIT*\n    \t75628651-35E8-58D7-B3E0-F41FEBE82433\t0.0\thttps://vulners.com/githubexploit/75628651-35E8-58D7-B3E0-F41FEBE82433\t*EXPLOIT*\n    \t74A7BA4E-D496-587B-A72A-FA0BE663F994\t0.0\thttps://vulners.com/githubexploit/74A7BA4E-D496-587B-A72A-FA0BE663F994\t*EXPLOIT*\n    \t5E84C426-E374-5A47-AEDC-37EE818778BB\t0.0\thttps://vulners.com/githubexploit/5E84C426-E374-5A47-AEDC-37EE818778BB\t*EXPLOIT*\n    \t4E732919-19F8-57FA-900F-B41B2A62CC18\t0.0\thttps://vulners.com/githubexploit/4E732919-19F8-57FA-900F-B41B2A62CC18\t*EXPLOIT*\n    \t483C81F1-40D0-50DF-9A46-DD1A51EBC272\t0.0\thttps://vulners.com/githubexploit/483C81F1-40D0-50DF-9A46-DD1A51EBC272\t*EXPLOIT*\n    \t1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t0.0\thttps://vulners.com/githubexploit/1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t*EXPLOIT*\n    \t053811C3-D263-581A-988E-2D2E8ACFAD4F\t0.0\thttps://vulners.com/githubexploit/053811C3-D263-581A-988E-2D2E8ACFAD4F\t*EXPLOIT*"
+    }
+   },
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": "2.4.62",
+    "extrainfo": "(Red Hat Enterprise Linux) OpenSSL/3.5.8",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server:2.4.62"
+    ],
+    "scripts": {
+     "http-title": "Nextcloud",
+     "http-server-header": "Apache/2.4.62 (Red Hat Enterprise Linux) OpenSSL/3.5.8",
+     "vulners": "\n  cpe:/a:apache:http_server:2.4.62: \n    \tMEND:CVE-2026-59797\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-59797\n    \tMEND:CVE-2026-57941\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-57941\n    \tMEND:CVE-2026-56154\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-56154\n    \tMEND:CVE-2026-44631\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-44631\n    \tMEND:CVE-2026-29167\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-29167\n    \tMEND:CVE-2026-119618\t9.8\thttps://vulners.com/mend/MEND:CVE-2026-119618\n    \tCVE-2026-59797\t9.8\thttps://vulners.com/cve/CVE-2026-59797\n    \tCVE-2026-57941\t9.8\thttps://vulners.com/cve/CVE-2026-57941\n    \tCVE-2026-56154\t9.8\thttps://vulners.com/cve/CVE-2026-56154\n    \tCVE-2026-44631\t9.8\thttps://vulners.com/cve/CVE-2026-44631\n    \tCVE-2026-29167\t9.8\thttps://vulners.com/cve/CVE-2026-29167\n    \tCVE-2026-28780\t9.8\thttps://vulners.com/cve/CVE-2026-28780\n    \tMEND:CVE-2025-23048\t9.3\thttps://vulners.com/mend/MEND:CVE-2025-23048\n    \tMEND:CVE-2026-73636\t9.2\thttps://vulners.com/mend/MEND:CVE-2026-73636\n    \tPACKETSTORM:213257\t9.1\thttps://vulners.com/packetstorm/PACKETSTORM:213257\t*EXPLOIT*\n    \tMEND:CVE-2026-42535\t9.1\thttps://vulners.com/mend/MEND:CVE-2026-42535\n    \tMEND:CVE-2025-49812\t9.1\thttps://vulners.com/mend/MEND:CVE-2025-49812\n    \tCVE-2026-89282\t9.1\thttps://vulners.com/cve/CVE-2026-89282\n    \tCVE-2026-42535\t9.1\thttps://vulners.com/cve/CVE-2026-42535\n    \tCVE-2025-23048\t9.1\thttps://vulners.com/cve/CVE-2025-23048\n    \tCNVD-2025-16610\t9.1\thttps://vulners.com/cnvd/CNVD-2025-16610\n    \t704E98B8-3443-5ACE-B86E-C5DB7C712E71\t9.1\thttps://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71\t*EXPLOIT*\n    \tMEND:CVE-2026-93546\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-93546\n    \tMEND:CVE-2026-24072\t8.8\thttps://vulners.com/mend/MEND:CVE-2026-24072\n    \tCVE-2026-93546\t8.8\thttps://vulners.com/cve/CVE-2026-93546\n    \tCVE-2026-24072\t8.8\thttps://vulners.com/cve/CVE-2026-24072\n    \t40379BCA-07F4-5401-B618-4640793D350D\t8.8\thttps://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D\t*EXPLOIT*\n    \tMEND:CVE-2026-63718\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63718\n    \tMEND:CVE-2026-63686\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63686\n    \tMEND:CVE-2026-63292\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63292\n    \tMEND:CVE-2026-63045\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-63045\n    \tMEND:CVE-2026-59685\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-59685\n    \tMEND:CVE-2026-56153\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-56153\n    \tMEND:CVE-2026-49975\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-49975\n    \tMEND:CVE-2026-48005\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-48005\n    \tMEND:CVE-2026-47360\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-47360\n    \tMEND:CVE-2026-46729\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-46729\n    \tMEND:CVE-2026-42536\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-42536\n    \tMEND:CVE-2026-34356\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34356\n    \tMEND:CVE-2026-34355\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34355\n    \tMEND:CVE-2026-34059\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-34059\n    \tMEND:CVE-2026-29169\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-29169\n    \tMEND:CVE-2026-106023\t8.7\thttps://vulners.com/mend/MEND:CVE-2026-106023\n    \tMEND:CVE-2025-59775\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-59775\n    \tMEND:CVE-2025-58098\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-58098\n    \tMEND:CVE-2025-55753\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-55753\n    \tMEND:CVE-2025-53020\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-53020\n    \tMEND:CVE-2025-49630\t8.7\thttps://vulners.com/mend/MEND:CVE-2025-49630\n    \tMEND:CVE-2024-47252\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-47252\n    \tMEND:CVE-2024-43204\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-43204\n    \tMEND:CVE-2024-42516\t8.7\thttps://vulners.com/mend/MEND:CVE-2024-42516\n    \tCVE-2026-89281\t8.4\thttps://vulners.com/cve/CVE-2026-89281\n    \tCVE-2025-58098\t8.3\thttps://vulners.com/cve/CVE-2025-58098\n    \tMSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t8.1\thttps://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_MOD_HTTP2_CVE_2026_119618-\t*EXPLOIT*\n    \tCVE-2026-73636\t8.1\thttps://vulners.com/cve/CVE-2026-73636\n    \tCVE-2026-119618\t8.1\thttps://vulners.com/cve/CVE-2026-119618\n    \t5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t8.1\thttps://vulners.com/githubexploit/5DED1A23-2805-5B2B-B650-BA9D9814F5ED\t*EXPLOIT*\n    \t1DAYEXPLOIT:CVE-2026-119618\t8.1\thttps://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-119618\t*EXPLOIT*\n    \t1091F577-AFBB-56D8-BB05-09C354112354\t8.1\thttps://vulners.com/githubexploit/1091F577-AFBB-56D8-BB05-09C354112354\t*EXPLOIT*\n    \tEDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t7.5\thttps://vulners.com/githubexploit/EDEE9204-2DB4-5931-983F-6C7DB7FD4FB7\t*EXPLOIT*\n    \tCVE-2026-63718\t7.5\thttps://vulners.com/cve/CVE-2026-63718\n    \tCVE-2026-63686\t7.5\thttps://vulners.com/cve/CVE-2026-63686\n    \tCVE-2026-63292\t7.5\thttps://vulners.com/cve/CVE-2026-63292\n    \tCVE-2026-63045\t7.5\thttps://vulners.com/cve/CVE-2026-63045\n    \tCVE-2026-59685\t7.5\thttps://vulners.com/cve/CVE-2026-59685\n    \tCVE-2026-56449\t7.5\thttps://vulners.com/cve/CVE-2026-56449\n    \tCVE-2026-56153\t7.5\thttps://vulners.com/cve/CVE-2026-56153\n    \tCVE-2026-49975\t7.5\thttps://vulners.com/cve/CVE-2026-49975\n    \tCVE-2026-48005\t7.5\thttps://vulners.com/cve/CVE-2026-48005\n    \tCVE-2026-47360\t7.5\thttps://vulners.com/cve/CVE-2026-47360\n    \tCVE-2026-46729\t7.5\thttps://vulners.com/cve/CVE-2026-46729\n    \tCVE-2026-42536\t7.5\thttps://vulners.com/cve/CVE-2026-42536\n    \tCVE-2026-34356\t7.5\thttps://vulners.com/cve/CVE-2026-34356\n    \tCVE-2026-34355\t7.5\thttps://vulners.com/cve/CVE-2026-34355\n    \tCVE-2026-34059\t7.5\thttps://vulners.com/cve/CVE-2026-34059\n    \tCVE-2026-29169\t7.5\thttps://vulners.com/cve/CVE-2026-29169\n    \tCVE-2025-59775\t7.5\thttps://vulners.com/cve/CVE-2025-59775\n    \tCVE-2025-55753\t7.5\thttps://vulners.com/cve/CVE-2025-55753\n    \tCVE-2025-53020\t7.5\thttps://vulners.com/cve/CVE-2025-53020\n    \tCVE-2025-49630\t7.5\thttps://vulners.com/cve/CVE-2025-49630\n    \tCVE-2024-47252\t7.5\thttps://vulners.com/cve/CVE-2024-47252\n    \tCVE-2024-43394\t7.5\thttps://vulners.com/cve/CVE-2024-43394\n    \tCVE-2024-43204\t7.5\thttps://vulners.com/cve/CVE-2024-43204\n    \tCVE-2024-42516\t7.5\thttps://vulners.com/cve/CVE-2024-42516\n    \tCNVD-2025-30837\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30837\n    \tCNVD-2025-30836\t7.5\thttps://vulners.com/cnvd/CNVD-2025-30836\n    \tCNVD-2025-16614\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16614\n    \tCNVD-2025-16613\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16613\n    \tCNVD-2025-16612\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16612\n    \tCNVD-2025-16609\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16609\n    \tCNVD-2025-16608\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16608\n    \tCNVD-2025-16603\t7.5\thttps://vulners.com/cnvd/CNVD-2025-16603\n    \tC2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t7.5\thttps://vulners.com/githubexploit/C2EB4AA1-0C70-5104-AF4C-BC274F5A5B7A\t*EXPLOIT*\n    \tBE6C2010-8382-5684-89A9-1FC6031EC6EC\t7.5\thttps://vulners.com/sploithound/BE6C2010-8382-5684-89A9-1FC6031EC6EC\t*EXPLOIT*\n    \tA5675239-3520-5F86-A975-8C0FBB77C2A9\t7.5\thttps://vulners.com/githubexploit/A5675239-3520-5F86-A975-8C0FBB77C2A9\t*EXPLOIT*\n    \t92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t7.5\thttps://vulners.com/githubexploit/92C0957A-F7CF-5B24-B6B3-B6B5F0C22EC9\t*EXPLOIT*\n    \t8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t7.5\thttps://vulners.com/githubexploit/8A1A8D98-62D2-5A2D-8D42-694C66E0D1C4\t*EXPLOIT*\n    \t870911BF-5AC6-5253-9C61-EEB55CC505CC\t7.5\thttps://vulners.com/githubexploit/870911BF-5AC6-5253-9C61-EEB55CC505CC\t*EXPLOIT*\n    \t83A428C4-BFA1-573B-A05F-7E0A55E119C5\t7.5\thttps://vulners.com/githubexploit/83A428C4-BFA1-573B-A05F-7E0A55E119C5\t*EXPLOIT*\n    \t742112F7-4755-5E94-8DD2-899160B59E5E\t7.5\thttps://vulners.com/githubexploit/742112F7-4755-5E94-8DD2-899160B59E5E\t*EXPLOIT*\n    \t5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t7.5\thttps://vulners.com/githubexploit/5B7082BE-022C-5DCA-BCDA-0F8EDD0E5085\t*EXPLOIT*\n    \t4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t7.5\thttps://vulners.com/githubexploit/4B051C78-13E6-52F9-A39E-4C7E49ACB51A\t*EXPLOIT*\n    \t2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t7.5\thttps://vulners.com/githubexploit/2BABD0CB-DE14-5BA8-B45B-88BC5ABF8614\t*EXPLOIT*\n    \t238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t7.5\thttps://vulners.com/githubexploit/238D27D0-2B6D-59DE-B1AC-12B79D1C507C\t*EXPLOIT*\n    \t0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t7.5\thttps://vulners.com/githubexploit/0E08753E-C6D7-5E76-A61F-6CA6F7F87AA8\t*EXPLOIT*\n    \tCVE-2025-49812\t7.4\thttps://vulners.com/cve/CVE-2025-49812\n    \tB4DBC08B-FD86-5033-9708-4924C993CEDA\t7.4\thttps://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA\t*EXPLOIT*\n    \tMEND:CVE-2026-73637\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-73637\n    \tMEND:CVE-2026-48913\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-48913\n    \tMEND:CVE-2026-44186\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44186\n    \tMEND:CVE-2026-44185\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-44185\n    \tMEND:CVE-2026-29168\t7.3\thttps://vulners.com/mend/MEND:CVE-2026-29168\n    \tCVE-2026-73637\t7.3\thttps://vulners.com/cve/CVE-2026-73637\n    \tCVE-2026-48913\t7.3\thttps://vulners.com/cve/CVE-2026-48913\n    \tCVE-2026-44186\t7.3\thttps://vulners.com/cve/CVE-2026-44186\n    \tCVE-2026-44185\t7.3\thttps://vulners.com/cve/CVE-2026-44185\n    \tCVE-2026-29168\t7.3\thttps://vulners.com/cve/CVE-2026-29168\n    \tMEND:CVE-2026-79768\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-79768\n    \tMEND:CVE-2026-58415\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-58415\n    \tMEND:CVE-2026-43951\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-43951\n    \tMEND:CVE-2026-34032\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-34032\n    \tMEND:CVE-2026-33857\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33857\n    \tMEND:CVE-2026-33523\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33523\n    \tMEND:CVE-2026-33007\t6.9\thttps://vulners.com/mend/MEND:CVE-2026-33007\n    \tMEND:CVE-2025-65082\t6.9\thttps://vulners.com/mend/MEND:CVE-2025-65082\n    \tMEND:CVE-2026-44119\t6.8\thttps://vulners.com/mend/MEND:CVE-2026-44119\n    \tCVE-2026-43951\t6.5\thttps://vulners.com/cve/CVE-2026-43951\n    \tCVE-2026-33523\t6.5\thttps://vulners.com/cve/CVE-2026-33523\n    \tCVE-2025-65082\t6.5\thttps://vulners.com/cve/CVE-2025-65082\n    \tCNVD-2025-30833\t6.5\thttps://vulners.com/cnvd/CNVD-2025-30833\n    \tMEND:CVE-2026-33006\t6.3\thttps://vulners.com/mend/MEND:CVE-2026-33006\n    \tMEND:CVE-2026-29170\t6.1\thttps://vulners.com/mend/MEND:CVE-2026-29170\n    \tCVE-2026-29170\t6.1\thttps://vulners.com/cve/CVE-2026-29170\n    \tCVE-2026-44119\t5.5\thttps://vulners.com/cve/CVE-2026-44119\n    \tMEND:CVE-2025-66200\t5.4\thttps://vulners.com/mend/MEND:CVE-2025-66200\n    \tCVE-2025-66200\t5.4\thttps://vulners.com/cve/CVE-2025-66200\n    \tCNVD-2025-30835\t5.4\thttps://vulners.com/cnvd/CNVD-2025-30835\n    \tMEND:CVE-2026-42528\t5.3\thttps://vulners.com/mend/MEND:CVE-2026-42528\n    \tCVE-2026-79768\t5.3\thttps://vulners.com/cve/CVE-2026-79768\n    \tCVE-2026-58415\t5.3\thttps://vulners.com/cve/CVE-2026-58415\n    \tCVE-2026-34032\t5.3\thttps://vulners.com/cve/CVE-2026-34032\n    \tCVE-2026-33857\t5.3\thttps://vulners.com/cve/CVE-2026-33857\n    \tCVE-2026-33007\t5.3\thttps://vulners.com/cve/CVE-2026-33007\n    \tEA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t4.8\thttps://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F\t*EXPLOIT*\n    \tCVE-2026-33006\t4.8\thttps://vulners.com/cve/CVE-2026-33006\n    \tCVE-2026-42528\t4.3\thttps://vulners.com/cve/CVE-2026-42528\n    \tCVE-2026-42356\t3.7\thttps://vulners.com/cve/CVE-2026-42356\n    \tCDF59E85-8B42-5073-A637-B11580C962DE\t3.7\thttps://vulners.com/githubexploit/CDF59E85-8B42-5073-A637-B11580C962DE\t*EXPLOIT*\n    \tGHSA-XM48-VPF9-PGMX\t0.0\thttps://vulners.com/github/GHSA-XM48-VPF9-PGMX\n    \tF68B3E37-7029-5959-8AC3-B623213F0060\t0.0\thttps://vulners.com/githubexploit/F68B3E37-7029-5959-8AC3-B623213F0060\t*EXPLOIT*\n    \tEF452BBF-C73D-5440-950F-45BF5BF154BD\t0.0\thttps://vulners.com/githubexploit/EF452BBF-C73D-5440-950F-45BF5BF154BD\t*EXPLOIT*\n    \tE916291A-9600-55AA-A02C-F5B6868AEE45\t0.0\thttps://vulners.com/githubexploit/E916291A-9600-55AA-A02C-F5B6868AEE45\t*EXPLOIT*\n    \tE79A6741-30BC-5E5C-AAA5-B3FB5F378916\t0.0\thttps://vulners.com/githubexploit/E79A6741-30BC-5E5C-AAA5-B3FB5F378916\t*EXPLOIT*\n    \tCCD67050-25F8-5CF4-9427-A10B0780D131\t0.0\thttps://vulners.com/githubexploit/CCD67050-25F8-5CF4-9427-A10B0780D131\t*EXPLOIT*\n    \tC3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t0.0\thttps://vulners.com/githubexploit/C3ADAAB9-BAD7-5AF9-A17B-B4592F47C2F4\t*EXPLOIT*\n    \t9BBE0311-663E-59D6-9070-273BE6CADABE\t0.0\thttps://vulners.com/githubexploit/9BBE0311-663E-59D6-9070-273BE6CADABE\t*EXPLOIT*\n    \t7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t0.0\thttps://vulners.com/githubexploit/7A49EA55-EA79-51CB-BA97-DBF3C05CF885\t*EXPLOIT*\n    \t75628651-35E8-58D7-B3E0-F41FEBE82433\t0.0\thttps://vulners.com/githubexploit/75628651-35E8-58D7-B3E0-F41FEBE82433\t*EXPLOIT*\n    \t74A7BA4E-D496-587B-A72A-FA0BE663F994\t0.0\thttps://vulners.com/githubexploit/74A7BA4E-D496-587B-A72A-FA0BE663F994\t*EXPLOIT*\n    \t5E84C426-E374-5A47-AEDC-37EE818778BB\t0.0\thttps://vulners.com/githubexploit/5E84C426-E374-5A47-AEDC-37EE818778BB\t*EXPLOIT*\n    \t4E732919-19F8-57FA-900F-B41B2A62CC18\t0.0\thttps://vulners.com/githubexploit/4E732919-19F8-57FA-900F-B41B2A62CC18\t*EXPLOIT*\n    \t483C81F1-40D0-50DF-9A46-DD1A51EBC272\t0.0\thttps://vulners.com/githubexploit/483C81F1-40D0-50DF-9A46-DD1A51EBC272\t*EXPLOIT*\n    \t1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t0.0\thttps://vulners.com/githubexploit/1309D7B1-FB86-50BB-9D65-9C4636E7DD11\t*EXPLOIT*\n    \t053811C3-D263-581A-988E-2D2E8ACFAD4F\t0.0\thttps://vulners.com/githubexploit/053811C3-D263-581A-988E-2D2E8ACFAD4F\t*EXPLOIT*"
+    }
+   }
+  },
+  "web": []
+ },
+ "62.157.162.211": {
+  "ip": "62.157.162.211",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=workplace.app.hensoldt.net\nSubject Alternative Name: DNS:workplace.app.hensoldt.net, DNS:workplace-gov.app.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-02-05T00:00:00\nNot valid after:  2027-02-14T23:59:59\nMD5:     6d22 78e8 42fc ab70 babb bf00 d1f2 bd3d\nSHA-1:   6a7c 13a3 3e34 4425 88c6 1c18 770a d6a3 a2b4 6162\nSHA-256: da22 9262 8b8b 731a 32f7 7c3e 2f6b e2ee b549 af92 e543 0d23 1743 e891 ac52 7cc0"
+    }
+   }
+  },
+  "web": []
+ }
+}

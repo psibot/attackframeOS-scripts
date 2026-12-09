@@ -1,0 +1,2 @@
+severity,priority,title,host,port,proto,source,rule,cve_id,cvss_score,kev,epss,exploit,status,matched_at,description,remediation
+info,,Self-signed TLS certificate,212.237.172.18,443,tcp,check,tls-selfsigned,,,,,False,open,,Clients can't distinguish this certificate from an attacker's.,Issue from an internal CA.

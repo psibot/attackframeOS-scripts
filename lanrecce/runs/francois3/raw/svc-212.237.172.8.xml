@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.93 scan initiated Wed Dec  9 08:38:45 2026 as: /usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-212.237.172.8.xml 212.237.172.8 -->
+<nmaprun scanner="nmap" args="/usr/bin/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version,ssl-enum-ciphers,x11-access,realvnc-auth-bypass,snmp-info -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX /data/runs/francois3/raw/svc-212.237.172.8.xml 212.237.172.8" start="1796805525" startstr="Wed Dec  9 08:38:45 2026" version="7.93" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796805560" endtime="1796805701"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="212.237.172.8" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="51"/><service name="http" servicefp="SF-Port80-TCP:V=7.93%I=7%D=12/9%Time=6B1913C5%P=x86_64-pc-linux-gnu%r(HTTPOptions,365E,&quot;HTTP/1\.1\x20500\x20Internal\x20Server\x20Error\r\nContent-Length:\x2039096\r\nContent-Type:\x20text/html\r\n\r\n&lt;!DOCTYPE\x20HTML\x20PUBLIC\x20\&quot;-//W3C//DTD\x20HTML\x204\.01\x20Transitional//EN\&quot;\x20\&quot;http://www\.w3c\.org/TR/1999/REC-html401-19991224/loose\.dtd\&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta\x20name=\&quot;viewport\&quot;\x20content=\&quot;width=device-width,\x20initial-scale=1,\x20maximum-scale=1,\x20minimum-scale=1,\x20user-scalable=0\&quot;&gt;&lt;style\x20type=\&quot;text/css\&quot;&gt;\x20\x20\x20\x20\x20\x20\x20html,\x20body\x20{\x20margin:\x200;\x20padding:\x200;\x20font-family:\x20Verdana,\x20Arial,\x20sans-serif;\x20font-size:\x2010pt;\x20background-color:\x20#ffffff;}\x20\x20\x20\x20\x20\x20\x20h1,\x20h2\x20{\x20height:\x2082px;\x20text-indent:\x20-999em;\x20margin:\x200;\x20padding:\x200;\x20margin:\x200;\x20}\x20\x20\x20\x20\x20\x20\x20div\x20{\x20margin:\x200;\x20padding:\x200;\x20}\x20\x20\x20\x20\x20\x20\x20div\.header\x20{\x20background:\x20url\(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8\+IDx4OnhtcG1ldGEgeG1sbnM6&quot;)%r(RTSPRequest,1552,&quot;HTTP/1\.1\x20500\x20Internal\x20Server\x20Error\r\nContent-Length:\x2039096\r\nContent-Type:\x20text/html\r\n\r\n&lt;!DOCTYPE\x20HTML\x20PUBLIC\x20\&quot;-//W3C//DTD\x20HTML\x204\.01\x20Transitional//EN\&quot;\x20\&quot;http://www\.w3c\.org/TR/1999/REC-html401-19991224/loose\.dtd\&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta\x20name=\&quot;viewport\&quot;\x20content=\&quot;width=device-width,\x20initial-scale=1,\x20maximum-scale=1,\x20minimum-scale=1,\x20user-scalable=0\&quot;&gt;&lt;style\x20type=\&quot;text/css\&quot;&gt;\x20\x20\x20\x20\x20\x20\x20html,\x20body\x20{\x20margin:\x200;\x20padding:\x200;\x20font-family:\x20Verdana,\x20Arial,\x20sans-serif;\x20font-size:\x2010pt;\x20background-color:\x20#ffffff;}\x20\x20\x20\x20\x20\x20\x20h1,\x20h2\x20{\x20height:\x2082px;\x20text-indent:\x20-999em;\x20margin:\x200;\x20padding:\x200;\x20margin:\x200;\x20}\x20\x20\x20\x20\x20\x20\x20div\x20{\x20margin:\x200;\x20padding:\x200;\x20}\x20\x20\x20\x20\x20\x20\x20div\.header\x20{\x20background:\x20url\(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8\+IDx4OnhtcG1ldGEgeG1sbnM6&quot;);" method="probed" conf="10"/><script id="http-title" output=" The URL you requested has been blocked "><elem key="title"> The URL you requested has been blocked </elem>
+</script><script id="fingerprint-strings" output="&#xa;  HTTPOptions, RTSPRequest: &#xa;    HTTP/1.1 500 Internal Server Error&#xa;    Content-Length: 39096&#xa;    Content-Type: text/html&#xa;    &lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot; &quot;http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0&quot;&gt;&lt;style type=&quot;text/css&quot;&gt; html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6"><elem key="HTTPOptions, RTSPRequest">&#xa;    HTTP/1.1 500 Internal Server Error&#xa;    Content-Length: 39096&#xa;    Content-Type: text/html&#xa;    &lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot; &quot;http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0&quot;&gt;&lt;style type=&quot;text/css&quot;&gt; html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="https" tunnel="ssl" method="table" conf="3"/><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A&#xa;    cipher preference: indeterminate&#xa;    cipher preference error: Too few ciphers supported&#xa;  least strength: A"><table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+<elem key="kex_info">ecdh_x25519</elem>
+</table>
+</table>
+<elem key="cipher preference">indeterminate</elem>
+<elem key="cipher preference error">Too few ciphers supported</elem>
+</table>
+<elem key="least strength">A</elem>
+</script><script id="ssl-cert" output="Subject: commonName=mail-vpn.hensoldt.net&#xa;Subject Alternative Name: DNS:mail-vpn.hensoldt.net&#xa;Issuer: commonName=YR2/organizationName=Let&apos;s Encrypt/countryName=US&#xa;Public Key type: rsa&#xa;Public Key bits: 4096&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-11-05T20:07:20&#xa;Not valid after:  2027-02-03T20:07:19&#xa;MD5:   f307e13b05f4a636af47d6d47ee99167&#xa;SHA-1: 4caab3392e62a46ddf2ebc4454cbace9769b0d1d"><table key="subject">
+<elem key="commonName">mail-vpn.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">YR2</elem>
+<elem key="countryName">US</elem>
+<elem key="organizationName">Let&apos;s Encrypt</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">CA048AF72E080E0774CE6C86DC40C5D236E23E129364C56672089875728AF651440AC000020747BCAFE5774FEECA8DAFA78660F3691C1091CEE2264EB44275B77FA713FED1B46275571B3A235DC242E9AF26954429C9A3A422E86BAB5F98EA40BF72FF091DA53FF8B56CABC445D27FC799A723B20ED2FD3862219A27E84DF774D2A0A437471E14A29543133BB4A36D3D55C75D844B09F1AD750FC866A5DB13054DC1EE2AD790F8EF1D90205E3279FD27D8C87B6A47A904FE6A84CCA954D671646E0D86A36DC8F9883746E048F36F1344B068D6C872C536C0027E03082F2F933DFC5A3036EA16E738F553C22A5E683A25A040BBC4D80C65969C07D7D22B733CB51D5DD85EE0CEC8D6D3E2DCD006A03EFA61812537DB594ACB921862594723CDF1C517BD4AA11060EF02916A2F00F926F93678C93621DED7CC1CADE4AFAA56BDE5438FF947C00A9476EC949177625B0C34BF643A9EAE8FDE5608D3D52834F4C0A2F738DFF71FBE9879D754E267D5DFE9E9C54AC6098D657EB1FBCEF003B7376EB433DB2B82C6F0266836296CE6903741820E89D87642828DD81AFBECAD37C716AB9E0BD506AAF3DE2DACCD61B6D89FF918F27F179CC5AAE123534D88655B690DDE992629E3036A92682FCDFD6EAF94B207788DEEF0F94B0D1B013395C6BAC109C4CBCCEF89F7883891ACC37BB1C74E6AA304271912BC60CA6E74D0EF4F7330CE1F</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">2E:E7:74:CE:C0:70:4C:25:4A:93:0D:D0:D6:19:B4:DB:09:DD:6F:B9</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://yr2.i.lencr.org/</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:mail-vpn.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">X509v3 CRL Distribution Points</elem>
+<elem key="value">Full Name:&#xa;  URI:http://yr2.c.lencr.org/28.crl</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 46:A2:39:67:C6:0D:B6:46:87:C6:6F:3D:F9:99:94:76:&#xa;                93:A6:A6:11:20:84:57:D5:55:E7:E3:D0:A1:D9:B6:46&#xa;    Timestamp : Nov  5 21:05:50.773 2026 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:46:02:21:00:C6:B0:66:C5:40:73:5F:2E:5E:33:9F:&#xa;                81:53:D9:C6:68:C1:A2:6C:90:79:E6:22:E2:8B:AE:4C:&#xa;                28:A5:81:C6:A1:02:21:00:C0:27:9E:0A:39:04:60:9E:&#xa;                D6:FC:E2:CF:A7:A8:45:80:D1:B2:BC:D0:11:A9:7F:5F:&#xa;                AF:21:F8:ED:60:EC:FF:98&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 1A:8B:9D:6B:8D:D7:91:D1:CD:05:49:ED:B6:03:55:D6:&#xa;                06:B6:4F:AD:30:DB:71:FE:78:8F:0F:C7:C8:FB:C4:B1&#xa;    Timestamp : Nov  5 21:05:52.740 2026 GMT&#xa;    Extensions: 00:00:05:00:13:85:E6:A1&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:21:00:C4:6B:9B:EF:8F:B0:D6:D2:A8:04:C9:&#xa;                3C:5A:E5:22:1B:F2:48:D3:A9:9F:C9:C4:23:45:91:4D:&#xa;                B9:99:42:64:FD:02:20:0B:4D:84:33:84:97:52:69:CD:&#xa;                13:F2:98:0C:0F:E7:FE:75:AA:28:21:B8:85:04:6C:75:&#xa;                B3:C7:41:A1:0C:2F:62</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-05T20:07:20</elem>
+<elem key="notAfter">2027-02-03T20:07:19</elem>
+</table>
+<elem key="md5">f307e13b05f4a636af47d6d47ee99167</elem>
+<elem key="sha1">4caab3392e62a46ddf2ebc4454cbace9769b0d1d</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIGBTCCBO2gAwIBAgISBeStPiQjnf1/WWI3ZrxkMbqbMA0GCSqGSIb3DQEBCwUA&#xa;MDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD&#xa;EwNZUjIwHhcNMjYxMTA1MjAwNzIwWhcNMjcwMjAzMjAwNzE5WjAgMR4wHAYDVQQD&#xa;ExVtYWlsLXZwbi5oZW5zb2xkdC5uZXQwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAw&#xa;ggIKAoICAQDKBIr3LggOB3TObIbcQMXSNuI+EpNkxWZyCJh1cor2UUQKwAACB0e8&#xa;r+V3T+7Kja+nhmDzaRwQkc7iJk60QnW3f6cT/tG0YnVXGzojXcJC6a8mlUQpyaOk&#xa;Iuhrq1+Y6kC/cv8JHaU/+LVsq8RF0n/Hmacjsg7S/ThiIZon6E33dNKgpDdHHhSi&#xa;lUMTO7SjbT1Vx12ESwnxrXUPyGal2xMFTcHuKteQ+O8dkCBeMnn9J9jIe2pHqQT+&#xa;aoTMqVTWcWRuDYajbcj5iDdG4EjzbxNEsGjWyHLFNsACfgMILy+TPfxaMDbqFuc4&#xa;9VPCKl5oOiWgQLvE2AxllpwH19Irczy1HV3YXuDOyNbT4tzQBqA++mGBJTfbWUrL&#xa;khhiWUcjzfHFF71KoRBg7wKRai8A+Sb5NnjJNiHe18wcreSvqla95UOP+UfACpR2&#xa;7JSRd2JbDDS/ZDqero/eVgjT1Sg09MCi9zjf9x++mHnXVOJn1d/p6cVKxgmNZX6x&#xa;+87wA7c3brQz2yuCxvAmaDYpbOaQN0GCDonYdkKCjdga++ytN8cWq54L1Qaq894t&#xa;rM1httif+RjyfxecxarhI1NNiGVbaQ3emSYp4wNqkmgvzf1ur5SyB3iN7vD5Sw0b&#xa;ATOVxrrBCcTLzO+J94g4kazDe7HHTmqjBCcZErxgym500O9PczDOHwIDAQABo4IC&#xa;JDCCAiAwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1Ud&#xa;EwEB/wQCMAAwHQYDVR0OBBYEFC7ndM7AcEwlSpMN0NYZtNsJ3W+5MB8GA1UdIwQY&#xa;MBaAFEAVLSZ57TIgnt+ach3WMh+BDIEMMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEF&#xa;BQcwAoYXaHR0cDovL3lyMi5pLmxlbmNyLm9yZy8wIAYDVR0RBBkwF4IVbWFpbC12&#xa;cG4uaGVuc29sZHQubmV0MBMGA1UdIAQMMAowCAYGZ4EMAQIBMC4GA1UdHwQnMCUw&#xa;I6AhoB+GHWh0dHA6Ly95cjIuYy5sZW5jci5vcmcvMjguY3JsMIIBDQYKKwYBBAHW&#xa;eQIEAgSB/gSB+wD5AHcARqI5Z8YNtkaHxm89+ZmUdpOmphEghFfVVefj0KHZtkYA&#xa;AAGhrYhCtQAABAMASDBGAiEAxrBmxUBzXy5eM5+BU9nGaMGibJB55iLii65MKKWB&#xa;xqECIQDAJ54KOQRgntb84s+nqEWA0bK80BGpf1+vIfjtYOz/mAB+ABqLnWuN15HR&#xa;zQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABoa2ISmQACAAABQATheahBAMARzBF&#xa;AiEAxGub74+w1tKoBMk8WuUiG/JI06mfycQjRZFNuZlCZP0CIAtNhDOEl1JpzRPy&#xa;mAwP5/51qighuIUEbHWzx0GhDC9iMA0GCSqGSIb3DQEBCwUAA4IBAQBpu7hqvWQE&#xa;U+OPehU8hI9MGwqOK88dK+U3U8h9TYGa4lVYA31LYiQxrl/W8WsK8wuqfRg8AzBG&#xa;EzggzjkyBnKn8tI812SZKdJx5AI3kxFn1ZhnBJyWj0GirCbN8i+MfpJRcwVAqHyq&#xa;+1BfweT4Q9Ji5UwP/VX//MAgFeThAoRQcD3QIVv7Y/yRevxqsqz9M+eIoLiiprHL&#xa;Qh+LtAo9Yu/3SD06jkPfHuIrwmIggotdDKfRFIb4HKWOp8gPj/my6IK7b22w3OnM&#xa;JQs4nQyYYTTX1QXSFkxthr1iDVBpGH1OS3M+NVBDJPXsJAblugZ8mNKpod013/LZ&#xa;RfEhsWyEdN7A&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="298825" rttvar="225380" to="1200345"/>
+</host>
+<postscript><script id="vulners" output="&#xa;  Ran without an API key.&#xa;  A key adds more detail per finding - exploitation status, titles&#xa;  and dates - and can identify software this scan could not name&#xa;  from its raw banner alone.&#xa;  Get a free key at https://vulners.com/userinfo&#xa;  (register first at https://vulners.com/), then either:&#xa;    * put it in ~/.nmap/vulners.key   - picked up automatically&#xa;    * or set VULNERS_API_KEY in the environment"/></postscript><runstats><finished time="1796805701" timestr="Wed Dec  9 08:41:41 2026" summary="Nmap done at Wed Dec  9 08:41:41 2026; 1 IP address (1 host up) scanned in 176.12 seconds" elapsed="176.12" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

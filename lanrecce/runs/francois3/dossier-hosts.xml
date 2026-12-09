@@ -1,0 +1,194 @@
+<?xml version="1.0" ?>
+<nmaprun scanner="nmap" args="lanrecce export" version="7.0" xmloutputversion="1.05">
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="185.29.29.85" addrtype="ipv4" />
+    <hostnames />
+    <ports />
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="164.30.19.153" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="lanrecce" />
+        <service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="164.30.24.235" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" product="Apache httpd" version="2.4.52" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="212.237.172.18" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" />
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="https" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="echo-reply" />
+    <address addr="164.30.7.82" addrtype="ipv4" />
+    <hostnames>
+      <hostname name="ecs-164-30-7-82.reverse.open-telekom-cloud.com" type="PTR" />
+    </hostnames>
+    <ports />
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="62.159.42.138" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" product="Apache httpd" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="212.237.172.19" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="echo-reply" />
+    <address addr="80.158.110.43" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="5432">
+        <state state="open" reason="lanrecce" />
+        <service name="unknown" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="212.237.172.17" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="tcpwrapped" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="syn-ack" />
+    <address addr="212.237.172.8" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" />
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="https" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="62.159.42.136" addrtype="ipv4" />
+    <hostnames>
+      <hostname name="mx.hensoldt.net" type="PTR" />
+    </hostnames>
+    <ports />
+  </host>
+  <host>
+    <status state="up" reason="syn-ack" />
+    <address addr="164.30.2.206" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="lanrecce" />
+        <service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" />
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="tcpwrapped" />
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="http" product="Apache httpd" version="2.4.58" extrainfo="(Ubuntu)" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="62.159.42.131" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="lanrecce" />
+        <service name="http" product="Apache httpd" />
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="http" product="Apache httpd" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="echo-reply" />
+    <address addr="20.82.64.120" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="10124">
+        <state state="open" reason="lanrecce" />
+        <service name="unknown" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="212.237.172.29" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="https" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="212.237.172.7" addrtype="ipv4" />
+    <hostnames />
+    <ports />
+  </host>
+  <host>
+    <status state="up" reason="reset" />
+    <address addr="62.157.162.211" addrtype="ipv4" />
+    <hostnames />
+    <ports>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="lanrecce" />
+        <service name="https" tunnel="ssl" />
+      </port>
+    </ports>
+  </host>
+</nmaprun>

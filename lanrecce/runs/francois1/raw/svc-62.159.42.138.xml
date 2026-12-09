@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 08:37:47 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX runs/francois1/raw/svc-62.159.42.138.xml 62.159.42.138 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX runs/francois1/raw/svc-62.159.42.138.xml 62.159.42.138" start="1796798267" startstr="Wed Dec  9 08:37:47 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796798267" endtime="1796798318"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="62.159.42.138" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="http-title" output="Did not follow redirect to https://62.159.42.138/"><elem key="redirect_url">https://62.159.42.138/</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="http" product="Apache httpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="http-title" output="400 Bad Request"><elem key="title">400 Bad Request</elem>
+</script><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script><script id="ssl-cert" output="Subject: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE&#xa;Subject Alternative Name: DNS:0.0.0.0&#xa;Issuer: commonName=0.0.0.0/organizationName=secudos.de/stateOrProvinceName=NRW/countryName=DE&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-12-07T10:56:45&#xa;Not valid after:  2036-12-04T10:56:45&#xa;MD5:     7948 52a2 c9e5 1ce3 605d 426c 8f02 6ec2&#xa;SHA-1:   7b91 f5db 77c5 0981 a52b 3cad 1b88 ae19 1133 0521&#xa;SHA-256: a0d2 eee4 98c1 4614 3166 4b25 8733 7ec2 5632 45ad ceb5 5486 5a5e 861e 42cb 13c4"><table key="subject">
+<elem key="commonName">0.0.0.0</elem>
+<elem key="countryName">DE</elem>
+<elem key="emailAddress">devnull@secudos.de</elem>
+<elem key="localityName">Kamen</elem>
+<elem key="organizationName">secudos.de</elem>
+<elem key="stateOrProvinceName">NRW</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">0.0.0.0</elem>
+<elem key="countryName">DE</elem>
+<elem key="emailAddress">devnull@secudos.de</elem>
+<elem key="localityName">Kamen</elem>
+<elem key="organizationName">secudos.de</elem>
+<elem key="stateOrProvinceName">NRW</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">A6DC2B4412C84420ED012F5ED5A8C11B7A81CD9B2DB9B83845E3A87020BEF07398E5CF33B877A5CDD97C70E96D0E3D1353544BA42CBD13BBFD5A91069EB37938BAA66F95A1D6D4B88545AE2962E51F95773C9C69BF346AF941EE4ABC7DE9C306707A5CF51281828BEF9DE62AB7B7AAD3246D04E94A937E42C0F7875F706F879A34AE5BAFB0432D72926676F12B8E97C4BF1CB30D512097FA9CFE869462C6A7672754D5A92AEA0474AC0278FC89FC5521D4AF9E9DFC67A2B4F0AA3B6097CC50DFF34CD917255F46012A4FBFB02C68D2C68CE84D69327588DD3EA34FF7CFA98FCBA747175A08048D13AF78E62E8898F0DC86D0C946CEC8271E38DE46BE79ECD1FD</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:0.0.0.0</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">41:C4:C9:6F:0E:6D:C9:8B:B5:8A:25:9C:56:D7:FC:FE:BB:3D:DF:10</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-12-07T10:56:45</elem>
+<elem key="notAfter">2036-12-04T10:56:45</elem>
+</table>
+<elem key="md5">794852a2c9e51ce3605d426c8f026ec2</elem>
+<elem key="sha1">7b91f5db77c50981a52b3cad1b88ae1911330521</elem>
+<elem key="sha256">a0d2eee498c1461431664b2587337ec2563245adceb554865a5e861e42cb13c4</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIDrTCCApWgAwIBAgIUJgzJcMi+2iFzDbuKqd2PN/i+k1QwDQYJKoZIhvcNAQEL&#xa;BQAwdTELMAkGA1UEBhMCREUxDDAKBgNVBAgMA05SVzEOMAwGA1UEBwwFS2FtZW4x&#xa;EzARBgNVBAoMCnNlY3Vkb3MuZGUxEDAOBgNVBAMMBzAuMC4wLjAxITAfBgkqhkiG&#xa;9w0BCQEWEmRldm51bGxAc2VjdWRvcy5kZTAeFw0yNjEyMDcxMDU2NDVaFw0zNjEy&#xa;MDQxMDU2NDVaMHUxCzAJBgNVBAYTAkRFMQwwCgYDVQQIDANOUlcxDjAMBgNVBAcM&#xa;BUthbWVuMRMwEQYDVQQKDApzZWN1ZG9zLmRlMRAwDgYDVQQDDAcwLjAuMC4wMSEw&#xa;HwYJKoZIhvcNAQkBFhJkZXZudWxsQHNlY3Vkb3MuZGUwggEiMA0GCSqGSIb3DQEB&#xa;AQUAA4IBDwAwggEKAoIBAQCm3CtEEshEIO0BL17VqMEbeoHNmy25uDhF46hwIL7w&#xa;c5jlzzO4d6XN2Xxw6W0OPRNTVEukLL0Tu/1akQaes3k4uqZvlaHW1LiFRa4pYuUf&#xa;lXc8nGm/NGr5Qe5KvH3pwwZwelz1EoGCi++d5iq3t6rTJG0E6UqTfkLA94dfcG+H&#xa;mjSuW6+wQy1ykmZ28SuOl8S/HLMNUSCX+pz+hpRixqdnJ1TVqSrqBHSsAnj8ifxV&#xa;IdSvnp38Z6K08Ko7YJfMUN/zTNkXJV9GASpPv7AsaNLGjOhNaTJ1iN0+o0/3z6mP&#xa;y6dHF1oIBI0Tr3jmLoiY8NyG0MlGzsgnHjjeRr557NH9AgMBAAGjNTAzMBIGA1Ud&#xa;EQQLMAmCBzAuMC4wLjAwHQYDVR0OBBYEFEHEyW8ObcmLtYolnFbX/P67Pd8QMA0G&#xa;CSqGSIb3DQEBCwUAA4IBAQBtW9dlvNdRoUghEkliWFxW0yzjrzSVod1zcFbUU/Ke&#xa;unPsUP1FX8BvUJf7T+LxyGjXaQmX/3xfCICEF/446UbLgq14XD45NSfYGCOemqSS&#xa;Rf7ShPXVBtEAJRST8zxpVZIWS8qN08QdCyCQhDub6gJG7MwG3unWiUTP/wLqAHJM&#xa;L4FySoyvAVKpfq2W7xtDsyf9rC+ABHn/o1sXnVicHQoSgHnkchKG+1QKHhGaolYq&#xa;WPSMgZFO6aL6NKqh4ydogvcDt1qHv6D/ZuTOvrzW0TM+GXcvxh3N93grAM7846Xw&#xa;4SquR4QSIdPFTjuZRDWguGhZ1EgbmkX2W6NI7g3LgaXQ&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="307003" rttvar="234673" to="1245695"/>
+</host>
+<runstats><finished time="1796798318" timestr="Wed Dec  9 08:38:38 2026" summary="Nmap done at Wed Dec  9 08:38:38 2026; 1 IP address (1 host up) scanned in 50.69 seconds" elapsed="50.69" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

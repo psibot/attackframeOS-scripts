@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Wed Dec  9 08:44:24 2026 as: /usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX runs/francois1/raw/svc-212.237.172.29.xml 212.237.172.29 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -Pn -n -T4 -&#45;version-intensity 7 -&#45;script vulners,smb2-security-mode,smb-security-mode,smb-protocols,smb-os-discovery,nbstat,ftp-anon,ssl-cert,rdp-enum-encryption,rdp-ntlm-info,vnc-info,redis-info,mongodb-info,ms-sql-info,mysql-info,http-title,http-server-header,sshv1,telnet-encryption,nfs-showmount,rpcinfo,ldap-rootdse,ipmi-version -&#45;script-timeout 90s -&#45;host-timeout 30m -sS -O -&#45;osscan-limit -p 80,443 -oX runs/francois1/raw/svc-212.237.172.29.xml 212.237.172.29" start="1796798664" startstr="Wed Dec  9 08:44:24 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796798665" endtime="1796798761"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="212.237.172.29" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="50"/><service name="http" servicefp="SF-Port80-TCP:V=7.991%I=7%D=12/9%Time=6B18F8D5%P=x86_64-pc-linux-gnu%r(GetRequest,E2,&quot;HTTP/1\.1\x20301\x20Moved\x20Permanently\r\nLocation:\x20https://vaultwarden\.app\.hensoldt\.net/\r\nContent-Length:\x2098\r\nContent-Type:\x20text/html\r\n\r\n&lt;head&gt;&lt;title&gt;Object\x20moved\x20permanently&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Object\x20Moved\x20Permanently&lt;/h1&gt;&lt;/body&gt;&quot;)%r(HTTPOptions,E2,&quot;HTTP/1\.1\x20301\x20Moved\x20Permanently\r\nLocation:\x20https://vaultwarden\.app\.hensoldt\.net/\r\nContent-Length:\x2098\r\nContent-Type:\x20text/html\r\n\r\n&lt;head&gt;&lt;title&gt;Object\x20moved\x20permanently&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Object\x20Moved\x20Permanently&lt;/h1&gt;&lt;/body&gt;&quot;);" method="probed" conf="10"/><script id="fingerprint-strings" output="&#xa;  GetRequest, HTTPOptions: &#xa;    HTTP/1.1 301 Moved Permanently&#xa;    Location: https://vaultwarden.app.hensoldt.net/&#xa;    Content-Length: 98&#xa;    Content-Type: text/html&#xa;    &lt;head&gt;&lt;title&gt;Object moved permanently&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Object Moved Permanently&lt;/h1&gt;&lt;/body&gt;"><elem key="GetRequest, HTTPOptions">&#xa;    HTTP/1.1 301 Moved Permanently&#xa;    Location: https://vaultwarden.app.hensoldt.net/&#xa;    Content-Length: 98&#xa;    Content-Type: text/html&#xa;    &lt;head&gt;&lt;title&gt;Object moved permanently&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Object Moved Permanently&lt;/h1&gt;&lt;/body&gt;</elem>
+</script><script id="http-title" output=" The URL you requested has been blocked "><elem key="title"> The URL you requested has been blocked </elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="https" tunnel="ssl" method="table" conf="3"/><script id="ssl-cert" output="Subject: commonName=vaultwarden.app.hensoldt.net&#xa;Subject Alternative Name: DNS:vaultwarden.app.hensoldt.net&#xa;Issuer: commonName=YR1/organizationName=Let&apos;s Encrypt/countryName=US&#xa;Public Key type: rsa&#xa;Public Key bits: 4096&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-12-04T12:12:00&#xa;Not valid after:  2027-03-04T12:11:59&#xa;MD5:     a069 ca34 8bf3 8109 8b26 8aff 6f34 f938&#xa;SHA-1:   3c9d 6c4e 9540 8046 e017 3039 a2f5 be61 3477 a53a&#xa;SHA-256: afaf 254b cb88 81b4 44fe 63c4 cac4 2773 a865 a6bb cce8 e0dc daef f525 687f 6c47"><table key="subject">
+<elem key="commonName">vaultwarden.app.hensoldt.net</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">YR1</elem>
+<elem key="countryName">US</elem>
+<elem key="organizationName">Let&apos;s Encrypt</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">4096</elem>
+<elem key="modulus">C0349111C183265651C23E9E5C2BF1339DE5306503F4ACF8CEDC2634210E7887820F53C6F5D6846A4E72BCE3186F91E12C872109B5B70F489F6F039157D2DD06AF07C319AF5DD75836137E43CF9D4BBFBF2EC99917DA5FE807E1E40238BD7D4FF96CC17D71BB43E0CFA21FCBB9680CD3B3F9638C3710626F6D2663DAF11385E7371FFD7C350CA1EF4BBB01DB87904713451CED0C7BB56F7D12A1D7B42E586CDA8D997A8EC896D05BC713914F23F682D81020DF8E59AB09140190390C4096F16BF9638708C87A550E4AD15C99409AAE7552BFE75A591CFD6E673A3D07AC46D5FDFB4F048952C6CB77720775021035FD65FAFD7C6F39600853170AD35C29605184DE7B28F87A7326EF1021C8D4F80FF8F4D97508738B08F0BF076B8E9CA60179E1898C9115D021FCD8EDA0EB849EE1ED18878687156DE457DA49799BC19886A51A459203251B7A37ABE32C54CBAF88C7B7EF4BA90420FAB084AA832C9F3B48A842C3249BFAFAF06818A7E286C2435FEC6FE9703E9C36C24379D5C4F5DB05BE200F75AF76CBC2D3D8B8DC43299EC7CD979DB7D22F517E4FF05275CF80B77C2224C6DFC030CF412387D671FB4A720B28A332D50D9D7F9A8169B9063C619F01497279302B83039382BC415A71F3DEB80B4AA2BA5DB0C4112286F18767D42A078D4BE1425046EB630DB2C1A0215AE171B104C5513E87B095F77DE4653A0577DFE9D3E9</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Key Usage</elem>
+<elem key="value">Digital Signature, Key Encipherment</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Extended Key Usage</elem>
+<elem key="value">TLS Web Server Authentication</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:FALSE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">53:80:AD:A5:2B:EB:22:60:90:64:D0:BA:6A:7D:16:8B:2A:DB:16:B6</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">1F:2F:35:BE:46:14:82:CD:40:B1:AE:79:2C:55:78:FA:F7:D4:68:FB</elem>
+</table>
+<table>
+<elem key="name">Authority Information Access</elem>
+<elem key="value">CA Issuers - URI:http://yr1.i.lencr.org/</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">DNS:vaultwarden.app.hensoldt.net</elem>
+</table>
+<table>
+<elem key="name">X509v3 Certificate Policies</elem>
+<elem key="value">Policy: 2.23.140.1.2.1</elem>
+</table>
+<table>
+<elem key="name">X509v3 CRL Distribution Points</elem>
+<elem key="value">Full Name:&#xa;  URI:http://yr1.c.lencr.org/89.crl&#xa;</elem>
+</table>
+<table>
+<elem key="name">CT Precertificate SCTs</elem>
+<elem key="value">Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:&#xa;                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8&#xa;    Timestamp : Dec  4 13:10:31.648 2026 GMT&#xa;    Extensions: 00:00:05:00:61:A4:25:C6&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:20:7C:66:6A:36:95:6A:5A:8E:E2:6D:45:65:&#xa;                81:C6:E3:A0:7B:44:77:85:F3:95:CA:56:F5:99:CC:60:&#xa;                31:D7:F8:BA:02:21:00:83:46:F1:50:3D:E4:4F:B4:66:&#xa;                AC:31:46:4B:67:BB:5C:EF:F0:14:A9:43:3B:32:CB:BB:&#xa;                70:C1:61:AA:6C:65:B4&#xa;Signed Certificate Timestamp:&#xa;    Version   : v1 (0x0)&#xa;    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:&#xa;                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F&#xa;    Timestamp : Dec  4 13:10:32.824 2026 GMT&#xa;    Extensions: none&#xa;    Signature : ecdsa-with-SHA256&#xa;                30:45:02:20:47:E7:84:24:07:C9:D1:9E:4F:CE:E2:79:&#xa;                D7:B3:D7:20:5C:37:AB:BF:06:77:54:6B:50:DB:90:F7:&#xa;                BD:5A:66:21:02:21:00:97:0E:3A:85:66:5C:7B:F5:7E:&#xa;                27:D1:E2:26:CD:D7:3E:22:86:52:6C:63:85:93:D6:35:&#xa;                9F:3E:D0:37:29:96:C4</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-12-04T12:12:00</elem>
+<elem key="notAfter">2027-03-04T12:11:59</elem>
+</table>
+<elem key="md5">a069ca348bf381098b268aff6f34f938</elem>
+<elem key="sha1">3c9d6c4e95408046e0173039a2f5be613477a53a</elem>
+<elem key="sha256">afaf254bcb8881b444fe63c4cac42773a865a6bbcce8e0dcdaeff525687f6c47</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIGEjCCBPqgAwIBAgISBjrAPITTsPNTbzAMc4mkKGXYMA0GCSqGSIb3DQEBCwUA&#xa;MDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQD&#xa;EwNZUjEwHhcNMjYxMjA0MTIxMjAwWhcNMjcwMzA0MTIxMTU5WjAnMSUwIwYDVQQD&#xa;Exx2YXVsdHdhcmRlbi5hcHAuaGVuc29sZHQubmV0MIICIjANBgkqhkiG9w0BAQEF&#xa;AAOCAg8AMIICCgKCAgEAwDSREcGDJlZRwj6eXCvxM53lMGUD9Kz4ztwmNCEOeIeC&#xa;D1PG9daEak5yvOMYb5HhLIchCbW3D0ifbwORV9LdBq8HwxmvXddYNhN+Q8+dS7+/&#xa;LsmZF9pf6Afh5AI4vX1P+WzBfXG7Q+DPoh/LuWgM07P5Y4w3EGJvbSZj2vEThec3&#xa;H/18NQyh70u7AduHkEcTRRztDHu1b30Sode0Llhs2o2Zeo7IltBbxxORTyP2gtgQ&#xa;IN+OWasJFAGQOQxAlvFr+WOHCMh6VQ5K0VyZQJqudVK/51pZHP1uZzo9B6xG1f37&#xa;TwSJUsbLd3IHdQIQNf1l+v18bzlgCFMXCtNcKWBRhN57KPh6cybvECHI1PgP+PTZ&#xa;dQhziwjwvwdrjpymAXnhiYyRFdAh/NjtoOuEnuHtGIeGhxVt5FfaSXmbwZiGpRpF&#xa;kgMlG3o3q+MsVMuviMe370upBCD6sISqgyyfO0ioQsMkm/r68GgYp+KGwkNf7G/p&#xa;cD6cNsJDedXE9dsFviAPda92y8LT2LjcQymex82XnbfSL1F+T/BSdc+At3wiJMbf&#xa;wDDPQSOH1nH7SnILKKMy1Q2df5qBabkGPGGfAUlyeTArgwOTgrxBWnHz3rgLSqK6&#xa;XbDEESKG8Ydn1CoHjUvhQlBG62MNssGgIVrhcbEExVE+h7CV933kZToFd9/p0+kC&#xa;AwEAAaOCAiowggImMA4GA1UdDwEB/wQEAwIFoDATBgNVHSUEDDAKBggrBgEFBQcD&#xa;ATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBRTgK2lK+siYJBk0LpqfRaLKtsWtjAf&#xa;BgNVHSMEGDAWgBQfLzW+RhSCzUCxrnksVXj699Ro+zAzBggrBgEFBQcBAQQnMCUw&#xa;IwYIKwYBBQUHMAKGF2h0dHA6Ly95cjEuaS5sZW5jci5vcmcvMCcGA1UdEQQgMB6C&#xa;HHZhdWx0d2FyZGVuLmFwcC5oZW5zb2xkdC5uZXQwEwYDVR0gBAwwCjAIBgZngQwB&#xa;AgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3lyMS5jLmxlbmNyLm9yZy84OS5j&#xa;cmwwggEMBgorBgEEAdZ5AgQCBIH9BIH6APgAfgCOykcLrN5q86IGsKR6hLdG/h/G&#xa;v5U+JeabTuQCSPPG6AAAAaJBLYPgAAgAAAUAYaQlxgQDAEcwRQIgfGZqNpVqWo7i&#xa;bUVlgcbjoHtEd4XzlcpW9ZnMYDHX+LoCIQCDRvFQPeRPtGasMUZLZ7tc7/AUqUM7&#xa;Msu7cMFhqmxltAB2AByfaCzp+vBFaVD4G5aKh93bMhDYTObIsuOCUkrEz1mfAAAB&#xa;okEtiHgAAAQDAEcwRQIgR+eEJAfJ0Z5PzuJ517PXIFw3q78Gd1RrUNuQ971aZiEC&#xa;IQCXDjqFZlx79X4n0eImzdc+IoZSbGOFk9Y1nz7QNymWxDANBgkqhkiG9w0BAQsF&#xa;AAOCAQEAmao9tygsNovGNQbtfSDcaYAarCJhrEIXOyIvvZVERjyFBNsCtGXoniBF&#xa;8FvQQoV+Nvi2umsAOIk/ar7iQgb2NpFCMK9fftus6JdA5m7EnuBpEXEbQdoHQnj1&#xa;C3MubCutrccOJvO2SUZPV1eaXsl9kFU5WYGYCMalRn2cD4elK5hoBlRHbtcDRnxk&#xa;qsAUYymKsyywTVp1r89FaR2GVeVc5+VdpM9kBUHvN5tjzZM+aCqwlEvUDC74TXEJ&#xa;257Juy3M/iUy4kBqb6q+yZaKIkQsZuNyBh0a7EJ7W0ld8R9E1OqlyqpARDiLY3Z9&#xa;luuXZ0rkcxK+y3lfv9GtyLczV6tW1Q==&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script></port>
+</ports>
+<times srtt="294429" rttvar="221020" to="1178509"/>
+</host>
+<runstats><finished time="1796798761" timestr="Wed Dec  9 08:46:01 2026" summary="Nmap done at Wed Dec  9 08:46:01 2026; 1 IP address (1 host up) scanned in 96.63 seconds" elapsed="96.63" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

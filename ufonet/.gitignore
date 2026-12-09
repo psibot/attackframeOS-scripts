@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+test/results/
+core/json/
+core/txt/shipname.txt
+maps/*.mmdb
+maps/*.dat
+release/
+venv/
+.venv/

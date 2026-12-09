@@ -1,0 +1,621 @@
+{
+ "185.29.29.85": {
+  "ip": "185.29.29.85",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "164.30.19.153": {
+  "ip": "164.30.19.153",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "22/tcp": {
+    "port": 22,
+    "proto": "tcp",
+    "service": "ssh",
+    "product": "OpenSSH",
+    "version": "9.6p1 Ubuntu 3ubuntu13.20",
+    "extrainfo": "Ubuntu Linux; protocol 2.0",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:openbsd:openssh:9.6p1",
+     "cpe:/o:linux:linux_kernel"
+    ],
+    "scripts": {
+     "vulners": "cpe:/a:openbsd:openssh:9.6p1  175 findings, 139 exploitable\n  SEVERITY  CVSS    AI  FLAGS    LINK\n  ========  ====  ====  =======  ======================================================================\n  CRITICAL  10.0   7.5  EXP      https://vulners.com/githubexploit/09B905C6-CD97-54E6-AD97-B0DD1AC4771B\n  CRITICAL  10.0   7.3  EXP      https://vulners.com/githubexploit/1EEC8894-D2F7-547C-827C-915BE866875C\n  CRITICAL  10.0   7.2  EXP      https://vulners.com/packetstorm/PACKETSTORM:179290\n  CRITICAL   9.8   7.4  EXP      https://vulners.com/githubexploit/33D623F7-98E0-5F75-80FA-81AA666D1340\n  CRITICAL   9.8   6.9  EXP      https://vulners.com/githubexploit/9D6C1179-343F-5F43-9E3E-825A965D4E41\n  CRITICAL   9.4   8.3  EXP      https://vulners.com/githubexploit/9B79FBA3-FD5F-511A-A259-4168263DF661\n  CRITICAL   9.4   7.7           https://vulners.com/cve/CVE-2026-60002\n  CRITICAL   9.2   7.0           https://vulners.com/snyk/SNYK:CONAN-OPENSSH-10078687\n  HIGH       8.1   7.7           https://vulners.com/cve/CVE-2026-123158\n  HIGH       8.1   7.3           https://vulners.com/cve/CVE-2026-35385\n  165 more not shown; -v shows all, -vv adds where each was found"
+    }
+   }
+  },
+  "web": []
+ },
+ "164.30.24.235": {
+  "ip": "164.30.24.235",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": "2.4.52",
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server:2.4.52"
+    ],
+    "scripts": {
+     "http-server-header": "Apache/2.4.52 (Ubuntu)",
+     "http-title": "503 Service Unavailable",
+     "vulners": "cpe:/a:apache:http_server:2.4.52  227 findings, 45 exploitable\n  SEVERITY  CVSS    AI  FLAGS    LINK\n  ========  ====  ====  =======  ======================================================================\n  CRITICAL   9.8   8.6  EXP      https://vulners.com/githubexploit/8E87BD16-50BA-5CA2-9911-D892DAC57FF1\n  CRITICAL   9.8   8.5  EXP      https://vulners.com/githubexploit/D5084D51-C8DF-5CBA-BC26-ACF2E33F8E52\n  CRITICAL   9.8   8.0  EXP      https://vulners.com/githubexploit/3F17CA20-788F-5C45-88B3-E12DB2979B7B\n  CRITICAL   9.8   8.0  EXP      https://vulners.com/githubexploit/EAA88933-B773-535C-8E65-20383D59A2FE\n  CRITICAL   9.8   7.7  EXP      https://vulners.com/githubexploit/5C1BB960-90C1-5EBF-9BEF-F58BFFDFEED9\n  CRITICAL   9.8   7.7  EXP      https://vulners.com/packetstorm/PACKETSTORM:176334\n  CRITICAL   9.8   8.8           https://vulners.com/cnvd/CNVD-2024-36388\n  CRITICAL   9.8   8.7           https://vulners.com/cnvd/CNVD-2022-41640\n  CRITICAL   9.8   8.5           https://vulners.com/cve/CVE-2024-38474\n  CRITICAL   9.8   8.4           https://vulners.com/cve/CVE-2022-23943\n  217 more not shown; -v shows all, -vv adds where each was found"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://164.30.24.235:80",
+    "status": 503,
+    "title": "503 Service Unavailable",
+    "server": "Apache/2.4.52 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.52",
+     "Ubuntu"
+    ],
+    "content_length": 378,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.18": {
+  "ip": "212.237.172.18",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "fingerprint-strings": "\n  FourOhFourRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:40:19 2026 GMT\n    Content-Length: 57502\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1\n  GetRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:40:07 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1",
+     "ssl-cert": "Subject: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA\nIssuer: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA\nPublic Key type: rsa\nPublic Key bits: 2048\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2023-01-30T06:51:00\nNot valid after:  2056-12-31T06:51:00\nMD5:   2812ad67d415e1f604ef95049811c5ac\nSHA-1: cd39a591d853b1d30d14b97e73f0a6c7bb009849",
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A\n      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A\n      TLS_AKE_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A\n    cipher preference: server\n  least strength: A"
+    }
+   },
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:39:58 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1\n  HTTPOptions: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:39:59 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.18:80",
+    "status": 503,
+    "title": "Server Unavailable",
+    "server": null,
+    "tech": [],
+    "content_length": 57489,
+    "tls": null
+   },
+   {
+    "url": "https://212.237.172.18:443",
+    "status": 503,
+    "title": "Server Unavailable",
+    "server": null,
+    "tech": [],
+    "content_length": 57489,
+    "tls": "FortiWEB"
+   }
+  ]
+ },
+ "164.30.7.82": {
+  "ip": "164.30.7.82",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [
+   "ecs-164-30-7-82.reverse.open-telekom-cloud.com"
+  ],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {},
+  "web": []
+ },
+ "62.159.42.138": {
+  "ip": "62.159.42.138",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "http-server-header": "Apache",
+     "http-title": "Did not follow redirect to https://62.159.42.138/"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://62.159.42.138:80",
+    "status": 302,
+    "title": "302 Found",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 206,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.19": {
+  "ip": "212.237.172.19",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:40:16 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1\n  HTTPOptions: \n    HTTP/1.1 503 Service Unavailable\n    Date: Wed Dec 9 08:40:17 2026 GMT\n    Content-Length: 57475\n    Connection: close\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1",
+     "http-title": " Server Unavailable "
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.19:80",
+    "status": 503,
+    "title": "Server Unavailable",
+    "server": null,
+    "tech": [],
+    "content_length": 57489,
+    "tls": null
+   }
+  ]
+ },
+ "80.158.110.43": {
+  "ip": "80.158.110.43",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {
+   "5432/tcp": {
+    "port": 5432,
+    "proto": "tcp",
+    "service": null,
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {}
+   }
+  },
+  "web": []
+ },
+ "212.237.172.17": {
+  "ip": "212.237.172.17",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "tcpwrapped",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {}
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.17:80",
+    "status": 503,
+    "title": "Server Unavailable",
+    "server": null,
+    "tech": [],
+    "content_length": 57489,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.8": {
+  "ip": "212.237.172.8",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "http-title": " The URL you requested has been blocked ",
+     "fingerprint-strings": "\n  HTTPOptions, RTSPRequest: \n    HTTP/1.1 500 Internal Server Error\n    Content-Length: 39096\n    Content-Type: text/html\n    <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd\"><html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=0\"><style type=\"text/css\"> html, body { margin: 0; padding: 0; font-family: Verdana, Arial, sans-serif; font-size: 10pt; background-color: #ffffff;} h1, h2 { height: 82px; text-indent: -999em; margin: 0; padding: 0; margin: 0; } div { margin: 0; padding: 0; } div.header { background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAAFnCAMAAABEqI/sAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6"
+    }
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A\n    cipher preference: indeterminate\n    cipher preference error: Too few ciphers supported\n  least strength: A",
+     "ssl-cert": "Subject: commonName=mail-vpn.hensoldt.net\nSubject Alternative Name: DNS:mail-vpn.hensoldt.net\nIssuer: commonName=YR2/organizationName=Let's Encrypt/countryName=US\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-11-05T20:07:20\nNot valid after:  2027-02-03T20:07:19\nMD5:   f307e13b05f4a636af47d6d47ee99167\nSHA-1: 4caab3392e62a46ddf2ebc4454cbace9769b0d1d"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.8:80",
+    "status": 500,
+    "title": "The URL you requested has been blocked",
+    "server": null,
+    "tech": [],
+    "content_length": 39109,
+    "tls": null
+   },
+   {
+    "url": "http://212.237.172.8:80",
+    "status": 500,
+    "title": "The URL you requested has been blocked",
+    "server": null,
+    "tech": [],
+    "content_length": 39109,
+    "tls": null
+   }
+  ]
+ },
+ "62.159.42.136": {
+  "ip": "62.159.42.136",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [
+   "mx.hensoldt.net"
+  ],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "164.30.2.206": {
+  "ip": "164.30.2.206",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "syn-ack",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "tcpwrapped",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {
+     "http-server-header": "Apache/2.4.58 (Ubuntu)",
+     "http-title": "Hensoldt PKI"
+    }
+   },
+   "22/tcp": {
+    "port": 22,
+    "proto": "tcp",
+    "service": "ssh",
+    "product": "OpenSSH",
+    "version": "9.6p1 Ubuntu 3ubuntu13.20",
+    "extrainfo": "Ubuntu Linux; protocol 2.0",
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:openbsd:openssh:9.6p1",
+     "cpe:/o:linux:linux_kernel"
+    ],
+    "scripts": {
+     "vulners": "cpe:/a:openbsd:openssh:9.6p1  175 findings, 139 exploitable\n  SEVERITY  CVSS    AI  FLAGS    LINK\n  ========  ====  ====  =======  ======================================================================\n  CRITICAL  10.0   7.5  EXP      https://vulners.com/githubexploit/09B905C6-CD97-54E6-AD97-B0DD1AC4771B\n  CRITICAL  10.0   7.3  EXP      https://vulners.com/githubexploit/1EEC8894-D2F7-547C-827C-915BE866875C\n  CRITICAL  10.0   7.2  EXP      https://vulners.com/packetstorm/PACKETSTORM:179290\n  CRITICAL   9.8   7.4  EXP      https://vulners.com/githubexploit/33D623F7-98E0-5F75-80FA-81AA666D1340\n  CRITICAL   9.8   6.9  EXP      https://vulners.com/githubexploit/9D6C1179-343F-5F43-9E3E-825A965D4E41\n  CRITICAL   9.4   8.3  EXP      https://vulners.com/githubexploit/9B79FBA3-FD5F-511A-A259-4168263DF661\n  CRITICAL   9.4   7.7           https://vulners.com/cve/CVE-2026-60002\n  CRITICAL   9.2   7.0           https://vulners.com/snyk/SNYK:CONAN-OPENSSH-10078687\n  HIGH       8.1   7.7           https://vulners.com/cve/CVE-2026-123158\n  HIGH       8.1   7.3           https://vulners.com/cve/CVE-2026-35385\n  165 more not shown; -v shows all, -vv adds where each was found"
+    }
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": "2.4.58",
+    "extrainfo": "(Ubuntu)",
+    "tunnel": "ssl",
+    "cpe": [
+     "cpe:/a:apache:http_server:2.4.58"
+    ],
+    "scripts": {
+     "vulners": "cpe:/a:apache:http_server:2.4.58  198 findings, 51 exploitable\n  SEVERITY  CVSS    AI  FLAGS    LINK\n  ========  ====  ====  =======  ======================================================================\n  CRITICAL   9.1   8.8  EXP      https://vulners.com/githubexploit/5418A85B-F4B7-5BBD-B106-0800AC961C7A\n  CRITICAL   9.1   8.8  EXP      https://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71\n  CRITICAL   9.1   8.8  EXP      https://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2024_38475_DETECT\n  CRITICAL   9.1   8.4  EXP      https://vulners.com/packetstorm/PACKETSTORM:213257\n  CRITICAL   9.1   7.5  EXP      https://vulners.com/githubexploit/FD2EE3A5-BAEA-5845-BA35-E6889992214F\n  CRITICAL   9.1   7.4  EXP      https://vulners.com/githubexploit/D8A19443-2A37-5592-8955-F614504AAF45\n  CRITICAL   9.8   8.8           https://vulners.com/cnvd/CNVD-2024-36388\n  CRITICAL   9.8   8.5           https://vulners.com/cve/CVE-2024-38474\n  CRITICAL   9.8   8.2           https://vulners.com/cve/CVE-2026-28780\n  CRITICAL   9.8   7.3           https://vulners.com/cve/CVE-2026-44631\n  188 more not shown; -v shows all, -vv adds where each was found",
+     "ssl-cert": "Subject: commonName=pki.hensoldt.net\nSubject Alternative Name: DNS:pki.hensoldt.net, DNS:crl.app.hensoldt.net, DNS:crl.hensoldt.net, DNS:pki.app.hensoldt.net, DNS:pki2.app.hensoldt.net, DNS:pki2.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-09-23T00:00:00\nNot valid after:  2027-04-09T23:59:59\nMD5:   a0f892227c9dc386eb722cae190b64d4\nSHA-1: 609c6d593045b7ee863a39fdff3ccb32b190a860",
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A\n      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A\n      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A\n    cipher preference: client\n  least strength: A",
+     "http-server-header": "Apache/2.4.58 (Ubuntu)"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://164.30.2.206:80",
+    "status": 200,
+    "title": "Hensoldt PKI",
+    "server": "Apache/2.4.58 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.58",
+     "Ubuntu"
+    ],
+    "content_length": 2620,
+    "tls": null
+   },
+   {
+    "url": "https://164.30.2.206:443",
+    "status": 200,
+    "title": "Hensoldt PKI",
+    "server": "Apache/2.4.58 (Ubuntu)",
+    "tech": [
+     "Apache HTTP Server:2.4.58",
+     "Ubuntu"
+    ],
+    "content_length": 2620,
+    "tls": "pki.hensoldt.net"
+   }
+  ]
+ },
+ "62.159.42.131": {
+  "ip": "62.159.42.131",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "80/tcp": {
+    "port": 80,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "http-title": "Did not follow redirect to https://62.159.42.131/",
+     "http-server-header": "Apache"
+    }
+   },
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "http",
+    "product": "Apache httpd",
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [
+     "cpe:/a:apache:http_server"
+    ],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=fileexchange.app.hensoldt.net\nSubject Alternative Name: DNS:fileexchange.app.hensoldt.net, DNS:www.fileexchange.app.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-07-15T00:00:00\nNot valid after:  2027-01-29T23:59:59\nMD5:   201c22582a9ad87fb7148e84338468a9\nSHA-1: 84469ae34f30f95f760ce63ba6388166295bb124",
+     "http-title": "400 Bad Request",
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A\n      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A\n    cipher preference: server\n  least strength: A",
+     "http-server-header": "Apache"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://62.159.42.131:80",
+    "status": 302,
+    "title": "302 Found",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 206,
+    "tls": null
+   },
+   {
+    "url": "https://62.159.42.131:443",
+    "status": 200,
+    "title": "QIATA SECURE WEB CLIENT - SECUDOS GMBH",
+    "server": "Apache",
+    "tech": [
+     "Apache HTTP Server",
+     "HSTS"
+    ],
+    "content_length": 36900,
+    "tls": "fileexchange.app.hensoldt.net"
+   }
+  ]
+ },
+ "20.82.64.120": {
+  "ip": "20.82.64.120",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "echo-reply",
+  "ports": {
+   "10124/tcp": {
+    "port": 10124,
+    "proto": "tcp",
+    "service": null,
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": null,
+    "cpe": [],
+    "scripts": {}
+   }
+  },
+  "web": [
+   {
+    "url": "https://20.82.64.120:10124",
+    "status": 500,
+    "title": null,
+    "server": "Microsoft-IIS/10.0",
+    "tech": [
+     "HSTS",
+     "IIS:10.0",
+     "Windows Server"
+    ],
+    "content_length": 0,
+    "tls": "hensoldtcmg01.hensoldt.net"
+   }
+  ]
+ },
+ "212.237.172.29": {
+  "ip": "212.237.172.29",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A\n      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A\n      TLS_AKE_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A\n    cipher preference: server\n  least strength: A",
+     "ssl-cert": "Subject: commonName=vaultwarden.app.hensoldt.net\nSubject Alternative Name: DNS:vaultwarden.app.hensoldt.net\nIssuer: commonName=YR1/organizationName=Let's Encrypt/countryName=US\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-12-04T12:12:00\nNot valid after:  2027-03-04T12:11:59\nMD5:   a069ca348bf381098b268aff6f34f938\nSHA-1: 3c9d6c4e95408046e0173039a2f5be613477a53a"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "http://212.237.172.29:80",
+    "status": 301,
+    "title": "Object moved permanently",
+    "server": null,
+    "tech": [],
+    "content_length": 98,
+    "tls": null
+   }
+  ]
+ },
+ "212.237.172.7": {
+  "ip": "212.237.172.7",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {},
+  "web": []
+ },
+ "62.157.162.211": {
+  "ip": "62.157.162.211",
+  "mac": null,
+  "vendor": null,
+  "hostnames": [],
+  "os": null,
+  "reason": "reset",
+  "ports": {
+   "443/tcp": {
+    "port": 443,
+    "proto": "tcp",
+    "service": "https",
+    "product": null,
+    "version": null,
+    "extrainfo": null,
+    "tunnel": "ssl",
+    "cpe": [],
+    "scripts": {
+     "ssl-cert": "Subject: commonName=workplace.app.hensoldt.net\nSubject Alternative Name: DNS:workplace.app.hensoldt.net, DNS:workplace-gov.app.hensoldt.net\nIssuer: commonName=Sectigo Public Server Authentication CA DV R36/organizationName=Sectigo Limited/countryName=GB\nPublic Key type: rsa\nPublic Key bits: 4096\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2026-02-05T00:00:00\nNot valid after:  2027-02-14T23:59:59\nMD5:   6d2278e842fcab70babbbf00d1f2bd3d\nSHA-1: 6a7c13a33e34442588c61c18770ad6a3a2b46162",
+     "ssl-enum-ciphers": "\n  TLSv1.3: \n    ciphers: \n      TLS_AKE_WITH_AES_256_GCM_SHA384 (secp256r1) - A\n      TLS_AKE_WITH_AES_128_GCM_SHA256 (secp256r1) - A\n      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A\n    cipher preference: server\n  least strength: A"
+    }
+   }
+  },
+  "web": [
+   {
+    "url": "https://62.157.162.211:443",
+    "status": 302,
+    "title": null,
+    "server": null,
+    "tech": [
+     "HSTS"
+    ],
+    "content_length": 413,
+    "tls": "workplace.app.hensoldt.net"
+   }
+  ]
+ }
+}

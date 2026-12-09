@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "warcarrier"
-version = "0.2.0"
+version = "0.3.0"
 description = "Live wardriving helm for attackframeOS, on top of Kismet and gpsd"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -19,6 +19,9 @@ warcarrier = "warcarrier.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+"warcarrier.assets" = ["*.js", "*.css"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

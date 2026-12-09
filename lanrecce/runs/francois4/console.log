@@ -1,0 +1,44 @@
+
+# 2026-12-09 09:09:36 lanrecce scan --resume /data/runs/francois4 --yes
+[*] resuming /data/runs/francois4
+
+[*] scope    185.29.29.85/32, 164.30.19.153/32, 164.30.24.235/32, 212.237.172.18/32, 164.30.7.82/32, 212.237.172.18/32, 62.159.42.138/32, 212.237.172.19/32, 80.158.110.43/32, 212.237.172.17/32, 212.237.172.8/32, 62.159.42.136/32, 62.159.42.138/32, 164.30.2.206/32, 164.30.24.235/32, 62.159.42.131/32, 20.82.64.120/32, 62.159.42.131/32, 212.237.172.29/32, 212.237.172.7/32, 212.237.172.7/32, 62.157.162.211/32
+[*] size     22 addresses   profile=full: All 65535 TCP ports, top UDP (root), nuclei incl. info, TLS cipher audit.
+[*] output   /data/runs/francois4
+[*] mode     privileged
+==> discovery
+[+] 22 live hosts
+==> ports
+[*] naabu SYN scan, ports=full, 17 hosts
+[+] 31 open TCP ports across 16 hosts
+==> services
+[*] nmap -sV + 27 NSE scripts on 16 hosts (6 in parallel)
+[*]   [1/16] 80.158.110.43  5432/http, 443/http
+[*]   [2/16] 164.30.2.206  22/ssh, 443/http, 80/http
+[*]   [3/16] 62.159.42.138  443/http, 80/http
+[*]   [4/16] 62.159.42.131  80/http, 443/http
+[*]   [5/16] 164.30.19.153  80/http, 5432/postgresql, 22/ssh, 443/http
+[*]   [6/16] 20.82.64.120  443/https, 10124/?
+[*]   [7/16] 164.30.7.82  443/http, 5432/http
+[*]   [8/16] 185.29.29.85  443/https
+[*]   [9/16] 62.157.162.211  443/https
+[*]   [10/16] 164.30.24.235  443/http, 80/http
+[*]   [11/16] 212.237.172.7  80/http, 443/http
+[*]   [12/16] 212.237.172.17  80/http
+[*]   [13/16] 212.237.172.8  80/http, 443/https
+[*]   [14/16] 212.237.172.19  80/http
+[*]   [15/16] 212.237.172.29  443/https, 80/http
+[*]   [16/16] 212.237.172.18  80/http, 443/https
+[*] nmap UDP top-25 (snmp, ipmi, nbns, ntp, mdns ...)
+==> web
+[*] httpx on 28 host:port candidates
+[+] 28 web services
+==> nuclei
+[*] nuclei web pass: 26 targets, types=http
+[*] nuclei network pass: 31 targets, types=tcp,javascript,ssl
+[+] nuclei: 295 results
+==> checks
+==> intel
+
+[+] 17 hosts, 31 open ports, findings: critical=0, high=0, medium=0, low=10, info=122
+[+] report   /data/runs/francois4/report.html

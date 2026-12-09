@@ -1,0 +1,22 @@
+
+# 2026-12-09 07:07:27 lanrecce scan --resume /data/runs/francois1 --yes
+[*] resuming /data/runs/francois1
+
+[*] scope    185.29.29.85/32, 164.30.19.153/32, 164.30.24.235/32, 212.237.172.18/32, 164.30.7.82/32, 212.237.172.18/32, 62.159.42.138/32, 212.237.172.19/32, 80.158.110.43/32, 212.237.172.17/32, 212.237.172.8/32, 62.159.42.136/32, 62.159.42.138/32, 164.30.2.206/32, 164.30.24.235/32, 62.159.42.131/32, 20.82.64.120/32, 62.159.42.131/32, 212.237.172.29/32, 212.237.172.7/32, 212.237.172.7/32, 62.157.162.211/32
+[*] size     22 addresses   profile=quick: Top 100 TCP ports, nuclei medium+. A few minutes for a /24.
+[*] output   /data/runs/francois1
+[*] mode     privileged
+[*] discovery: already done, skipping
+[*] ports: already done, skipping
+[*] services: already done, skipping
+[*] web: already done, skipping
+==> nuclei
+[*] nuclei web pass: 9 targets, types=http
+[*] nuclei network pass: 20 targets, types=tcp,javascript,ssl
+[+] nuclei: 0 results
+==> checks
+==> intel
+[+] CVE intel: 156 CVE findings, 2 on CISA KEV, 5 fire-tier
+
+[+] 17 hosts, 20 open ports, findings: critical=33, high=123, medium=0, low=5, info=3
+[+] report   /data/runs/francois1/report.html

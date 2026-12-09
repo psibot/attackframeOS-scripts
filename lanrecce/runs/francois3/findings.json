@@ -1,0 +1,27 @@
+[
+ {
+  "title": "Self-signed TLS certificate",
+  "severity": "info",
+  "host": "212.237.172.18",
+  "port": 443,
+  "proto": "tcp",
+  "source": "check",
+  "rule": "tls-selfsigned",
+  "description": "Clients can't distinguish this certificate from an attacker's.",
+  "remediation": "Issue from an internal CA.",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe": null,
+  "cve_id": null,
+  "references": [],
+  "evidence": "Subject: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA\nIssuer: commonName=FortiWEB/organizationName=Fortinet Inc./stateOrProvinceName=BC/countryName=CA\nPublic Key type: rsa\nPublic Key bits: 2048\nSignature Algorithm: sha256WithRSAEncryption\nNot valid before: 2023-01-30T06:51:00\nNot valid after:  2056-12-31T06:51:00\nMD5:   2812ad67d415e1f604ef95049811c5ac\nSHA-1: cd39a591d853b1d30d14b97e73f0a6c7bb009849",
+  "matched_at": null,
+  "tags": [],
+  "exploit": false,
+  "kev": null,
+  "epss": null,
+  "priority": null,
+  "status": "open",
+  "dedup_key": "check:tls-selfsigned:212.237.172.18:443"
+ }
+]

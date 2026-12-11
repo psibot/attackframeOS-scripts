@@ -6,6 +6,12 @@ front-end that both write to the same report (and to a saved file).
 Starts with the cards characterised in this project; add more in
 [`sdrcal/devices.py`](adding-a-card.md) as you go.
 
+![sdrcal GUI](sdrcal-gui.png){ loading=lazy }
+
+*The GUI: device and settings on the left, the live spectrum plot top-right, and
+a shared log that also prints to the terminal. Run a single card, check them
+all, or sweep the whole fleet's health.*
+
 ## Supported cards
 
 | Card | Soapy driver | Range | RX | Notes |

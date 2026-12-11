@@ -9,6 +9,12 @@ Built the same way as the sibling **SDR calibration** tool: a shared backend
 with CLI and GUI front-ends that drive the *same* code and write to the *same*
 reporter.
 
+![afwifi GUI](afwifi-gui.png){ loading=lazy }
+
+*The GUI: adapters and monitor mode on the left, the tool registry (install /
+launch, colour-coded by status) in the centre, and a shared log that also prints
+to the terminal.*
+
 !!! warning "Authorised use only"
     Only use these tools against networks and devices you are authorised to
     test. Deauth / jam traffic in particular is disruptive and illegal to run

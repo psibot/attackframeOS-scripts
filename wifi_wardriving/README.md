@@ -9,6 +9,8 @@ Built the same way as the sibling [`attackframe-sdr-testing`](../attackframe-sdr
 calibration tool: a shared backend with CLI and GUI front-ends that drive the
 *same* code and write to the *same* reporter.
 
+![afwifi GUI](afwifi-gui.png)
+
 > **Only use these tools against networks and devices you are authorised to
 > test.** Deauth / jam traffic in particular is disruptive and illegal to run
 > against networks you don't own or have written permission to assess.

@@ -1,0 +1,59 @@
+name: Deploy SDR docs
+
+# Builds attackframe-sdr-testing/docs (MkDocs Material) and publishes it to
+# GitHub Pages. The first run auto-enables Pages (build type: GitHub Actions)
+# if the org/repo permits it; otherwise set Settings -> Pages -> Source to
+# "GitHub Actions" once, by hand.
+
+on:
+  push:
+    branches:
+      - sdr-docs-mkdocs
+      - add-tools-and-warcarrier
+      - main
+      - master
+    paths:
+      - attackframe-sdr-testing/docs/**
+      - attackframe-sdr-testing/mkdocs.yml
+      - .github/workflows/sdr-docs.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; let a newer run supersede an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install MkDocs Material
+        run: pip install -r attackframe-sdr-testing/requirements-docs.txt
+      - name: Build (strict)
+        working-directory: attackframe-sdr-testing
+        run: mkdocs build --strict
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: attackframe-sdr-testing/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

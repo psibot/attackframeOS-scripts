@@ -1,0 +1,4 @@
+# Documentation build dependencies (CI / GitHub Pages).
+# On the dev box these are already installed system-wide; this file is for the
+# clean GitHub Actions runner. Pin as needed for reproducible builds.
+mkdocs-material

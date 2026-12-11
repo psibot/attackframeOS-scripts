@@ -1,6 +1,6 @@
 site_name: AttackFrame Wi-Fi Toolkit
 site_description: Adapter management and a curated registry of current Wi-Fi audit tools, with a terminal and GUI front-end.
-site_url: https://psibot.github.io/attackframeOS-scripts/
+site_url: https://psibot.github.io/attackframeOS-scripts/afwifi/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts

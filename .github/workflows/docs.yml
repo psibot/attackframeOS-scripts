@@ -1,9 +1,10 @@
-name: Deploy Wi-Fi toolkit docs
+name: Deploy docs portal
 
-# Builds wifi_wardriving/docs (MkDocs Material) and publishes it to GitHub
-# Pages. The first run auto-enables Pages (build type: GitHub Actions) if the
-# org/repo permits it; otherwise set Settings -> Pages -> Source to
-# "GitHub Actions" once, by hand.
+# Builds the combined AttackFrame docs site (docs-portal/build.sh) — a landing
+# page plus each tool's MkDocs Material site at its own subpath — and publishes
+# it to GitHub Pages. The first run auto-enables Pages (build type: GitHub
+# Actions) if the org/repo permits it; otherwise set Settings -> Pages -> Source
+# to "GitHub Actions" once, by hand.
 
 on:
   push:
@@ -12,9 +13,12 @@ on:
       - main
       - master
     paths:
+      - warcarrier/docs/**
+      - warcarrier/mkdocs.yml
       - wifi_wardriving/docs/**
       - wifi_wardriving/mkdocs.yml
-      - .github/workflows/wifi-docs.yml
+      - docs-portal/**
+      - .github/workflows/docs.yml
   workflow_dispatch:
 
 permissions:
@@ -36,16 +40,15 @@ jobs:
         with:
           python-version: "3.x"
       - name: Install MkDocs Material
-        run: pip install -r wifi_wardriving/requirements-docs.txt
-      - name: Build (strict)
-        working-directory: wifi_wardriving
-        run: mkdocs build --strict
+        run: pip install mkdocs-material
+      - name: Build the combined site (strict)
+        run: ./docs-portal/build.sh
       - uses: actions/configure-pages@v5
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: wifi_wardriving/site
+          path: docs-portal/site
 
   deploy:
     needs: build

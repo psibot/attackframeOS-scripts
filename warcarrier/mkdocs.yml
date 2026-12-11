@@ -1,6 +1,6 @@
 site_name: WarCarrier
 site_description: A live wardriving helm for attackframeOS — GPS, access points, security and channel use on one terminal screen, on Kismet and gpsd.
-site_url: https://psibot.github.io/attackframeOS-scripts/
+site_url: https://psibot.github.io/attackframeOS-scripts/warcarrier/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts

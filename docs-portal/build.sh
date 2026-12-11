@@ -17,6 +17,7 @@ OUT="$ROOT/docs-portal/site"
 SITES=(
   "warcarrier|warcarrier"
   "afwifi|wifi_wardriving"
+  "sdr|attackframe-sdr-testing"
 )
 
 rm -rf "$OUT"

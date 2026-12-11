@@ -4,7 +4,7 @@ site_url: https://psibot.github.io/attackframeOS-scripts/afwifi/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts
-edit_uri: edit/sdr-docs-mkdocs/wifi_wardriving/docs/
+edit_uri: edit/main/wifi_wardriving/docs/
 docs_dir: docs
 site_dir: site
 

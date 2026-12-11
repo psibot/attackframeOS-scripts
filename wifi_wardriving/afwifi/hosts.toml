@@ -1,0 +1,18 @@
+# afwifi remote endpoints (SSH). Use key-based auth (ssh-copy-id) so runs
+# don't prompt for a password. The pure-python afwifi package is rsynced over
+# on demand (into ~/.cache/afwifi); the endpoint only needs a python3 and the
+# system Wi-Fi tools (iw, aircrack-ng, ...).
+#
+# Short form:  name = "user@host[:port]"
+# Table form:  [hosts.name] with host/user/port/python keys (python overrides
+#              the remote interpreter, default "python3").
+
+[hosts]
+attackframe = "deamon@10.56.2.36"
+
+# Example of the table form with a non-default interpreter / port:
+# [hosts.lab2]
+# host = "10.56.2.40"
+# user = "deamon"
+# port = 22
+# python = "/usr/bin/python3"

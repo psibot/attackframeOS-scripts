@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AttackFrame docs</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>📡</text></svg>">
+<style>
+  :root {
+    --bg: #fff; --fg: #1c1c22; --muted: #5a5a66; --card: #f6f7f8;
+    --border: #e3e5e8; --accent: #008577; --accent-fg: #fff; --shadow: rgba(0,0,0,.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11141a; --fg: #e6e8ec; --muted: #9aa0ab; --card: #1a1e26;
+      --border: #272c36; --accent: #26c2ad; --accent-fg: #06110f; --shadow: rgba(0,0,0,.4);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 72px 24px 96px; }
+  header { margin-bottom: 48px; }
+  .eyebrow {
+    display: inline-block; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin-bottom: 10px;
+  }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.1; margin: 0 0 14px; }
+  .lede { font-size: 18px; color: var(--muted); margin: 0; max-width: 60ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  a.card {
+    display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 22px 22px 24px; transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px var(--shadow); border-color: var(--accent); }
+  .card .icon { font-size: 26px; }
+  .card h2 { margin: 2px 0 0; font-size: 20px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .card .go { margin-top: auto; padding-top: 10px; color: var(--accent); font-weight: 600; font-size: 14px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">AttackFrame OS</span>
+      <h1>Wardriving &amp; RF tooling docs</h1>
+      <p class="lede">Documentation for the AttackFrame wardriving stack — the live
+      helm, the audit toolkit and the SDR bench — each a terminal + GUI tool that
+      shares the same shape.</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="warcarrier/">
+        <div class="icon">📡</div>
+        <h2>WarCarrier</h2>
+        <p>The live wardriving helm: GPS, access points, security mix, channel use,
+        waypoints, Catchme and reports, on Kismet + gpsd.</p>
+        <span class="go">Open docs →</span>
+      </a>
+
+      <a class="card" href="afwifi/">
+        <div class="icon">🛠️</div>
+        <h2>afwifi</h2>
+        <p>The Wi-Fi audit toolkit manager: detect adapters, flip monitor mode,
+        and install or launch the current upstream of each tool.</p>
+        <span class="go">Open docs →</span>
+      </a>
+    </div>
+
+    <footer>
+      Source: <a href="https://github.com/psibot/attackframeOS-scripts">psibot/attackframeOS-scripts</a>.
+      Only use these tools against networks and devices you are authorised to test.
+    </footer>
+  </div>
+</body>
+</html>

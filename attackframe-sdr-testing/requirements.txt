@@ -1,0 +1,10 @@
+# Use the system Python: /usr/bin/python3  (NOT /usr/local/bin/python3)
+# These come from DragonOS/Debian packages, not pip:
+#   sudo apt install python3-numpy python3-matplotlib python3-tk \
+#        soapysdr-tools soapysdr0.8-module-plutosdr \
+#        soapysdr0.8-module-bladerf soapysdr0.8-module-uhd
+#
+# SoapySDR itself is a system module (import SoapySDR) and is not on PyPI
+# in a form that matches the system radios, so pip install is not advised here.
+numpy>=1.24
+matplotlib>=3.6

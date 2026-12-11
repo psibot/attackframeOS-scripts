@@ -6,6 +6,8 @@ front-end that both write to the same report (and to a saved file).
 Starts with the three cards characterised in this project; add more in
 `sdrcal/devices.py` as you go.
 
+![sdrcal GUI](sdrcal-gui.png)
+
 | Card | Soapy driver | Range | RX | Notes |
 |------|--------------|-------|----|-------|
 | ADALM-Pluto+ | `plutosdr` | 70 MHz–6 GHz | 2 | string args; MTU 65536 |

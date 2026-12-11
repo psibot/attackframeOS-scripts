@@ -1,5 +1,6 @@
 site_name: AttackFrame SDR Testing & Calibration
 site_description: Receive-side calibration and fleet health for SDR cards.
+site_url: https://psibot.github.io/attackframeOS-scripts/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts

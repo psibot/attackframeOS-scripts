@@ -12,3 +12,4 @@ legacy/includes/html/top.html
 /lib/
 /lib64/
 /pyvenv.cfg
+site/

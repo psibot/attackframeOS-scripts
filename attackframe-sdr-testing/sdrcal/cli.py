@@ -30,6 +30,15 @@ def add_args(p: argparse.ArgumentParser):
                         "or an ad-hoc user@host[:port]")
     p.add_argument("--list-hosts", action="store_true",
                    help="list configured remote endpoints and exit")
+    p.add_argument("--fleet", action="store_true",
+                   help="health-sweep & calibrate every card on the local box AND "
+                        "every configured endpoint; writes a consolidated md + json")
+    p.add_argument("--health", action="store_true",
+                   help="health-sweep & calibrate every detected card (one machine)")
+    p.add_argument("--quick-health", action="store_true",
+                   help="with --fleet/--health: skip the gain sweep for a faster pass")
+    p.add_argument("--emit-json", action="store_true",
+                   help=argparse.SUPPRESS)   # used by remote orchestration
     p.add_argument("--report-dir", default="reports", help="where to save the report")
 
 
@@ -69,6 +78,29 @@ def run(args) -> int:
             rep.log("Configured endpoints:")
             for name, h in hosts.items():
                 rep.log("  %-14s %-22s python=%s" % (name, h.target, h.python))
+        return 0
+
+    if getattr(args, "fleet", False):
+        from . import health
+        return health.run_fleet(rep, args.report_dir, full=not args.quick_health)
+
+    if getattr(args, "health", False):
+        from . import health
+        full = not args.quick_health
+        if args.host:
+            from . import remote
+            doc = remote.run_remote_health(remote.resolve(args.host), rep, full)
+        else:
+            doc = health.run_local(rep, full)
+        if args.emit_json:
+            import json
+            rep.log(health.MARKER + json.dumps(doc, default=str))
+            return 0
+        fleet_doc = {"tool": "sdrcal", "report": "health",
+                     "generated": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
+                     "full_calibrate": full, "fleet": [doc]}
+        base = health.write_reports(args.report_dir, fleet_doc)
+        health.print_summary(rep, fleet_doc, base)
         return 0
 
     if getattr(args, "host", None):

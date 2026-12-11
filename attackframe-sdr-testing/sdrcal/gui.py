@@ -87,8 +87,11 @@ class CalGUI:
         self.run_btn.grid(row=9, column=0, columnspan=2, sticky="ew", pady=(8, 2))
         self.all_btn = ttk.Button(ctrl, text="Check all", command=self.on_run_all)
         self.all_btn.grid(row=9, column=2, sticky="ew", pady=(8, 2))
+        self.fleet_btn = ttk.Button(ctrl, text="Fleet health (local + all hosts → md/json)",
+                                    command=self.on_fleet)
+        self.fleet_btn.grid(row=10, column=0, columnspan=3, sticky="ew", pady=(0, 2))
         self.detected = ttk.Label(ctrl, text="", foreground="#2a6", wraplength=260)
-        self.detected.grid(row=10, column=0, columnspan=3, sticky="w")
+        self.detected.grid(row=11, column=0, columnspan=3, sticky="w")
 
         # right: plot + log
         right = ttk.Frame(top)
@@ -210,9 +213,7 @@ class CalGUI:
         )
 
     def _start_remote(self, host_spec: str, kw: dict):
-        self.log.delete("1.0", "end")
-        self.run_btn.config(state="disabled")
-        self.all_btn.config(state="disabled")
+        self._disable()
 
         def work():
             rep = Reporter(to_stdout=True)
@@ -227,10 +228,32 @@ class CalGUI:
         self.worker = threading.Thread(target=work, daemon=True)
         self.worker.start()
 
-    def _start_worker(self, cfgs):
+    def on_fleet(self):
+        if self.worker and self.worker.is_alive():
+            return
+        self._disable()
+        full = self.sweep_var.get()
+
+        def work():
+            from . import health
+            rep = Reporter(to_stdout=True)
+            rep.add_sink(lambda m: self.q.put(m + "\n"))
+            try:
+                health.run_fleet(rep, "reports", full=full)
+            except Exception as e:
+                self.q.put("Fleet health error: %s\n" % e)
+            self.q.put(_DONE)
+
+        self.worker = threading.Thread(target=work, daemon=True)
+        self.worker.start()
+
+    def _disable(self):
         self.log.delete("1.0", "end")
-        self.run_btn.config(state="disabled")
-        self.all_btn.config(state="disabled")
+        for b in (self.run_btn, self.all_btn, self.fleet_btn):
+            b.config(state="disabled")
+
+    def _start_worker(self, cfgs):
+        self._disable()
 
         def work():
             for cfg in cfgs:
@@ -255,8 +278,8 @@ class CalGUI:
                 if isinstance(item, tuple) and item[0] == _PLOT:
                     self._plot(item[1], item[2])
                 elif item == _DONE:
-                    self.run_btn.config(state="normal")
-                    self.all_btn.config(state="normal")
+                    for b in (self.run_btn, self.all_btn, self.fleet_btn):
+                        b.config(state="normal")
                 else:
                     self._append(item)
         except queue.Empty:

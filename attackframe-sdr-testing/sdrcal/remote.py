@@ -12,6 +12,7 @@ Endpoints come from hosts.toml next to this file, or an ad-hoc
 """
 from __future__ import annotations
 
+import json
 import os
 import shlex
 import subprocess
@@ -180,3 +181,50 @@ def run_remote(host: Host, reporter, report_dir: str = "reports", **kw) -> bool:
                      "%s/reports)" % (base, REMOTE_DIR))
     reporter.log("# Remote %s finished (exit %d)" % (host.name, proc.returncode))
     return proc.returncode == 0
+
+
+def run_remote_health(host: Host, reporter, full: bool = True) -> dict:
+    """Health-sweep an endpoint: sync, run `sdrcal --health --emit-json` there,
+    stream the human text back, and return the parsed host health dict."""
+    from .health import MARKER
+    reporter.log("")
+    reporter.log("#" * 60)
+    reporter.log("# Remote endpoint: %s  (%s)" % (host.name, host.target))
+    reporter.log("#" * 60)
+    reporter.log("Syncing sdrcal -> %s:%s/sdrcal ..." % (host.target, REMOTE_DIR))
+    if not rsync_package(host, reporter):
+        reporter.log("Package sync failed; skipping %s." % host.name)
+        return {"host": host.name, "target": host.target, "cards": [],
+                "error": "ssh/rsync to %s failed" % host.target}
+
+    argv = ["--cli", "--health", "--emit-json"] + ([] if full else ["--quick-health"])
+    inner = "cd %s && %s -u -m sdrcal %s" % (
+        REMOTE_DIR, host.python, " ".join(shlex.quote(x) for x in argv))
+    try:
+        proc = subprocess.Popen(host.ssh_base() + [inner],
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                text=True, bufsize=1)
+    except FileNotFoundError:
+        reporter.log("ssh client not found on this machine.")
+        return {"host": host.name, "target": host.target, "cards": [],
+                "error": "ssh client not found locally"}
+
+    doc = None
+    for line in proc.stdout:
+        line = line.rstrip("\n")
+        if line.startswith(MARKER):
+            try:
+                doc = json.loads(line[len(MARKER):])
+            except Exception as e:
+                reporter.log("  (could not parse remote health JSON: %s)" % e)
+            continue
+        reporter.log(line)
+    proc.wait()
+
+    if doc is None:
+        doc = {"host": host.name, "target": host.target, "cards": [],
+               "error": "no health data returned (exit %d)" % proc.returncode}
+    else:
+        doc["host"], doc["target"] = host.name, host.target
+    reporter.log("# Remote %s health done (exit %d)" % (host.name, proc.returncode))
+    return doc

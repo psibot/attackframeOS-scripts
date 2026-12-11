@@ -89,6 +89,30 @@ name, or a typed `user@host`); Run / Check all then execute there. A local copy
 of each remote run is saved as `reports/cal_remote-<name>_<timestamp>.txt`, and
 the endpoint also keeps its own report under `~/.cache/sdrcal/reports`.
 
+## Fleet health
+
+Health-check **and calibrate every card across the whole fleet** — the local
+box plus every endpoint in `hosts.toml` — in one command, with the result
+written to the terminal, Markdown and JSON at once.
+
+```bash
+./sdrcal.sh --cli --fleet                 # local + all hosts, full calibrate
+./sdrcal.sh --cli --fleet --quick-health  # faster pass, skip the gain sweeps
+./sdrcal.sh --cli --health                # just this machine (still md + json)
+```
+
+In the GUI use the **Fleet health** button (the "Gain sweep" checkbox selects
+full vs quick).
+
+Each card rolls up to **ok** (all tests passed), **warn** (ran, but a test
+flagged — e.g. the HackRF's expected centre-DC spike), or **fail** (device did
+not open / capture). The bladeRF gets its hardware DC calibration automatically
+in full mode. Output:
+
+- a terminal summary table (host · card · status · key metrics),
+- `reports/health_<timestamp>.md` — summary table + per-card verdicts,
+- `reports/health_<timestamp>.json` — the full structured results.
+
 ## What it measures (receive-side)
 
 | Test | Tells you |
@@ -112,8 +136,8 @@ args, frequency limits, RX channels and sensible defaults. Everything else
 
 ```
 sdrcal/        devices.py  measurements.py  reporter.py  runner.py
-               cli.py  gui.py  remote.py  hosts.toml
-reports/       saved calibration reports
+               cli.py  gui.py  remote.py  hosts.toml  health.py
+reports/       saved calibration reports + health_<ts>.{md,json}
 archive/       this session's scripts, notes and transcript
 ```
 

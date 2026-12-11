@@ -25,6 +25,11 @@ def add_args(p: argparse.ArgumentParser):
     p.add_argument("--all", action="store_true",
                    help="quick-check every detected card")
     p.add_argument("--list", action="store_true", help="list known cards and attached devices")
+    p.add_argument("--host", default=None,
+                   help="run on a remote endpoint over SSH: a name from hosts.toml "
+                        "or an ad-hoc user@host[:port]")
+    p.add_argument("--list-hosts", action="store_true",
+                   help="list configured remote endpoints and exit")
     p.add_argument("--report-dir", default="reports", help="where to save the report")
 
 
@@ -54,6 +59,28 @@ def _quick_check_all(args) -> int:
 
 def run(args) -> int:
     rep = Reporter(to_stdout=True)
+
+    if getattr(args, "list_hosts", False):
+        from . import remote
+        hosts = remote.load_hosts()
+        if not hosts:
+            rep.log("No endpoints configured. Add them to %s" % remote.hosts_file())
+        else:
+            rep.log("Configured endpoints:")
+            for name, h in hosts.items():
+                rep.log("  %-14s %-22s python=%s" % (name, h.target, h.python))
+        return 0
+
+    if getattr(args, "host", None):
+        from . import remote
+        host = remote.resolve(args.host)
+        ok = remote.run_remote(
+            host, rep, args.report_dir,
+            device=args.device, freq=args.freq, rate=args.rate, gain=args.gain,
+            channel=args.channel, nsamples=(args.nsamples if args.device else None),
+            ref_freq=args.ref_freq, extra=args.extra, no_sweep=args.no_sweep,
+            dc_correct=args.dc_correct, do_all=args.all, do_list=args.list)
+        return 0 if ok else 1
 
     if args.list:
         rep.log("Known cards:")

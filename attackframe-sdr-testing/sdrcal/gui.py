@@ -18,6 +18,7 @@ from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
 from . import devices
+from . import remote
 from .reporter import Reporter
 from .runner import CalConfig, run_full
 
@@ -45,13 +46,20 @@ class CalGUI:
         ctrl = ttk.LabelFrame(top, text="Device & settings", padding=8)
         ctrl.grid(row=0, column=0, sticky="new", padx=(0, 8))
 
-        ttk.Label(ctrl, text="Card").grid(row=0, column=0, sticky="w")
+        ttk.Label(ctrl, text="Endpoint").grid(row=0, column=0, sticky="w")
+        self.host_var = tk.StringVar(value="local")
+        self.host_cmb = ttk.Combobox(ctrl, textvariable=self.host_var, width=26,
+                                     values=["local"] + list(remote.load_hosts()))
+        self.host_cmb.grid(row=0, column=1, sticky="w", pady=2)
+        ttk.Label(ctrl, text="local / name / user@host").grid(row=0, column=2, sticky="w", padx=4)
+
+        ttk.Label(ctrl, text="Card").grid(row=1, column=0, sticky="w")
         self.card_var = tk.StringVar()
         self.card_cmb = ttk.Combobox(ctrl, textvariable=self.card_var, width=26,
                                      values=list(devices.KNOWN_CARDS), state="readonly")
-        self.card_cmb.grid(row=0, column=1, sticky="w", pady=2)
+        self.card_cmb.grid(row=1, column=1, sticky="w", pady=2)
         self.card_cmb.bind("<<ComboboxSelected>>", self._on_card)
-        ttk.Button(ctrl, text="Refresh", command=self.refresh_devices).grid(row=0, column=2, padx=4)
+        ttk.Button(ctrl, text="Refresh", command=self.refresh_devices).grid(row=1, column=2, padx=4)
 
         self.fields = {}
         for i, (key, label, default) in enumerate([
@@ -61,7 +69,7 @@ class CalGUI:
             ("channel", "RX channel", "0"),
             ("ref", "Ref carrier (MHz, optional)", ""),
             ("extra", "Extra Soapy args", ""),
-        ], start=1):
+        ], start=2):
             ttk.Label(ctrl, text=label).grid(row=i, column=0, sticky="w")
             v = tk.StringVar(value=default)
             ttk.Entry(ctrl, textvariable=v, width=28).grid(row=i, column=1, columnspan=2,
@@ -70,17 +78,17 @@ class CalGUI:
 
         self.sweep_var = tk.BooleanVar(value=True)
         ttk.Checkbutton(ctrl, text="Gain sweep", variable=self.sweep_var).grid(
-            row=7, column=1, sticky="w")
+            row=8, column=1, sticky="w")
         self.dc_var = tk.BooleanVar(value=False)
         ttk.Checkbutton(ctrl, text="DC correct (bladeRF)", variable=self.dc_var).grid(
-            row=7, column=2, sticky="w")
+            row=8, column=2, sticky="w")
 
         self.run_btn = ttk.Button(ctrl, text="Run calibration", command=self.on_run)
-        self.run_btn.grid(row=8, column=0, columnspan=2, sticky="ew", pady=(8, 2))
+        self.run_btn.grid(row=9, column=0, columnspan=2, sticky="ew", pady=(8, 2))
         self.all_btn = ttk.Button(ctrl, text="Check all", command=self.on_run_all)
-        self.all_btn.grid(row=8, column=2, sticky="ew", pady=(8, 2))
+        self.all_btn.grid(row=9, column=2, sticky="ew", pady=(8, 2))
         self.detected = ttk.Label(ctrl, text="", foreground="#2a6", wraplength=260)
-        self.detected.grid(row=9, column=0, columnspan=3, sticky="w")
+        self.detected.grid(row=10, column=0, columnspan=3, sticky="w")
 
         # right: plot + log
         right = ttk.Frame(top)
@@ -129,8 +137,19 @@ class CalGUI:
         self.fields["gain"].set("%g" % c.default_gain)
 
     # ---------------- run ----------------
+    def _host(self):
+        return (self.host_var.get() or "local").strip()
+
     def on_run(self):
         if self.worker and self.worker.is_alive():
+            return
+        if self._host() != "local":
+            try:
+                kw = self._remote_kwargs(do_all=False)
+            except ValueError as e:
+                self._append("Bad input: %s\n" % e)
+                return
+            self._start_remote(self._host(), kw)
             return
         try:
             cfg = CalConfig(
@@ -156,6 +175,9 @@ class CalGUI:
     def on_run_all(self):
         if self.worker and self.worker.is_alive():
             return
+        if self._host() != "local":
+            self._start_remote(self._host(), {"do_all": True})
+            return
         found = devices.match_cards()
         seen, cfgs = set(), []
         for card, _ in found:
@@ -169,6 +191,41 @@ class CalGUI:
             self._append("No cards detected.\n")
             return
         self._start_worker(cfgs)
+
+    def _remote_kwargs(self, do_all: bool) -> dict:
+        if do_all:
+            return {"do_all": True}
+        g = self.fields["gain"].get().strip()
+        return dict(
+            device=self.card_var.get(),
+            freq=float(self.fields["freq"].get()) * 1e6,
+            rate=float(self.fields["rate"].get()) * 1e6,
+            gain=(g if g.lower() == "agc" else float(g or 0)),
+            channel=int(self.fields["channel"].get() or 0),
+            ref_freq=(float(self.fields["ref"].get()) * 1e6
+                      if self.fields["ref"].get().strip() else None),
+            extra=self.fields["extra"].get().strip(),
+            no_sweep=not self.sweep_var.get(),
+            dc_correct=self.dc_var.get(),
+        )
+
+    def _start_remote(self, host_spec: str, kw: dict):
+        self.log.delete("1.0", "end")
+        self.run_btn.config(state="disabled")
+        self.all_btn.config(state="disabled")
+
+        def work():
+            rep = Reporter(to_stdout=True)
+            rep.add_sink(lambda m: self.q.put(m + "\n"))
+            try:
+                host = remote.resolve(host_spec)
+                remote.run_remote(host, rep, "reports", **kw)
+            except Exception as e:
+                self.q.put("Remote error: %s\n" % e)
+            self.q.put(_DONE)
+
+        self.worker = threading.Thread(target=work, daemon=True)
+        self.worker.start()
 
     def _start_worker(self, cfgs):
         self.log.delete("1.0", "end")

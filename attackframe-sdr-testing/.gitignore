@@ -3,3 +3,4 @@ reports/*.json
 reports/*.md
 __pycache__/
 *.pyc
+site/

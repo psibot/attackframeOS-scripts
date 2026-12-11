@@ -19,6 +19,8 @@ on:
       - warcarrier/mkdocs.yml
       - wifi_wardriving/docs/**
       - wifi_wardriving/mkdocs.yml
+      - attackframe-sdr-testing/docs/**
+      - attackframe-sdr-testing/mkdocs.yml
       - docs-portal/**
       - .github/workflows/docs.yml
   workflow_dispatch:

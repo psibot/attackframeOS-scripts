@@ -4,7 +4,7 @@ site_url: https://psibot.github.io/attackframeOS-scripts/warcarrier/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts
-edit_uri: edit/sdr-docs-mkdocs/warcarrier/docs/
+edit_uri: edit/main/warcarrier/docs/
 docs_dir: docs
 site_dir: site
 

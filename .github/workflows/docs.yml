@@ -7,9 +7,11 @@ name: Deploy docs portal
 # to "GitHub Actions" once, by hand.
 
 on:
+  # Pages publishes from the default branch only (the github-pages environment
+  # is restricted to main), so deploy runs on main. Use workflow_dispatch to
+  # preview a build from any branch without deploying from it.
   push:
     branches:
-      - sdr-docs-mkdocs
       - main
       - master
     paths:

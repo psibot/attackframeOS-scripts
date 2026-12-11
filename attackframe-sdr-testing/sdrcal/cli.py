@@ -1,0 +1,97 @@
+"""Terminal front-end for sdrcal."""
+from __future__ import annotations
+
+import argparse
+import sys
+
+from . import devices
+from .reporter import Reporter
+from .runner import CalConfig, run_full
+
+
+def add_args(p: argparse.ArgumentParser):
+    p.add_argument("-d", "--device", help="card key: " + ", ".join(devices.KNOWN_CARDS))
+    p.add_argument("-f", "--freq", type=float, help="centre frequency in Hz")
+    p.add_argument("-r", "--rate", type=float, help="sample rate in Hz")
+    p.add_argument("-g", "--gain", default=None, help="RX gain dB, or 'agc'")
+    p.add_argument("-c", "--channel", type=int, default=0, help="RX channel (B210/Pluto have 2)")
+    p.add_argument("-n", "--nsamples", type=int, default=1 << 20, help="samples to capture")
+    p.add_argument("--ref-freq", type=float, default=None,
+                   help="known reference carrier (Hz) for frequency-error / ppm")
+    p.add_argument("--extra", default="", help="extra Soapy args, e.g. master_clock_rate=23.04e6")
+    p.add_argument("--no-sweep", action="store_true", help="skip the gain sweep")
+    p.add_argument("--dc-correct", action="store_true",
+                   help="run hardware DC-offset calibration first (bladeRF)")
+    p.add_argument("--all", action="store_true",
+                   help="quick-check every detected card")
+    p.add_argument("--list", action="store_true", help="list known cards and attached devices")
+    p.add_argument("--report-dir", default="reports", help="where to save the report")
+
+
+def _quick_check_all(args) -> int:
+    """Run a short calibration on every detected card (no gain sweep)."""
+    found = devices.match_cards()
+    seen = set()
+    cards = []
+    for card, _ in found:
+        if card.key not in seen:
+            seen.add(card.key)
+            cards.append(card)
+    if not cards:
+        print("No cards detected. Plug one in, or use --list.")
+        return 1
+    print("Quick-checking detected cards: " + ", ".join(c.key for c in cards) + "\n")
+    rc = 0
+    for card in cards:
+        rep = Reporter(to_stdout=True)
+        cfg = CalConfig(card_key=card.key, freq=card.default_freq, rate=card.default_rate,
+                        gain=card.default_gain, nsamples=1 << 18, do_gain_sweep=False)
+        out = run_full(cfg, rep)
+        rep.save(args.report_dir, card.key)
+        rc = rc or (0 if out else 1)
+    return rc
+
+
+def run(args) -> int:
+    rep = Reporter(to_stdout=True)
+
+    if args.list:
+        rep.log("Known cards:")
+        for k, c in devices.KNOWN_CARDS.items():
+            rep.log("  %-9s %-28s %s" % (k, c.name, c.soapy_args))
+        ok, err = devices.soapy_available()
+        if ok:
+            rep.log("\nAttached now:")
+            found = devices.match_cards()
+            if not found:
+                rep.log("  (none detected)")
+            for card, dev in found:
+                rep.log("  %-9s %s" % (card.key, dict(dev)))
+        else:
+            rep.log("\n" + err)
+        return 0
+
+    if args.all or not args.device:
+        return _quick_check_all(args)
+
+    card = devices.KNOWN_CARDS.get(args.device)
+    if card is None:
+        rep.log("Unknown card '%s'. Known: %s" % (args.device, ", ".join(devices.KNOWN_CARDS)))
+        return 2
+
+    cfg = CalConfig(
+        card_key=args.device,
+        freq=args.freq if args.freq else card.default_freq,
+        rate=args.rate if args.rate else card.default_rate,
+        gain=args.gain if args.gain is not None else card.default_gain,
+        channel=args.channel,
+        nsamples=args.nsamples,
+        extra_args=args.extra,
+        ref_freq=args.ref_freq,
+        do_gain_sweep=not args.no_sweep,
+        dc_correct=args.dc_correct,
+    )
+    out = run_full(cfg, rep)
+    base = rep.save(args.report_dir, args.device)
+    rep.log("\nSaved report: %s.txt / .json" % base)
+    return 0 if out else 1

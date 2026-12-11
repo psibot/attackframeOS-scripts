@@ -11,7 +11,7 @@ Starts with the three cards characterised in this project; add more in
 | ADALM-Pluto+ | `plutosdr` | 70 MHz–6 GHz | 2 | string args; MTU 65536 |
 | bladeRF1 (x40) | `bladerf` | 237.5 MHz–3.8 GHz | 1 (SISO) | MTU 4096; keep gain ≤25 on strong bands; `--dc-correct` |
 | SignalSDR Pro (B210) | `uhd,type=b200` | 50 MHz–6 GHz | 2 | GPSDO; may need USB re-enumerate |
-| HackRF One | `hackrf` | 1 MHz–6 GHz | 1 (SISO) | MTU 131072; gain 0–116; 8-bit ADC; strong centre DC spike (no HW correction) |
+| HackRF One | `hackrf` | 1 MHz–6 GHz | 1 (SISO) | MTU 131072; gain 0–116; 8-bit ADC; centre DC spike removed by software DC block (`--dc-correct`) |
 | RTL-SDR Blog V4 | `rtlsdr` | ~24 MHz–1766 MHz (HF via upconverter) | 1 (SISO) | MTU 131072; tuner gain 0–49.6; AGC; 8-bit ADC; max ~2.4 MSps |
 
 ## Requirements
@@ -44,9 +44,10 @@ Or explicitly: `/usr/bin/python3 -m sdrcal [--gui|--cli] ...`
 ### Useful flags
 - `-d` card key, `-f` freq Hz, `-r` rate Hz, `-g` gain dB or `agc`, `-c` channel
 - `--all` quick-check every detected card (also the no-argument default in `--cli`)
-- `--dc-correct` run the hardware DC-offset calibration first (bladeRF: `calibrate
-  lms` + `calibrate dc rx` via bladeRF-cli, which drops RX DC by ~37 dB). In the
-  GUI this is the "DC correct (bladeRF)" checkbox.
+- `--dc-correct` apply the card's DC correction: the bladeRF's hardware
+  calibration (`calibrate lms` + `calibrate dc rx` via bladeRF-cli, drops RX DC
+  by ~37 dB), or a **software DC block** for HackRF-class cards with no hardware
+  DC cal (removes the 0 Hz LO spike). In the GUI this is the "DC correct" checkbox.
 - `--ref-freq <Hz>` a **known** carrier (lab CW source / GPSDO reference) to get
   a real frequency-error (ppm). Without it, the frequency test is informational
   only (it just reports the strongest bin near centre).
@@ -105,9 +106,10 @@ In the GUI use the **Fleet health** button (the "Gain sweep" checkbox selects
 full vs quick).
 
 Each card rolls up to **ok** (all tests passed), **warn** (ran, but a test
-flagged — e.g. the HackRF's expected centre-DC spike), or **fail** (device did
-not open / capture). The bladeRF gets its hardware DC calibration automatically
-in full mode. Output:
+flagged), or **fail** (device did not open / capture). DC correction is applied
+automatically in full mode per card: the bladeRF gets its hardware DC
+calibration, and HackRF-class direct-conversion cards get a software DC block
+(the 0 Hz LO spike is removed from the stream). Output:
 
 - a terminal summary table (host · card · status · key metrics),
 - `reports/health_<timestamp>.md` — summary table + per-card verdicts,

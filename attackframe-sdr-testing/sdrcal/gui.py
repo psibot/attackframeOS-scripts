@@ -80,7 +80,7 @@ class CalGUI:
         ttk.Checkbutton(ctrl, text="Gain sweep", variable=self.sweep_var).grid(
             row=8, column=1, sticky="w")
         self.dc_var = tk.BooleanVar(value=False)
-        ttk.Checkbutton(ctrl, text="DC correct (bladeRF)", variable=self.dc_var).grid(
+        ttk.Checkbutton(ctrl, text="DC correct", variable=self.dc_var).grid(
             row=8, column=2, sticky="w")
 
         self.run_btn = ttk.Button(ctrl, text="Run calibration", command=self.on_run)

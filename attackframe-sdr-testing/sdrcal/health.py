@@ -43,10 +43,14 @@ def _clean(values: dict) -> dict:
 
 
 def _card_config(card, full: bool) -> CalConfig:
+    # In full mode, apply each card's DC correction: hardware cal for the
+    # bladeRF, software DC block for HackRF-class cards. Cards with "none"
+    # already have low DC and are left alone.
     return CalConfig(
         card_key=card.key, freq=card.default_freq, rate=card.default_rate,
         gain=card.default_gain, nsamples=(1 << 20 if full else 1 << 18),
-        do_gain_sweep=full, dc_correct=(full and card.key == "bladerf"))
+        do_gain_sweep=full,
+        dc_correct=(full and card.dc_strategy in ("hardware", "software")))
 
 
 def _status(ran: bool, results) -> tuple:

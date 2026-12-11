@@ -30,10 +30,19 @@ def _measure_dc_dbfs(cfg) -> float:
 
 def _dc_calibrate(cfg, card, reporter):
     res = M.Result("DC calibration")
-    if card.key != "bladerf":
+    if card.dc_strategy == "software":
+        # No on-device DC cal (HackRF-class direct conversion). The LO leakage
+        # sits at 0 Hz (DC); run_full removes it from the stream in software.
         res.ok = True
-        res.verdict = ("skipped - hardware DC cal is implemented for the bladeRF; "
-                       "%s DC offset is already low / uses a different mechanism" % card.name)
+        res.verdict = ("software DC block applied - %s is direct-conversion with "
+                       "no hardware DC cal; the 0 Hz LO spike is removed from the "
+                       "stream (mean removal)" % card.name)
+        res.lines = ["-> " + res.verdict]
+        reporter.result(res)
+        return
+    if card.dc_strategy != "hardware":
+        res.ok = True
+        res.verdict = "skipped - %s DC offset is already low" % card.name
         res.lines = ["-> " + res.verdict]
         reporter.result(res)
         return
@@ -118,6 +127,12 @@ def run_full(cfg: CalConfig, reporter) -> dict:
         x = sdr.capture(cfg.nsamples)
         reporter.log("MTU        : %d samples   Captured: %d samples"
                      % (sdr.mtu, x.size))
+
+        # Software DC block for cards with no hardware DC cal (HackRF): remove
+        # the 0 Hz LO-leakage spike so it no longer dominates the stream.
+        if cfg.dc_correct and card.dc_strategy == "software" and x.size:
+            x = x - np.mean(x)
+            reporter.log("DC block   : removed DC mean in software (no HW DC cal)")
 
         for res in (M.level_stats(x), M.dc_offset(x), M.iq_imbalance(x),
                     M.noise_floor(x, cfg.rate, cfg.freq)):

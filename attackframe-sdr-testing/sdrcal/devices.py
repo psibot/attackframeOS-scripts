@@ -53,6 +53,11 @@ class Card:
     notes: str = ""
     # a frequency region that is usually quiet, for noise-floor baselining
     quiet_freq: Optional[float] = None
+    # DC-offset correction available for this card:
+    #   "hardware" - on-device calibration (bladeRF: calibrate lms/dc rx)
+    #   "software" - no HW cal; remove the centre/LO DC spike in software
+    #   "none"     - DC is already low, nothing to do
+    dc_strategy: str = "none"
 
 
 # --- Registry. Add new cards here. -----------------------------------------
@@ -68,14 +73,14 @@ KNOWN_CARDS: dict[str, Card] = {
         key="bladerf", name="bladeRF1 (x40)", soapy_args="driver=bladerf",
         f_min=237.5e6, f_max=3.8e9, rx_channels=1,
         default_freq=942.5e6, default_rate=4e6, default_gain=25,
-        gain_min=-1, gain_max=60, quiet_freq=700e6,
+        gain_min=-1, gain_max=60, quiet_freq=700e6, dc_strategy="hardware",
         notes="SISO. Soapy MTU 4096 - read in MTU chunks. Keep gain <=25 on strong bands.",
     ),
     "hackrf": Card(
         key="hackrf", name="HackRF One", soapy_args="driver=hackrf",
         f_min=1e6, f_max=6e9, rx_channels=1,
         default_freq=98e6, default_rate=2.4e6, default_gain=40,
-        gain_min=0, gain_max=116, quiet_freq=250e6,
+        gain_min=0, gain_max=116, quiet_freq=250e6, dc_strategy="software",
         notes="SISO, RX-only half-duplex. Overall gain 0-116 (LNA/AMP/VGA). "
               "MTU 131072. No Soapy DC/IQ correction or AGC. 8-bit ADC - more "
               "quantisation noise than the others; keep strong signals ~ -10 dBFS.",

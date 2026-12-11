@@ -1,17 +1,17 @@
-site_name: AttackFrame SDR Testing & Calibration
-site_description: Receive-side calibration and fleet health for SDR cards.
+site_name: AttackFrame Wi-Fi Toolkit
+site_description: Adapter management and a curated registry of current Wi-Fi audit tools, with a terminal and GUI front-end.
 site_url: https://psibot.github.io/attackframeOS-scripts/
 site_author: AttackFrame
 repo_url: https://github.com/psibot/attackframeOS-scripts
 repo_name: psibot/attackframeOS-scripts
-edit_uri: edit/add-tools-and-warcarrier/attackframe-sdr-testing/docs/
+edit_uri: edit/sdr-docs-mkdocs/wifi_wardriving/docs/
 docs_dir: docs
 site_dir: site
 
 theme:
   name: material
   icon:
-    logo: material/radio-tower
+    logo: material/wifi
     repo: fontawesome/brands/github
   palette:
     - media: "(prefers-color-scheme)"
@@ -48,10 +48,10 @@ nav:
   - Home: index.md
   - Install: install.md
   - Usage: usage.md
-  - Remote control (SSH): remote.md
-  - Fleet health: fleet-health.md
-  - What it measures: measurements.md
-  - Adding a card: adding-a-card.md
+  - Adapters & monitor mode: adapters.md
+  - The tool registry: tools.md
+  - Remote endpoints (SSH): remote.md
+  - Adding a tool: adding-a-tool.md
 
 markdown_extensions:
   - admonition

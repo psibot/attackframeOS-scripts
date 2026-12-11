@@ -1,0 +1,12 @@
+# afwifi uses the system Python: /usr/bin/python3
+#
+# The GUI needs tkinter, which is a system package, not a pip wheel:
+#     sudo apt install python3-tk
+#
+# Everything else afwifi itself needs is in the standard library (argparse,
+# subprocess, tomllib, queue, threading). There are no pip dependencies.
+#
+# The Wi-Fi tools afwifi manages are installed on demand from the registry
+# (apt / pacman / git), not from here. On Kali/Parrot most already ship:
+#     iw aircrack-ng kismet gpsd bettercap wifite hcxdumptool hcxtools \
+#     reaver bully pixiewps mdk4 hashcat wifiphisher

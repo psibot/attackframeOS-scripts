@@ -11,6 +11,7 @@ Tools and installers for attackframeOS.
 | [`vpngate/`](vpngate/) | attackframeOS fork of davegallant/vpngate (submodule) |
 | [`bashbunny-payloads/`](bashbunny-payloads/) | Hak5 Bash Bunny payload library — upstream [hak5/bashbunny-payloads](https://github.com/hak5/bashbunny-payloads) (submodule). Deployed to a Bunny by `af-bunny` on attackframeOS |
 | [`attackframe-qvpn-old/`](attackframe-qvpn-old/) | Previous qvpn version, kept for reference |
+| [`raspberrypi-picos/`](raspberrypi-picos/) | Raspberry Pi Pico W / Pico 2 W full-flash backup and restore (picotool 2.x) |
 | [`attackframe-blackarch-pacman-fix/`](attackframe-blackarch-pacman-fix/) | Notes for fixing pacman on BlackArch |
 
 ## Cloning

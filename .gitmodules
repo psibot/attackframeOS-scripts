@@ -6,3 +6,7 @@
 	path = bashbunny-payloads
 	url = https://github.com/hak5/bashbunny-payloads.git
 	branch = master
+[submodule "raspberrypi-picos"]
+	path = raspberrypi-picos
+	url = https://github.com/psibot/raspberrypi-picos.git
+	branch = master

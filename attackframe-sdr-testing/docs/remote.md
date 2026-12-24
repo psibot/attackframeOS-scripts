@@ -9,7 +9,7 @@ flowchart LR
     A[Local sdrcal] -->|rsync package| B[~/.cache/sdrcal on endpoint]
     A -->|ssh, run CLI| B
     B -->|stream stdout| A
-    A -->|save| C[reports/cal_remote-&lt;name&gt;_&lt;ts&gt;.txt]
+    A -->|save| C[Documents/AttackFrame/sdrcal/cal_remote-&lt;name&gt;_&lt;ts&gt;.txt]
 ```
 
 Each endpoint needs the *hardware* stack installed (SoapySDR + card drivers +
@@ -41,5 +41,5 @@ Pick the endpoint from the **Endpoint** box (`local`, a configured name, or a
 typed `user@host`); **Run** / **Check all** then execute there.
 
 A local copy of each remote run is saved as
-`reports/cal_remote-<name>_<timestamp>.txt`, and the endpoint also keeps its
-own report under `~/.cache/sdrcal/reports`.
+`~/Documents/AttackFrame/sdrcal/cal_remote-<name>_<timestamp>.txt`, and the endpoint also keeps its
+own report in its own `~/Documents/AttackFrame/sdrcal`.

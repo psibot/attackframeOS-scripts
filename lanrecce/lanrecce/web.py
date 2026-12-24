@@ -37,7 +37,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from . import __version__
+from . import __version__, outdir
 from .profiles import PROFILES
 from .runner import has_cap_net_raw, have, is_root, log, result_owner, which
 from .scope import Scope, ScopeError, local_subnets
@@ -509,8 +509,7 @@ def _is_loopback(host: str) -> bool:
 
 
 def serve(a) -> int:
-    runs = Path(a.runs).resolve()
-    runs.mkdir(parents=True, exist_ok=True)
+    runs = outdir.prepare(a.runs).resolve()
     owner = result_owner()
     if owner:  # docker creates a missing bind-mount dir as root; hand it back
         try:

@@ -30,5 +30,5 @@ software DC block (the 0 Hz LO spike is removed from the stream).
 ## Output
 
 - a terminal summary table (host · card · status · key metrics),
-- `reports/health_<timestamp>.md` — summary table + per-card verdicts,
-- `reports/health_<timestamp>.json` — the full structured results.
+- `~/Documents/AttackFrame/sdrcal/health_<timestamp>.md` — summary table + per-card verdicts,
+- `~/Documents/AttackFrame/sdrcal/health_<timestamp>.json` — the full structured results.

@@ -5,3 +5,15 @@ lanrecce/runs/
 cloudc2/c2.db
 cloudc2/c2_setup_token.txt
 cloudc2/mine.txt
+
+# Scan output belongs in ~/Documents/AttackFrame, not here. These are a backstop.
+runs/
+ct_*.txt
+axfr_*.txt
+*-dnsrecon*.html
+*.nessus
+*.kismet
+*.wiglecsv
+*.pcap
+*.pcapng
+*.22000

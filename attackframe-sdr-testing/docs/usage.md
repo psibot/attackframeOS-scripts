@@ -1,7 +1,7 @@
 # Usage
 
 Two front-ends, one report: the GUI and the terminal write to the same
-`Reporter`, and both save a `.txt` + `.json` under `reports/`.
+`Reporter`, and both save a `.txt` + `.json` under `~/Documents/AttackFrame/sdrcal/`.
 
 ## Run
 
@@ -38,7 +38,7 @@ Or explicitly: `/usr/bin/python3 -m sdrcal [--gui|--cli] ...`
 | `--ref-freq <Hz>` | a **known** carrier for a real frequency-error (ppm) measurement |
 | `--no-sweep` | skip the gain sweep |
 | `--extra` | extra Soapy args |
-| `--report-dir` | where reports are written |
+| `--report-dir` | where reports are written (default `~/Documents/AttackFrame/sdrcal`, never inside a git repo) |
 
 ### `--dc-correct`
 
@@ -69,4 +69,4 @@ only — it just reports the strongest bin near centre.
 ./sdrcal.sh --cli -d bladerf --dc-correct     # calibrate DC, then measure
 ```
 
-Reports are saved to `reports/cal_<card>_<timestamp>.txt` and `.json`.
+Reports are saved to `~/Documents/AttackFrame/sdrcal/cal_<card>_<timestamp>.txt` and `.json`.

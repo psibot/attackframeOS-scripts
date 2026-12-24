@@ -20,7 +20,7 @@ from datetime import datetime
 
 import numpy as np
 
-from . import devices
+from . import devices, outdir
 from .reporter import Reporter
 from .runner import CalConfig, run_full
 
@@ -99,7 +99,7 @@ def run_local(reporter, full: bool = True, host_name: str = "local") -> dict:
 
 
 # ---------------------------------------------------------------- fleet ------
-def run_fleet(reporter, report_dir: str = "reports", full: bool = True,
+def run_fleet(reporter, report_dir: str, full: bool = True,
               include_local: bool = True) -> int:
     """Sweep local + every configured endpoint, write md+json, print summary."""
     from . import remote
@@ -224,7 +224,7 @@ def to_markdown(doc: dict) -> str:
 
 
 def write_reports(report_dir: str, doc: dict) -> str:
-    os.makedirs(report_dir, exist_ok=True)
+    report_dir = str(outdir.prepare(report_dir))
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     base = os.path.join(report_dir, "health_%s" % stamp)
     with open(base + ".json", "w") as f:

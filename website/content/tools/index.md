@@ -35,6 +35,13 @@ can use any of them without the OS.
 | --- | --- |
 | [qvpn](qvpn.md) | Browse VPN Gate servers and connect to one |
 
+## Where results go
+
+Scan results are saved in `~/Documents/AttackFrame/`, in a folder per tool. The
+tools refuse to save them inside a git repo, so client data can't be committed by
+accident. Set `AF_OUTPUT` to use a different base folder. recce is the exception:
+it keeps results in its own database.
+
 !!! warning "Authorised use only"
     Only use these on networks, devices and signals you own or have written
     permission to test.

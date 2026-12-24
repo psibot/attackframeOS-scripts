@@ -13,4 +13,4 @@
     Power measurements subtract the DC mean before computing RMS, so a large
     LO/DC spike doesn't mask the real signal level or flatten the gain sweep.
 
-Reports are saved to `reports/cal_<card>_<timestamp>.txt` and `.json`.
+Reports are saved to `~/Documents/AttackFrame/sdrcal/cal_<card>_<timestamp>.txt` and `.json`.

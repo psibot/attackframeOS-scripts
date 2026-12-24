@@ -64,7 +64,7 @@ this session count too, so setting a target can alert straight away.
 
 Waypoints, snapshots and Catchme hits go into the running af-wardrive session folder, next
 to Kismet's logs, so one drive stays in one place. Without a running session they go to
-`~/wardrive/warcarrier-<time>/`; `--out DIR` picks the folder. Nothing is written until you
+`~/Documents/AttackFrame/warcarrier/warcarrier-<time>/`; `--out DIR` picks the folder. Nothing is written until you
 record something.
 
 ```

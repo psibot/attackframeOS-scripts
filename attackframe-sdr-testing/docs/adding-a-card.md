@@ -18,7 +18,6 @@ Set `dc_strategy` to control what `--dc-correct` does for the card:
 sdrcal/        devices.py  measurements.py  reporter.py  runner.py
                cli.py  gui.py  remote.py  hosts.toml  health.py
 docs/          this MkDocs site
-reports/       saved calibration reports + health_<ts>.{md,json}
 archive/       this session's scripts, notes and transcript
 ```
 

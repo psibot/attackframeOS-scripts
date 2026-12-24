@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import devices
+from . import devices, outdir
 from .reporter import Reporter
 from .runner import CalConfig, run_full
 
@@ -39,7 +39,8 @@ def add_args(p: argparse.ArgumentParser):
                    help="with --fleet/--health: skip the gain sweep for a faster pass")
     p.add_argument("--emit-json", action="store_true",
                    help=argparse.SUPPRESS)   # used by remote orchestration
-    p.add_argument("--report-dir", default="reports", help="where to save the report")
+    p.add_argument("--report-dir", default=str(outdir.default_dir("sdrcal")),
+                   help="where to save the report (default %(default)s)")
 
 
 def _quick_check_all(args) -> int:
@@ -68,6 +69,11 @@ def _quick_check_all(args) -> int:
 
 def run(args) -> int:
     rep = Reporter(to_stdout=True)
+    try:                                  # before any work, not after it
+        outdir.check(args.report_dir)
+    except outdir.OutputError as e:
+        rep.log(str(e))
+        return 2
 
     if getattr(args, "list_hosts", False):
         from . import remote

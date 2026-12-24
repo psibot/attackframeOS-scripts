@@ -6,7 +6,7 @@
 
 On the helm: w waypoint, s snapshot, c Catchme targets, f spectrum, g clear graph, q quit.
 Waypoints, snapshots and Catchme hits go to the running af-wardrive session folder
-(else ~/wardrive/warcarrier-<time>), or to --out.
+(else ~/Documents/AttackFrame/warcarrier/warcarrier-<time>), or to --out.
 
 Only collect from networks and areas you are permitted to survey.
 """
@@ -26,6 +26,7 @@ from .catchme import parse_targets
 from .config import load_creds
 from .gpsd import gpsd_reports, parse_hostport
 from .kismet import KismetAuthError, KismetClient, KismetError
+from . import outdir
 from .session import SessionLog, af_session_dir, default_dir
 from .spectrum import spectrum_command, spectrum_samples
 
@@ -185,7 +186,7 @@ async def _report(args) -> int:
     from .model import Survey
     from .report import write_reports
 
-    folder = Path(args.out) if args.out else default_dir()
+    folder = args.folder
     fmts = [f.strip() for f in args.format.split(",") if f.strip()]
     client, source = make_client(args)
     survey = Survey()
@@ -223,6 +224,11 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     if args.command == "doctor":
         return asyncio.run(_doctor(args))
+    try:
+        args.folder = outdir.check(args.out or default_dir())
+    except outdir.OutputError as e:
+        print(f"{M}!!{R}  {e}", file=sys.stderr)
+        return 2
     if args.command == "report":
         return asyncio.run(_report(args))
 
@@ -233,7 +239,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.no_gps:
         host, port = parse_hostport(args.gpsd)
         gps_source = lambda: gpsd_reports(host, port)  # noqa: E731
-    session = SessionLog(Path(args.out) if args.out else default_dir())
+    session = SessionLog(args.folder)
     catch = parse_targets(args.catch) if args.catch else None
     spectrum_source, spectrum_label, _ = spectrum_from_args(args)
     WarCarrier(client, gps_source, session=session, catch=catch, sound=not args.no_sound,

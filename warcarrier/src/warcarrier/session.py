@@ -1,7 +1,8 @@
 """Where WarCarrier writes what you record: waypoints, snapshots and Catchme hits.
 
 By default that is the folder of the running af-wardrive session, next to Kismet's own logs,
-so one drive ends up in one place. Without a running session it is ~/wardrive/warcarrier-<time>.
+so one drive ends up in one place. Without a running session it is
+~/Documents/AttackFrame/warcarrier/warcarrier-<time>.
 
   waypoints.jsonl                one JSON object per waypoint
   catchme.log                    one line per Catchme hit
@@ -45,7 +46,8 @@ def af_session_dir(env=os.environ, home: Path | None = None) -> Path | None:
 
 def default_dir(env=os.environ, home: Path | None = None) -> Path:
     home = home or Path.home()
-    base = Path(env.get("AF_WARDRIVE_DIR") or home / "wardrive")
+    results = Path(env.get("AF_OUTPUT") or home / "Documents" / "AttackFrame")
+    base = Path(env.get("AF_WARDRIVE_DIR") or results / "warcarrier")
     return af_session_dir(env, home) or base / time.strftime("warcarrier-%Y%m%d-%H%M%S")
 
 

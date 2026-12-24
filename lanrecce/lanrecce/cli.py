@@ -2,8 +2,12 @@
 
   lanrecce scan  10.0.0.0/24 [--profile quick|standard|full] [...]
   lanrecce scan  --auto                  # every LAN subnet this machine is on
-  lanrecce scan  --resume runs/<dir>     # continue an interrupted run
-  lanrecce report runs/<dir> [--baseline runs/<older>]
+  lanrecce scan  --resume <run>          # continue an interrupted run
+  lanrecce report <run> [--baseline <older run>]
+
+<run> is a run name, or a path to its folder. Runs are saved in
+~/Documents/AttackFrame/lanrecce (see outdir.py), never inside a git repo.
+
   lanrecce doctor                        # what's installed / privileged
   lanrecce subnets                       # what --auto would pick
 """
@@ -17,7 +21,7 @@ import time
 from pathlib import Path
 from types import SimpleNamespace
 
-from . import __version__, intel, report
+from . import __version__, intel, outdir, report
 from .model import State
 from .profiles import PROFILES
 from .runner import chown_to_sudo_user, has_cap_net_raw, have, is_root, log, sudo_user, which
@@ -48,7 +52,8 @@ def _parser() -> argparse.ArgumentParser:
                    help="with --auto, also include docker/libvirt/VPN interfaces")
     s.add_argument("-x", "--exclude", action="append", default=[], help="CIDR/IP/range to skip (repeatable, or @file)")
     s.add_argument("-p", "--profile", choices=PROFILES, default="standard")
-    s.add_argument("-o", "--out", default="runs", help="parent dir for run output (default ./runs)")
+    s.add_argument("-o", "--out", default=str(default_runs()),
+                   help="parent dir for run output (default %(default)s)")
     s.add_argument("--name", help="run name (default: timestamp)")
     s.add_argument("--resume", metavar="RUNDIR", help="continue an interrupted run")
     s.add_argument("--baseline", metavar="RUNDIR", help="previous run to diff against (new/fixed)")
@@ -83,7 +88,7 @@ def _parser() -> argparse.ArgumentParser:
     w.add_argument("--host", default=os.environ.get("LANRECCE_BIND", "127.0.0.1"),
                    help="listen address (default 127.0.0.1; others need a token)")
     w.add_argument("--port", type=int, default=int(os.environ.get("LANRECCE_PORT", "8088")))
-    w.add_argument("--runs", default=os.environ.get("LANRECCE_RUNS", "runs"), help="runs directory")
+    w.add_argument("--runs", default=str(default_runs()), help="runs directory (default %(default)s)")
     w.add_argument("--token", help="access token (or LANRECCE_TOKEN)")
     w.add_argument("--allow-public", action="store_true",
                    default=os.environ.get("LANRECCE_ALLOW_PUBLIC") == "1",
@@ -94,6 +99,17 @@ def _parser() -> argparse.ArgumentParser:
     sub.add_parser("doctor", help="check tools, templates and privileges")
     sub.add_parser("subnets", help="show subnets --auto would scan")
     return ap
+
+
+def default_runs() -> Path:
+    """LANRECCE_RUNS if set (the Docker image does), else ~/Documents/AttackFrame/lanrecce."""
+    return Path(os.environ.get("LANRECCE_RUNS") or outdir.default_dir("lanrecce"))
+
+
+def find_run(run: str) -> Path:
+    """Accept a run name as well as a path."""
+    p = Path(run).expanduser()
+    return p if p.exists() or os.sep in run else default_runs() / run
 
 
 def _expand(items: list[str]) -> list[str]:
@@ -136,9 +152,9 @@ def cmd_subnets() -> int:
 
 
 def cmd_report(a) -> int:
-    rundir = Path(a.rundir)
+    rundir = outdir.check(find_run(a.rundir))
     st = State.load(rundir)
-    diff = report.diff_against(st, Path(a.baseline)) if a.baseline else None
+    diff = report.diff_against(st, find_run(a.baseline)) if a.baseline else None
     p = report.write_all(st, rundir, diff)
     print(p)
     return 0
@@ -151,7 +167,7 @@ def cmd_scan(a) -> int:
 
     # ---- resume or new run ----------------------------------------------
     if a.resume:
-        rundir = Path(a.resume)
+        rundir = outdir.check(find_run(a.resume))
         st = State.load(rundir)
         saved = st.meta["args"]
         defaults = vars(_parser().parse_args(["scan"]))
@@ -180,12 +196,12 @@ def cmd_scan(a) -> int:
             log(str(e), "err")
             return 2
         name = a.name or time.strftime("%Y%m%d-%H%M%S")
-        rundir = Path(a.out) / name
+        rundir = outdir.check(a.out) / name
         # the web UI pre-creates the run dir (for console.log); refuse only a used one
         if (rundir / "state.json").exists():
             log(f"{rundir} already holds a run (use --resume or another --name)", "err")
             return 2
-        rundir.mkdir(parents=True, exist_ok=True)
+        outdir.prepare(rundir)
         st = State(rundir)
         st.meta.update(scope=scope.to_json(), profile=a.profile, version=__version__,
                        args={k: v for k, v in vars(a).items() if k != "cmd"})
@@ -250,13 +266,11 @@ def cmd_scan(a) -> int:
         diff = None
         if a.baseline:
             try:
-                diff = report.diff_against(st, Path(a.baseline))
+                diff = report.diff_against(st, find_run(a.baseline))
             except Exception as e:
                 log(f"baseline diff failed: {e}", "warn")
         path = report.write_all(st, rundir, diff)
         chown_to_sudo_user(rundir)
-        if a.out == "runs":
-            chown_to_sudo_user(Path("runs"))
 
     sev = {}
     for f in st.findings.values():
@@ -274,9 +288,13 @@ def main(argv=None) -> int:
         return cmd_doctor()
     if a.cmd == "subnets":
         return cmd_subnets()
-    if a.cmd == "report":
-        return cmd_report(a)
-    if a.cmd == "serve":
-        from .web import serve
-        return serve(a)
-    return cmd_scan(a)
+    try:
+        if a.cmd == "report":
+            return cmd_report(a)
+        if a.cmd == "serve":
+            from .web import serve
+            return serve(a)
+        return cmd_scan(a)
+    except outdir.OutputError as e:
+        log(str(e), "err")
+        return 2

@@ -4,7 +4,7 @@ Local network assessment, the internal-network sibling of
 [recce](../recce): the same stage pipeline, scope gate and finding shape. It runs
 as a **web console** (Docker Compose) or a **CLI**, drives nmap, naabu, httpx and
 nuclei, and exports straight into **Dossier**. No Postgres or Redis: each run is a
-folder under `runs/`.
+folder under `~/Documents/AttackFrame/lanrecce/`.
 
 ```
 discovery ─> ports ─> services ─> web ─> nuclei ─> checks ─> intel ─> report
@@ -16,6 +16,7 @@ discovery ─> ports ─> services ─> web ─> nuclei ─> checks ─> intel �
 ## Quick start: Docker Compose + web console
 
 ```bash
+mkdir -p ~/Documents/AttackFrame/lanrecce
 cp .env.example .env              # defaults are fine for localhost use
 docker compose up -d --build      # first build takes a few minutes
 ```
@@ -38,7 +39,8 @@ Compose settings (`.env`):
 | `LANRECCE_ALLOWED_HOSTS` | empty | extra Host names accepted when no token is set |
 | `LANRECCE_ALLOW_PUBLIC` | `0` | `1` lets the console scan non-private ranges |
 | `LANRECCE_DOSSIER_URL` | `http://localhost:8080` | "Open Dossier" button |
-| `LANRECCE_UID` / `LANRECCE_GID` | `1000` | who owns `./runs` |
+| `LANRECCE_UID` / `LANRECCE_GID` | `1000` | who owns the results |
+| `LANRECCE_RESULTS` | `~/Documents/AttackFrame/lanrecce` | where results are saved. Keep it outside any git repo |
 
 The container uses `network_mode: host` (it has to be on your LAN) and
 `NET_RAW` + `NET_ADMIN` (ARP discovery, SYN scans, OS detection, UDP). It doesn't need
@@ -49,7 +51,7 @@ a VM that can't see your LAN at layer 2.
 docker compose logs -f                        # server log
 docker compose run --rm update-templates      # refresh nuclei templates
 docker compose run --rm lanrecce scan 10.0.0.0/24 --yes   # CLI inside the stack
-docker compose down                           # stop (runs/ stays)
+docker compose down                           # stop (results stay)
 ```
 
 ### Remote access
@@ -104,7 +106,7 @@ Linux hosts only: the container must share the host's network to see the LAN.
 ```bash
 ./docker-run.sh build                     # build the image (a few minutes)
 ./docker-run.sh doctor
-./docker-run.sh scan --auto               # results in ./runs, owned by you
+./docker-run.sh scan --auto               # results in ~/Documents/AttackFrame/lanrecce
 ./docker-run.sh scan 192.168.1.0/24 -x 192.168.1.1 -p quick
 ./docker-run.sh update-templates          # refresh nuclei templates
 ```
@@ -114,7 +116,7 @@ Linux hosts only: the container must share the host's network to see the LAN.
 - `--network host`: on Docker's default bridge network the container can't reach your LAN.
 - `--cap-add NET_RAW --cap-add NET_ADMIN`: ARP discovery, SYN scans, OS detection and UDP.
   No `--privileged` needed.
-- `LANRECCE_CHOWN`: your uid:gid, so `./runs` isn't root-owned.
+- `LANRECCE_CHOWN`: your uid:gid, so results aren't root-owned.
 - volumes `lanrecce-cache` (KEV/EPSS cache) and `lanrecce-templates` (nuclei templates; the
   first run copies the image's templates into the volume, and `update-templates` refreshes them).
 
@@ -123,7 +125,7 @@ Plain docker, without the wrapper:
 ```bash
 docker build -t lanrecce .
 docker run --rm -it --network host --cap-add NET_RAW --cap-add NET_ADMIN \
-  -e LANRECCE_CHOWN="$(id -u):$(id -g)" -v "$PWD/runs:/data/runs" lanrecce scan --auto
+  -e LANRECCE_CHOWN="$(id -u):$(id -g)" -v "$HOME/Documents/AttackFrame/lanrecce:/data/runs" lanrecce scan --auto
 ```
 
 On Docker Desktop (macOS/Windows), containers run inside a VM, so ARP discovery can't see
@@ -136,9 +138,9 @@ your LAN. Use the native install there.
 sudo ./lanrecce.sh scan --auto                 # every LAN you're attached to
 sudo ./lanrecce.sh scan 192.168.1.0/24 -x 192.168.1.1 -p quick
 sudo ./lanrecce.sh scan @targets.txt -p full --name office-q4
-./lanrecce.sh scan --resume runs/office-q4     # continue after Ctrl-C
-./lanrecce.sh scan 10.0.0.0/24 --baseline runs/office-q3   # marks new / fixed
-./lanrecce.sh report runs/office-q4 --baseline runs/office-q3
+./lanrecce.sh scan --resume office-q4     # continue after Ctrl-C
+./lanrecce.sh scan 10.0.0.0/24 --baseline office-q3   # marks new / fixed
+./lanrecce.sh report office-q4 --baseline office-q3
 sudo ./lanrecce.sh serve                       # web console on http://localhost:8088
 ```
 
@@ -172,7 +174,10 @@ Docker API, kubelet/etcd, IPMI, WinRM, Modbus/BACnet/EtherNet-IP and so on.
   from inside the network. Enable it with `--interactsh`.
 - NSE scripts are limited to discovery/safe ones.
 
-## Output (`runs/<name>/`)
+## Output (`~/Documents/AttackFrame/lanrecce/<name>/`)
+
+Results can hold client data, so lanrecce refuses to save them inside a git repo.
+Set `AF_OUTPUT` to move every AttackFrame tool's results, or use `-o` for one run.
 
 | file | |
 |------|-|

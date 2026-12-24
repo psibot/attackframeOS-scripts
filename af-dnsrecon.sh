@@ -12,6 +12,10 @@
 #   ./af-dnsrecon.sh <domain> [--active] [--no-color]
 #   ./af-dnsrecon.sh example.com
 #
+# Results, including a copy of this output, are saved in
+# ~/Documents/AttackFrame/dnsrecon/<domain>-<time>/ and never inside a git repo.
+# Set AF_OUTPUT to use another base folder.
+#
 set -uo pipefail
 
 # ─────────────────────────────────────────────────────────────────────────
@@ -81,6 +85,20 @@ done
 need() { command -v "$1" >/dev/null 2>&1; }
 DIG=$(need dig && echo dig)
 [[ -z "${DIG:-}" ]] && { echo "dig not found — install dnsutils / bind-tools"; exit 1; }
+
+[[ "$DOMAIN" =~ ^[A-Za-z0-9]([A-Za-z0-9._-]*[A-Za-z0-9])?$ ]] || { echo "not a domain name: $DOMAIN"; exit 1; }
+OUT="${AF_OUTPUT:-$HOME/Documents/AttackFrame}/dnsrecon/${DOMAIN}-$(date '+%Y%m%d-%H%M%S')"
+p="$OUT"; while [[ ! -d "$p" ]]; do p="$(dirname "$p")"; done
+if git -C "$p" rev-parse --show-toplevel >/dev/null 2>&1; then
+    echo "not saving results to $OUT: it's inside a git repo. Set AF_OUTPUT to a folder outside it."; exit 1
+fi
+mkdir -p "$OUT" || exit 1
+# Show everything on screen and keep a copy without the colour codes.
+exec 3>&1
+exec > >(tee -a /dev/fd/3 | sed 's/\x1b\[[0-9;]*m//g' > "$OUT/report.txt")
+SAVER=$!
+# Wait for the copy to finish, or the end of the report can be lost.
+trap 'exec >&3; wait "$SAVER"' EXIT
 
 banner
 printf '\n%s  TARGET   %s%s\n' "$CYAN" "$GREEN$DOMAIN" "$RST"
@@ -239,8 +257,8 @@ if need curl && need jq; then
         n=$(wc -l <<<"$CT")
         ok "$n unique names from crt.sh:"
         while read -r h; do val "$h"; done <<<"$CT"
-        echo "$CT" > "ct_${DOMAIN}.txt"
-        info "Saved → ct_${DOMAIN}.txt"
+        echo "$CT" > "$OUT/subdomains.txt"
+        info "Saved → $OUT/subdomains.txt"
     else
         warn "crt.sh returned nothing (rate-limited? retry, or use Cert Spotter API)"
     fi
@@ -266,8 +284,8 @@ if [[ "$ACTIVE" -eq 1 ]]; then
         out=$($DIG AXFR "$DOMAIN" "@$ns" +time=5 +tries=1 2>/dev/null)
         if grep -qE "IN\s+(SOA|A|MX)" <<<"$out"; then
             bad "ZONE TRANSFER ALLOWED by $ns — full zone disclosure!"
-            echo "$out" > "axfr_${DOMAIN}_${ns}.txt"
-            info "Saved → axfr_${DOMAIN}_${ns}.txt"
+            echo "$out" > "$OUT/axfr_${ns}.txt"
+            info "Saved → $OUT/axfr_${ns}.txt"
         else
             ok "$ns refused AXFR"
         fi
@@ -287,6 +305,6 @@ fi
 # ─────────────────────────────────────────────────────────────────────────
 printf '\n'; rule
 printf '%s%s  RECON COMPLETE%s  — %s%s%s\n' "$BOLD" "$GREEN" "$RST" "$CYAN" "$DOMAIN" "$RST"
-printf '%s  Artefacts written to: %s%s\n' "$GREY" "$(pwd)" "$RST"
+printf '%s  Results saved in: %s%s\n' "$GREY" "$OUT" "$RST"
 [[ "$ACTIVE" -eq 0 ]] && printf '%s  Run with --active (RoE permitting) for AXFR + NS probes.%s\n' "$GREY" "$RST"
 rule

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import argparse
 
-from . import adapters, runner, tools
+from . import adapters, outdir, runner, tools
 from .reporter import Reporter
 
 
@@ -39,7 +39,8 @@ def add_args(p: argparse.ArgumentParser):
                         "(a name from hosts.toml or an ad-hoc user@host[:port])")
     p.add_argument("--list-hosts", action="store_true",
                    help="list configured remote endpoints and exit")
-    p.add_argument("--log-dir", default="logs", help="where to save the action log")
+    p.add_argument("--log-dir", default=str(outdir.default_dir("afwifi")),
+                   help="where to save the action log (default %(default)s)")
 
 
 def _resolve_tool(key: str, rep: Reporter):
@@ -52,6 +53,11 @@ def _resolve_tool(key: str, rep: Reporter):
 
 def run(args) -> int:
     rep = Reporter(to_stdout=True)
+    try:                                  # before any work, not after it
+        outdir.check(args.log_dir)
+    except outdir.OutputError as e:
+        rep.log(str(e))
+        return 2
 
     if args.list_hosts:
         from . import remote

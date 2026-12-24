@@ -89,8 +89,8 @@ attackframe = "deamon@10.56.2.36"
 
 In the GUI, pick the endpoint from the **Endpoint** box (`local`, a configured
 name, or a typed `user@host`); Run / Check all then execute there. A local copy
-of each remote run is saved as `reports/cal_remote-<name>_<timestamp>.txt`, and
-the endpoint also keeps its own report under `~/.cache/sdrcal/reports`.
+of each remote run is saved as `~/Documents/AttackFrame/sdrcal/cal_remote-<name>_<timestamp>.txt`, and
+the endpoint also keeps its own report in its own `~/Documents/AttackFrame/sdrcal`.
 
 ## Fleet health
 
@@ -114,8 +114,8 @@ calibration, and HackRF-class direct-conversion cards get a software DC block
 (the 0 Hz LO spike is removed from the stream). Output:
 
 - a terminal summary table (host · card · status · key metrics),
-- `reports/health_<timestamp>.md` — summary table + per-card verdicts,
-- `reports/health_<timestamp>.json` — the full structured results.
+- `~/Documents/AttackFrame/sdrcal/health_<timestamp>.md` — summary table + per-card verdicts,
+- `~/Documents/AttackFrame/sdrcal/health_<timestamp>.json` — the full structured results.
 
 ## What it measures (receive-side)
 
@@ -128,7 +128,7 @@ calibration, and HackRF-class direct-conversion cards get a software DC block
 | Frequency error | TCXO/GPSDO accuracy in ppm **vs a known reference** |
 | Gain response | that the gain control actually moves, and its usable span |
 
-Reports are saved to `reports/cal_<card>_<timestamp>.txt` and `.json`.
+Reports are saved to `~/Documents/AttackFrame/sdrcal/cal_<card>_<timestamp>.txt` and `.json`.
 
 ## Adding a card
 
@@ -141,7 +141,6 @@ args, frequency limits, RX channels and sensible defaults. Everything else
 ```
 sdrcal/        devices.py  measurements.py  reporter.py  runner.py
                cli.py  gui.py  remote.py  hosts.toml  health.py
-reports/       saved calibration reports + health_<ts>.{md,json}
 archive/       this session's scripts, notes and transcript
 ```
 

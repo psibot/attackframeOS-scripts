@@ -139,7 +139,7 @@ def _remote_argv(*, device=None, freq=None, rate=None, gain=None, channel=0,
     return a
 
 
-def run_remote(host: Host, reporter, report_dir: str = "reports", **kw) -> bool:
+def run_remote(host: Host, reporter, report_dir: str, **kw) -> bool:
     """Sync the package, run sdrcal on the endpoint, stream output back.
 
     kw are the calibration options forwarded to the remote CLI (device, freq,
@@ -177,8 +177,8 @@ def run_remote(host: Host, reporter, report_dir: str = "reports", **kw) -> bool:
     if not do_list:
         base = reporter.save(report_dir, "remote-%s" % host.name)
         reporter.log("\nLocal transcript saved: %s.txt "
-                     "(the endpoint also keeps its own report under "
-                     "%s/reports)" % (base, REMOTE_DIR))
+                     "(the endpoint also keeps its own report, in its "
+                     "~/Documents/AttackFrame/sdrcal)" % base)
     reporter.log("# Remote %s finished (exit %d)" % (host.name, proc.returncode))
     return proc.returncode == 0
 

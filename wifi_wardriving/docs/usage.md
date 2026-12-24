@@ -76,4 +76,5 @@ See [Remote endpoints](remote.md).
 ## Logs
 
 Each `--install` writes a timestamped transcript (`.txt` + `.json`) under
-`logs/`. The directory is `.gitignore`d.
+`~/Documents/AttackFrame/afwifi/`. Use `--log-dir` to pick another folder
+outside any git repo.

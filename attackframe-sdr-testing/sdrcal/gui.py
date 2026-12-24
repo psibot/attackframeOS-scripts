@@ -17,7 +17,7 @@ matplotlib.use("TkAgg")
 from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
-from . import devices
+from . import devices, outdir
 from . import remote
 from .reporter import Reporter
 from .runner import CalConfig, run_full
@@ -220,7 +220,7 @@ class CalGUI:
             rep.add_sink(lambda m: self.q.put(m + "\n"))
             try:
                 host = remote.resolve(host_spec)
-                remote.run_remote(host, rep, "reports", **kw)
+                remote.run_remote(host, rep, str(outdir.default_dir("sdrcal")), **kw)
             except Exception as e:
                 self.q.put("Remote error: %s\n" % e)
             self.q.put(_DONE)
@@ -239,7 +239,7 @@ class CalGUI:
             rep = Reporter(to_stdout=True)
             rep.add_sink(lambda m: self.q.put(m + "\n"))
             try:
-                health.run_fleet(rep, "reports", full=full)
+                health.run_fleet(rep, str(outdir.default_dir("sdrcal")), full=full)
             except Exception as e:
                 self.q.put("Fleet health error: %s\n" % e)
             self.q.put(_DONE)
@@ -260,7 +260,7 @@ class CalGUI:
                 rep = Reporter(to_stdout=True)
                 rep.add_sink(lambda m: self.q.put(m + "\n"))
                 out = run_full(cfg, rep)
-                base = rep.save("reports", cfg.card_key)
+                base = rep.save(str(outdir.default_dir("sdrcal")), cfg.card_key)
                 self.q.put("\nSaved report: %s.txt / .json\n" % base)
                 if out.get("spectrum"):
                     self.q.put((_PLOT, out["spectrum"],

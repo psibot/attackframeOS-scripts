@@ -9,6 +9,8 @@ import sys
 import time
 from datetime import datetime
 
+from . import outdir
+
 
 class Reporter:
     def __init__(self, to_stdout: bool = True):
@@ -44,7 +46,7 @@ class Reporter:
             self.log("  " + ln)
 
     def save(self, directory: str, device_key: str) -> str:
-        os.makedirs(directory, exist_ok=True)
+        directory = str(outdir.prepare(directory))
         stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
         base = os.path.join(directory, "cal_%s_%s" % (device_key, stamp))
         # text
